@@ -252,3 +252,13 @@ This writes the files for every app to `dist/`, then opens them again and looks 
 - Kindle needs [kindling](https://github.com/open-greek/kindling) 0.46.4 or newer, as `kindling-cli` on the PATH or named in the variable `KINDLING`.
 
 To publish a release, open **Actions**, **Release**, and press **Run workflow**. It builds and checks everything and attaches the files to a new release. It never starts by itself.
+
+## License
+
+The dictionaries are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). That means the entries in `entries/` and the files in all [releases](../../releases). You may share and adapt them if you
+
+- name 言ノ果テ (kotonohate), link to this page and to the license, and say if you changed anything,
+- don't use them commercially, and
+- put adapted versions under the same license.
+
+The full text is in [`LICENSE-dictionaries.txt`](LICENSE-dictionaries.txt). It covers only the dictionaries, not the code or the pictures in this repository.

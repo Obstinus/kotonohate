@@ -17,13 +17,12 @@ from pathlib import Path
 from urllib.parse import quote
 
 from common import (
-    KANJI_LABELS, KIND_LABELS, LANGUAGES, NAME, as_hiragana, as_katakana, conjugations, furigana_parts, headwords,
-    kana_of, load_entries, plain_furigana, reading_key,
+    KANJI_LABELS, KIND_LABELS, LANGUAGES, LICENSE, NAME, REPOSITORY, as_hiragana, as_katakana, conjugations,
+    furigana_parts, headwords, kana_of, load_entries, plain_furigana, reading_key,
 )
 from inflect import inflects
 
 ROWS_PER_FILE = 10_000
-REPOSITORY = "https://github.com/friedrich-de/kotonohate"
 LATEST_RELEASE = f"{REPOSITORY}/releases/latest/download"
 
 TITLE = {
@@ -211,6 +210,7 @@ def write_dictionary(out, content, lang, revision, rows, tags, styles=""):
     files = {"index.json": {
         "title": TITLE[content, lang], "revision": revision, "format": 3, "sequenced": True,
         "author": NAME, "description": f"{DESCRIPTION[content, lang]}\n\n{HELP[lang]}",
+        "attribution": LICENSE,
         "sourceLanguage": "ja", "targetLanguage": lang, "url": REPOSITORY,
         "isUpdatable": True, "indexUrl": f"{LATEST_RELEASE}/{name}-index.json",
         "downloadUrl": f"{LATEST_RELEASE}/{name}.zip",

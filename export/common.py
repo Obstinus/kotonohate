@@ -7,6 +7,9 @@ from pathlib import Path
 ENTRIES = Path(__file__).resolve().parent.parent / "entries"
 NAME = "言ノ果テ"
 NAME_LATIN = "kotonohate"
+REPOSITORY = "https://github.com/friedrich-de/kotonohate"
+# What someone who shares a dictionary has to pass on. Written into the files that have a place for it.
+LICENSE = f"{NAME} ({NAME_LATIN}), CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), {REPOSITORY}"
 LANGUAGES = ("en", "ja")
 TITLES = {
     ("words", "en"): f"{NAME} Words (English)",

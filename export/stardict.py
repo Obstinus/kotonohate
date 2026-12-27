@@ -10,7 +10,7 @@ import struct
 import zipfile
 import zlib
 
-from common import LANGUAGES, NAME, NAME_LATIN, TITLES, date_of, load_entries, run
+from common import LANGUAGES, LICENSE, NAME, NAME_LATIN, TITLES, date_of, load_entries, run
 from lookup import lookup_table
 from markup import CSS, full_html
 
@@ -59,7 +59,7 @@ def dictionary_files(name, title, revision, entries, table, lang):
     info = (
         "StarDict's dict ifo file\nversion=2.4.2\n"
         f"bookname={title}\nwordcount={rows}\nidxfilesize={len(index)}\n"
-        f"author={NAME}\ndate={date_of(revision)}\nsametypesequence=h\n"
+        f"author={NAME}\ndescription={LICENSE}\ndate={date_of(revision)}\nsametypesequence=h\n"
     )
     return {f"{name}.ifo": info.encode(), f"{name}.idx": bytes(index), f"{name}.dict.dz": dictzip(bytes(data)),
             f"{name}.css": STYLE_SHEET.encode()}

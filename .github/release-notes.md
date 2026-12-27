@@ -9,3 +9,5 @@ Every file comes in two versions: `en` explains in English, `ja` in Japanese.
 | Kindle | `kotonohate-kindle-en.mobi` or `kotonohate-kindle-ja.mobi` |
 
 The README says how to install each of them. Yomitan reads the `-index.json` files to find updates, so you don't need to download those.
+
+The dictionaries are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): share and adapt them with credit, not commercially, and under the same license.

@@ -12,7 +12,7 @@ import zipfile
 import zlib
 from html import escape
 
-from common import LANGUAGES, NAME, NAME_LATIN, TITLES, date_of, load_entries, run
+from common import LANGUAGES, LICENSE, NAME, NAME_LATIN, TITLES, date_of, load_entries, run
 from lookup import home_texts, lookup_table
 from markup import CSS, full_html
 
@@ -83,7 +83,7 @@ def attributes(title, revision, **more):
     values = {
         "GeneratedByEngineVersion": "2.0", "RequiredEngineVersion": "2.0", "Encrypted": "No",
         "CreationDate": f"{int(year)}-{int(month)}-{int(day)}", "Compact": "No", "Compat": "No",
-        "KeyCaseSensitive": "No", "StripKey": "No", "Title": title, "Description": f"{NAME} {revision}",
+        "KeyCaseSensitive": "No", "StripKey": "No", "Title": title, "Description": f"{NAME} {revision}. {LICENSE}",
         "DataSourceFormat": "106", "StyleSheet": "", **more,
     }
     return " ".join(f'{name}="{escape(value)}"' for name, value in values.items())
