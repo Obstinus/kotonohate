@@ -1,11 +1,13 @@
 <p align="center">
-  <picture>
+  <a href="https://kotonohate.com"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/kotonohate-logo-still.webp">
     <img src="assets/kotonohate-logo.webp" width="1120" alt="言ノ果テ, kotonohate. A swordswoman in a black military coat, a chained dictionary at her side, raises her sword. Lightning runs into the blade, and her slash becomes the ノ of the title.">
-  </picture>
+  </picture></a>
 </p>
 
 <h1 align="center">The&nbsp;Final&nbsp;Japanese Learner's&nbsp;Dictionary</h1>
+
+<h3 align="center">Use it online: <a href="https://kotonohate.com">kotonohate.com</a></h3>
 
 <p align="center">
 <b>言ノ果テ</b> (<i>kotonohate</i>, "where words end") is a set of four dictionaries made for Japanese learners:<br>
