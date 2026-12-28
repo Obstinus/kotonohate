@@ -17,7 +17,10 @@ import zlib
 from html import unescape
 from pathlib import Path
 
-from common import FURIGANA, LANGUAGES, NAME_LATIN, as_hiragana, as_katakana, headwords, load_entries
+from common import (
+    FURIGANA,
+    LANGUAGES, NAME_LATIN, PARTIAL_LANGUAGES, as_hiragana, as_katakana, headwords, load_entries, translated,
+)
 
 # Conjugated forms that must lead to the word behind them.
 SAMPLE_FORMS = {
@@ -86,8 +89,8 @@ def check_links(articles, words):
 
 
 def check_yomitan(out, terms, kanji):
-    for lang in LANGUAGES:
-        for content, entries in (("terms", terms), ("kanji", kanji)):
+    for lang in LANGUAGES + PARTIAL_LANGUAGES:
+        for content, entries in (("terms", translated(terms, lang)), ("kanji", translated(kanji, lang))):
             name = f"{content}-{lang}.zip"
             wrong = []
             with zipfile.ZipFile(out / name) as z:
@@ -115,6 +118,8 @@ def check_yomitan(out, terms, kanji):
                         wrong.append(f"{word} has no reading")
                     rules.setdefault((word, reading), set()).add(rule)
                 for key, rule in SAMPLE_RULES.items():
+                    if lang in PARTIAL_LANGUAGES and key not in rules:
+                        continue  # not translated yet
                     if rules.get(key) != {rule}:
                         wrong.append(f"{key[0]} has the code {sorted(rules.get(key, []))}, not {rule or 'none'}")
                 text_of = {}

@@ -1,4 +1,4 @@
-"""Build the four Yomitan dictionaries from the entry files.
+"""Build the Yomitan dictionaries from the entry files.
 
     python3 export/yomitan.py OUT_FOLDER REVISION
 
@@ -17,25 +17,31 @@ from pathlib import Path
 from urllib.parse import quote
 
 from common import (
-    KANJI_LABELS, KIND_LABELS, LANGUAGES, LICENSE, NAME, REPOSITORY, as_hiragana, as_katakana, conjugations,
-    furigana_parts, headwords, kana_of, load_entries, plain_furigana, reading_key,
+    KANJI_LABELS, KIND_LABELS, LANGUAGES, LICENSE, NAME, PARTIAL_LANGUAGES, REPOSITORY, as_hiragana, as_katakana,
+    conjugations, furigana_parts, headwords, kana_of, load_entries, plain_furigana, reading_key, translated,
 )
 from inflect import inflects
 
 ROWS_PER_FILE = 10_000
-LATEST_RELEASE = f"{REPOSITORY}/releases/latest/download"
+# The Portuguese translation is published by a fork, so its updates and reports go there.
+HOMES = {"pt": "https://github.com/Obstinus/kotonohate"}
+CREDITS = {"pt": f"{LICENSE}. Tradução para o português: {HOMES['pt']}"}
 
 TITLE = {
     ("terms", "en"): f"{NAME} Words (English)",
     ("terms", "ja"): f"{NAME} ことば",
     ("kanji", "en"): f"{NAME} Kanji (English)",
     ("kanji", "ja"): f"{NAME} 漢字",
+    ("terms", "pt"): f"{NAME} Palavras (Português)",
+    ("kanji", "pt"): f"{NAME} Kanji (Português)",
 }
 DESCRIPTION = {
     ("terms", "en"): "One short explanation in English for each Japanese word, name and saying.",
     ("terms", "ja"): "ことば一つに短い説明を一つ。日本語で読む人のための辞書。",
     ("kanji", "en"): "One short explanation in English for each kanji.",
     ("kanji", "ja"): "漢字一字に短い説明を一つ。",
+    ("terms", "pt"): "Uma explicação curta em português para cada palavra, nome e ditado japonês. Tradução em andamento.",
+    ("kanji", "pt"): "Uma explicação curta em português para cada kanji. Tradução em andamento.",
 }
 # Shown below the description in Yomitan's list of dictionaries.
 HELP = {
@@ -43,6 +49,8 @@ HELP = {
           f"Found a mistake? Tell us at {REPOSITORY}/issues",
     "ja": "新しい版は、辞書一覧の「Check for Updates」から入手できます。\n"
           f"誤りにお気づきの際は、こちらでお知らせください。{REPOSITORY}/issues",
+    "pt": "Para uma versão mais nova, clique em “Check for Updates” na lista de dicionários.\n"
+          f"Achou um erro? Avise em {HOMES['pt']}/issues",
 }
 
 # Yomitan's category for each label, which sets its colour.
@@ -207,13 +215,15 @@ def kanji_rows(kanji, lang):
 
 def write_dictionary(out, content, lang, revision, rows, tags, styles=""):
     name = f"{content}-{lang}"
+    home = HOMES.get(lang, REPOSITORY)
+    latest_release = f"{home}/releases/latest/download"
     files = {"index.json": {
         "title": TITLE[content, lang], "revision": revision, "format": 3, "sequenced": True,
         "author": NAME, "description": f"{DESCRIPTION[content, lang]}\n\n{HELP[lang]}",
-        "attribution": LICENSE,
-        "sourceLanguage": "ja", "targetLanguage": lang, "url": REPOSITORY,
-        "isUpdatable": True, "indexUrl": f"{LATEST_RELEASE}/{name}-index.json",
-        "downloadUrl": f"{LATEST_RELEASE}/{name}.zip",
+        "attribution": CREDITS.get(lang, LICENSE),
+        "sourceLanguage": "ja", "targetLanguage": lang, "url": home,
+        "isUpdatable": True, "indexUrl": f"{latest_release}/{name}-index.json",
+        "downloadUrl": f"{latest_release}/{name}.zip",
     }}
     stem = "term_bank" if content == "terms" else "kanji_bank"
     for start in range(0, len(rows), ROWS_PER_FILE):
@@ -241,13 +251,13 @@ def main():
         sys.exit(__doc__)
     out, revision = Path(sys.argv[1]), sys.argv[2]
     terms, kanji = load_entries()
-    for lang in LANGUAGES:
+    for lang in LANGUAGES + PARTIAL_LANGUAGES:
         kind_tags = [
             [name, KIND_CATEGORIES[kind], 0, tooltip, 0] for kind, (name, tooltip) in KIND_LABELS[lang].items()
         ]
         stat_tags = [[key, "misc", i, label, 0] for i, (key, label) in enumerate(KANJI_LABELS[lang].items())]
-        write_dictionary(out, "terms", lang, revision, term_rows(terms, lang), kind_tags)
-        write_dictionary(out, "kanji", lang, revision, kanji_rows(kanji, lang), stat_tags, KANJI_STYLES)
+        write_dictionary(out, "terms", lang, revision, term_rows(translated(terms, lang), lang), kind_tags)
+        write_dictionary(out, "kanji", lang, revision, kanji_rows(translated(kanji, lang), lang), stat_tags, KANJI_STYLES)
 
 
 if __name__ == "__main__":

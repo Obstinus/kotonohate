@@ -11,6 +11,8 @@ REPOSITORY = "https://github.com/friedrich-de/kotonohate"
 # What someone who shares a dictionary has to pass on. Written into the files that have a place for it.
 LICENSE = f"{NAME} ({NAME_LATIN}), CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/), {REPOSITORY}"
 LANGUAGES = ("en", "ja")
+# Translations that don't cover every entry yet. Only Yomitan gets them, with the entries that are done.
+PARTIAL_LANGUAGES = ("pt",)
 TITLES = {
     ("words", "en"): f"{NAME} Words (English)",
     ("words", "ja"): f"{NAME} ことば",
@@ -34,10 +36,18 @@ KIND_LABELS = {
         "person": ("人物", "人名"),
         "idiom": ("成句", "慣用句・ことわざ・決まり文句"),
     },
+    "pt": {
+        "culture": ("cultura", "Cultura, costumes, história"),
+        "place": ("lugar", "Lugar"),
+        "work": ("obra", "Livro, filme ou outra obra"),
+        "person": ("pessoa", "Pessoa"),
+        "idiom": ("expressão", "Expressão, ditado ou frase feita"),
+    },
 }
 KANJI_LABELS = {
     "en": {"level": "Level", "strokes": "Strokes", "similar": "Similar"},
     "ja": {"level": "級", "strokes": "画数", "similar": "似た字"},
+    "pt": {"level": "Nível", "strokes": "Traços", "similar": "Parecidos"},
 }
 
 FURIGANA = re.compile(r"\{([^|{}]+)\|([^{}]+)\}")
@@ -74,6 +84,11 @@ def load_entries():
     terms = [e for path in ENTRIES.glob("terms/*.jsonl") for e in read_jsonl(path)]
     kanji = read_jsonl(ENTRIES / "kanji.jsonl")
     return sorted(terms, key=lambda e: e["id"]), sorted(kanji, key=lambda e: e["id"])
+
+
+def translated(entries, lang):
+    """The entries that have a text in this language."""
+    return [entry for entry in entries if lang in entry["text"]]
 
 
 def without_marks(text):

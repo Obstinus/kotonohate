@@ -18,7 +18,7 @@ A word is in the file named after the first kana of its reading (`shi.jsonl`, `j
 | `seldom` | those of the spellings and forms that usually stand for another word; looked up by them, this entry comes after the others: 先刻 is せんこく, and only now and then さっき |
 | `usual` | the commoner reading, when this entry is for a rarer one |
 | `kind` | `word`, `culture`, `place`, `work`, `person` or `idiom` |
-| `text` | the explanation, as `{"en": "…", "ja": "…"}`; more languages can be added as more keys |
+| `text` | the explanation, as `{"en": "…", "ja": "…"}`; more languages can be added as more keys. `pt` (Brazilian Portuguese) is under way and missing from most entries; exporters leave those out |
 | `facts` | a short line in the same shape for places, works and people, and for quoted lines and characters, such as “Novel, 1948, by {太宰治\|だざいおさむ}” |
 | `related` | a list of related words, which an exporter turns into links where it can |
 | `pos` | how the word inflects (`ichidan`, `godan-ru`, `i-adjective`, `suru`, `kuru`), for apps that look up conjugated forms; left out when it doesn't. Verbs in ずる count as `suru` |
