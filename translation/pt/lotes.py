@@ -1,0 +1,126 @@
+"""Lotes da tradução para o português: preparar, conferir e gravar.
+
+    python3 translation/pt/lotes.py prepara PASTA NOTA   cria PASTA/in/NNN.txt com as palavras de nota NOTA ou mais sem tradução
+    python3 PASTA/lotes.py confere NNN ...               confere PASTA/pt/NNN.txt
+    python3 translation/pt/lotes.py grava PASTA          grava em entries/ todo lote completo e sem erro
+
+A fila sai de entries/ (o que ainda não tem "pt"), então dá para retomar a qualquer momento.
+Os lotes são traduzidos seguindo GUIA.md, que "prepara" copia para a pasta junto com este arquivo.
+"""
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve()
+POR_LOTE = 108
+FURIGANA = re.compile(r"\{[^}]*\}")
+
+
+def arquivos():
+    return sorted((HERE.parents[2] / "entries" / "terms").glob("*.jsonl"))
+
+
+def prepara(pasta, nota):
+    fila = []
+    for arquivo in arquivos():
+        for linha in arquivo.open(encoding="utf-8"):
+            d = json.loads(linha)
+            if d.get("common", 0) >= nota and "pt" not in d["text"]:
+                fila.append(d)
+    fila.sort(key=lambda d: (-d["common"], d["id"]))
+    if (pasta / "in").exists():
+        sys.exit(f"{pasta}/in já existe; use uma pasta nova")
+    (pasta / "in").mkdir(parents=True)
+    (pasta / "pt").mkdir()
+    for nome in ("GUIA.md", "lotes.py"):
+        shutil.copy(HERE.parent / nome, pasta / nome)
+    (pasta / "fila.json").write_text(json.dumps([d["id"] for d in fila], ensure_ascii=False), encoding="utf-8")
+    for inicio in range(0, len(fila), POR_LOTE):
+        with open(pasta / "in" / f"{inicio // POR_LOTE + 1:03}.txt", "w", encoding="utf-8") as saida:
+            for n, d in enumerate(fila[inicio:inicio + POR_LOTE], inicio):
+                fatos = f" ||F {d['facts']['en']}" if "facts" in d else ""
+                saida.write(f"{n}\t{d['id']}\t{d['kind']}\t{d['text']['en']}{fatos}\n")
+    print(len(fila), "palavras em", -(-len(fila) // POR_LOTE), "lotes")
+
+
+def le(pasta, lote):
+    """O original e a tradução de um lote, por número, e os erros."""
+    entrada, saida, erros = {}, {}, []
+    for linha in open(pasta / "in" / f"{lote}.txt", encoding="utf-8"):
+        n, _, _, texto = linha.rstrip("\n").split("\t")
+        entrada[n] = texto
+    arquivo = pasta / "pt" / f"{lote}.txt"
+    if not arquivo.exists():
+        return entrada, saida, ["sem saída"]
+    for linha in arquivo.open(encoding="utf-8"):
+        achado = re.match(r"(\d+) (\S.*)$", linha.rstrip("\n"))
+        if not achado or achado[1] in saida:
+            erros.append(f"linha errada ou repetida: {linha[:60]!r}")
+        else:
+            saida[achado[1]] = achado[2]
+    erros += [f"{n} falta ou sobra" for n in entrada.keys() ^ saida.keys()]
+    for n in entrada.keys() & saida.keys():
+        en, pt = entrada[n].split(" ||F "), saida[n].split(" ||F ")
+        if len(en) != len(pt):
+            erros.append(f"{n} fatos")
+        for a, b in zip(en, pt):
+            if sorted(FURIGANA.findall(a)) != sorted(FURIGANA.findall(b)):
+                erros.append(f"{n} furigana")
+            if "—" in b:
+                erros.append(f"{n} travessão")
+    return entrada, saida, erros
+
+
+def confere(pasta, lotes):
+    ruim = False
+    for lote in lotes:
+        entrada, saida, erros = le(pasta, lote)
+        for erro in erros:
+            print(lote, "ERRO", erro)
+        for n in entrada.keys() & saida.keys():
+            if not 0.6 < len(saida[n]) / len(entrada[n]) < 1.7:
+                print(lote, n, "AVISO tamanho")
+        print(lote, len(saida), "de", len(entrada), "ERROS:", len(erros))
+        ruim = ruim or bool(erros)
+    sys.exit(ruim)
+
+
+def grava(pasta):
+    ids = json.loads((pasta / "fila.json").read_text(encoding="utf-8"))
+    pronto = {}
+    for arquivo in sorted((pasta / "pt").glob("[0-9]*.txt")):
+        _, saida, erros = le(pasta, arquivo.stem)
+        if erros:
+            print(arquivo.stem, "incompleto ou com erro, fica para depois")
+            continue
+        pronto.update({ids[int(n)]: texto for n, texto in saida.items()})
+    total = 0
+    for arquivo in arquivos():
+        linhas, mudou = [], False
+        for linha in arquivo.open(encoding="utf-8"):
+            if '"pt": ' not in linha:
+                d = json.loads(linha)
+                if d["id"] in pronto:
+                    texto, _, fatos = pronto[d["id"]].partition(" ||F ")
+                    d["text"]["pt"] = texto
+                    if fatos:
+                        d["facts"]["pt"] = fatos
+                    linha, mudou, total = json.dumps(d, ensure_ascii=False) + "\n", True, total + 1
+            linhas.append(linha)
+        if mudou:
+            arquivo.write_text("".join(linhas), encoding="utf-8")
+    print(total, "gravados")
+
+
+if __name__ == "__main__":
+    match sys.argv[1:]:
+        case ["prepara", pasta, nota]:
+            prepara(Path(pasta), int(nota))
+        case ["confere", *lotes] if lotes:
+            confere(HERE.parent, lotes)
+        case ["grava", pasta]:
+            grava(Path(pasta))
+        case _:
+            sys.exit(__doc__)
