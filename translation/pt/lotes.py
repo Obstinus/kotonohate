@@ -1,6 +1,9 @@
 """Lotes da tradução para o português: preparar, conferir e gravar.
 
     python3 translation/pt/lotes.py prepara PASTA NOTA   cria PASTA/in/NNN.txt com as palavras de nota NOTA ou mais sem tradução
+    python3 translation/pt/lotes.py enfileira ZIP LIMITE  grava em fila.txt o que falta entre as LIMITE palavras mais
+                                                          frequentes de um dicionário de frequência do Yomitan
+    python3 translation/pt/lotes.py prepara-fila PASTA LIMITE   cria os lotes a partir de fila.txt, até a posição LIMITE
     python3 PASTA/lotes.py confere NNN ...               confere PASTA/pt/NNN.txt
     python3 translation/pt/lotes.py grava PASTA          grava em entries/ todo lote completo e sem erro
 
@@ -11,10 +14,12 @@ import json
 import re
 import shutil
 import sys
+import zipfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve()
 POR_LOTE = 108
+FILA = HERE.parent / "fila.txt"
 FURIGANA = re.compile(r"\{[^}]*\}")
 
 
@@ -22,14 +27,60 @@ def arquivos():
     return sorted((HERE.parents[2] / "entries" / "terms").glob("*.jsonl"))
 
 
-def prepara(pasta, nota):
-    fila = []
+def faltam():
     for arquivo in arquivos():
         for linha in arquivo.open(encoding="utf-8"):
             d = json.loads(linha)
-            if d.get("common", 0) >= nota and "pt" not in d["text"]:
-                fila.append(d)
-    fila.sort(key=lambda d: (-d["common"], d["id"]))
+            if "pt" not in d["text"]:
+                yield d
+
+
+def hiragana(texto):
+    return "".join(chr(ord(c) - 96) if "ァ" <= c <= "ヶ" else c for c in texto)
+
+
+def enfileira(dicionario, limite):
+    """A posição de um verbete é a melhor entre a da sua leitura e as das suas grafias."""
+    posicoes = {}
+    with zipfile.ZipFile(dicionario) as z:
+        for nome in z.namelist():
+            if not nome.startswith("term_meta_bank"):
+                continue
+            for palavra, modo, dado in json.loads(z.read(nome)):
+                if modo != "freq":
+                    continue
+                leitura, valor = palavra, dado
+                if isinstance(dado, dict) and "frequency" in dado:
+                    leitura, valor = dado["reading"], dado["frequency"]
+                valor = valor["value"] if isinstance(valor, dict) else valor
+                chave = palavra, hiragana(leitura)
+                posicoes[chave] = min(valor, posicoes.get(chave, valor))
+    fila = []
+    for d in faltam():
+        leitura = hiragana(d.get("reading", d["word"]))
+        achadas = [posicoes[g, leitura] for g in [d["word"], *d.get("spellings", [])] if (g, leitura) in posicoes]
+        if achadas and min(achadas) <= limite:
+            fila.append((min(achadas), d["id"]))
+    fila.sort()
+    FILA.write_text("".join(f"{posicao}\t{id}\n" for posicao, id in fila), encoding="utf-8")
+    print(len(fila), "palavras na fila")
+
+
+def prepara_fila(pasta, limite):
+    ordem = {}
+    for linha in FILA.open(encoding="utf-8"):
+        posicao, id = linha.rstrip("\n").split("\t")
+        if int(posicao) <= limite:
+            ordem[id] = len(ordem)
+    monta(pasta, sorted((d for d in faltam() if d["id"] in ordem), key=lambda d: ordem[d["id"]]))
+
+
+def prepara(pasta, nota):
+    fila = [d for d in faltam() if d.get("common", 0) >= nota]
+    monta(pasta, sorted(fila, key=lambda d: (-d["common"], d["id"])))
+
+
+def monta(pasta, fila):
     if (pasta / "in").exists():
         sys.exit(f"{pasta}/in já existe; use uma pasta nova")
     (pasta / "in").mkdir(parents=True)
@@ -118,6 +169,10 @@ if __name__ == "__main__":
     match sys.argv[1:]:
         case ["prepara", pasta, nota]:
             prepara(Path(pasta), int(nota))
+        case ["enfileira", dicionario, limite]:
+            enfileira(dicionario, int(limite))
+        case ["prepara-fila", pasta, limite]:
+            prepara_fila(Path(pasta), int(limite))
         case ["confere", *lotes] if lotes:
             confere(HERE.parent, lotes)
         case ["grava", pasta]:
