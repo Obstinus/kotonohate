@@ -19,7 +19,7 @@ from pathlib import Path
 
 from common import (
     FURIGANA, LANGUAGES, NAME_LATIN, PARTIAL_LANGUAGES, as_hiragana, as_katakana, comes_last, headwords, kana_of,
-    load_entries, translated,
+    load_entries, translated, with_extras,
 )
 from yomitan import UNSEEN
 
@@ -95,7 +95,7 @@ def check_links(articles, words):
 
 def check_yomitan(out, terms, kanji):
     for lang in LANGUAGES + PARTIAL_LANGUAGES:
-        for content, entries in (("terms", translated(terms, lang)), ("kanji", translated(kanji, lang))):
+        for content, entries in (("terms", with_extras(terms, lang)), ("kanji", translated(kanji, lang))):
             name = f"{content}-{lang}.zip"
             wrong = []
             with zipfile.ZipFile(out / name) as z:

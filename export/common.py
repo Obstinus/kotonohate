@@ -13,6 +13,8 @@ LICENSE = f"{NAME} ({NAME_LATIN}), CC BY-NC-SA 4.0 (https://creativecommons.org/
 LANGUAGES = ("en", "ja")
 # Translations that don't cover every entry yet. Only Yomitan gets them, with the entries that are done.
 PARTIAL_LANGUAGES = ("pt",)
+# Entries that only one language has.
+EXTRAS = {"pt": ENTRIES.parent / "translation" / "pt" / "extras.jsonl"}
 TITLES = {
     ("words", "en"): f"{NAME} Words (English)",
     ("words", "ja"): f"{NAME} ことば",
@@ -132,6 +134,30 @@ def load_entries():
 def translated(entries, lang):
     """The entries that have a text in this language."""
     return [entry for entry in entries if lang in entry["text"]]
+
+
+def with_extras(terms, lang):
+    """The entries that have a text in this language, then those that only this language has.
+
+    A line of an extras file is an entry whose text and facts are in that language alone, or a
+    spelling with the id of the entry to show for it: {"word": "笑いだす", "reading": "わらいだす", "same": "笑い出す|わらいだす"}.
+    """
+    entries = translated(terms, lang)
+    if lang not in EXTRAS:
+        return entries
+    by_id = {entry["id"]: entry for entry in entries}
+    extras = []
+    for extra in read_jsonl(EXTRAS[lang]):
+        entry = {"id": f"{extra['word']}|{extra.get('reading', '')}|{lang}", "common": 0, **extra}
+        if "same" in extra:
+            same = by_id.get(extra["same"])
+            if not same:
+                continue  # not translated yet
+            entry.update({key: same[key] for key in ("kind", "text", "facts", "pos", "related") if key in same})
+        else:
+            entry.update({key: {lang: extra[key]} for key in ("text", "facts") if key in extra})
+        extras.append(entry)
+    return entries + extras
 
 
 def without_marks(text):

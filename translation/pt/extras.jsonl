@@ -1,0 +1,840 @@
+{"word": "蒼崎青子", "reading": "あおざきあおこ", "forms": [{"word": "青子", "reading": "あおこ"}], "kind": "person", "text": "A heroína do jogo: presidente do conselho estudantil do colégio de {三咲|みさき}, brava, direta e aprendiz de magia há dois anos. Mora numa mansão no alto do morro com {有珠|ありす}. Também aparece em {月姫|つきひめ}.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜", "月姫"], "common": 15}
+{"word": "久遠寺有珠", "reading": "くおんじありす", "forms": [{"word": "有珠", "reading": "ありす"}], "kind": "person", "text": "Jovem bruxa de cabelo preto curto, calada e orgulhosa, que mora na mansão do alto do morro com {青子|あおこ} e a ensina. O nome se lê como \"Alice\". Suas criaturas mágicas vêm de contos e cantigas infantis inglesas.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "久遠寺", "reading": "くおんじ", "kind": "person", "text": "Em {魔法使|まほうつか}いの{夜|よる}, o sobrenome de {有珠|ありす} e, por extensão, a mansão em que ela mora, {久遠寺邸|くおんじてい}. {久遠|くおん} é \"eternidade\". Fora do jogo, é o nome de um templo budista no monte {身延|みのぶ}.", "facts": "Sobrenome no jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "静希草十郎", "reading": "しずきそうじゅうろう", "forms": [{"word": "草十郎", "reading": "そうじゅうろう"}, {"word": "静希", "reading": "しずき"}], "kind": "person", "text": "O protagonista do jogo: rapaz tranquilo e sincero que cresceu numa montanha sem eletricidade e acaba de se mudar para a cidade, onde tudo o espanta. Entra no colégio de {青子|あおこ} como aluno transferido.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "蒼崎橙子", "reading": "あおざきとうこ", "forms": [{"word": "橙子", "reading": "とうこ"}], "kind": "person", "text": "A irmã de {青子|あおこ}, quatro anos mais velha e maga de grande talento. Muda de jeito conforme está de óculos ou sem eles. Também é personagem central de {空|から}の{境界|きょうかい}.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜", "空の境界"], "common": 15}
+{"word": "蒼崎", "reading": "あおざき", "spellings": ["青崎"], "kind": "person", "text": "O sobrenome das irmãs {青子|あおこ} e {橙子|とうこ}, de uma família de magos que cuida das terras de {三咲|みさき}. É escrito com {蒼|あお}, um azul pálido ou profundo.", "facts": "Família do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "木乃美芳助", "reading": "きのみほうすけ", "forms": [{"word": "木乃美", "reading": "きのみ"}, {"word": "芳助", "reading": "ほうすけ"}], "kind": "person", "text": "Colega de classe de {草十郎|そうじゅうろう}: bonito, animado e louco por garotas, cheio de planos que costumam dar errado. Trabalha no mesmo bico que ele.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "槻司鳶丸", "reading": "つきじとびまる", "forms": [{"word": "鳶丸", "reading": "とびまる"}, {"word": "槻司", "reading": "つきじ"}], "kind": "person", "text": "Vice-presidente do conselho estudantil, de família rica, mas de fala e modos rudes. Trata todo mundo de igual para igual e vira amigo de {草十郎|そうじゅうろう}.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "久万梨金鹿", "reading": "くまりこじか", "forms": [{"word": "金鹿", "reading": "こじか"}, {"word": "久万梨", "reading": "くまり"}], "kind": "person", "text": "Tesoureira do conselho estudantil e amiga de {青子|あおこ}: realista, fria e difícil de abalar. A família tem um restaurante chinês. O nome se escreve com os kanji de \"cervo dourado\".", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "文柄詠梨", "reading": "ふみづかえいり", "forms": [{"word": "詠梨", "reading": "えいり"}, {"word": "文柄", "reading": "ふみづか"}], "kind": "person", "text": "O padre da igreja {合田|ごうだ}, alto e de fala mansa, que às vezes solta uma crítica afiada. Conhece a família {蒼崎|あおざき} há muito tempo.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "周瀬律架", "reading": "すせりつか", "forms": [{"word": "律架", "reading": "りつか"}, {"word": "周瀬", "reading": "すせ"}], "kind": "person", "text": "Moça que trabalha na igreja {合田|ごうだ}, irmã gêmea de {唯架|ゆいか}. É preguiçosa e relaxada, mas generosa e querida por quem a cerca.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "周瀬唯架", "reading": "すせゆいか", "forms": [{"word": "唯架", "reading": "ゆいか"}], "kind": "person", "text": "Freira da igreja {合田|ごうだ}, irmã gêmea de {律架|りつか} e o oposto dela: séria e rigorosa. Quase não enxerga, mas tem os outros sentidos muito aguçados.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "山城和樹", "reading": "やましろかずき", "kind": "person", "text": "Professor de japonês moderno, responsável pela turma de {草十郎|そうじゅうろう} e pelo conselho estudantil. É jovem e gentil, mas pouco dedicado ao trabalho.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "土桔由里彦", "reading": "ときつゆりひこ", "forms": [{"word": "由里彦", "reading": "ゆりひこ"}], "kind": "person", "text": "Ex-dono da fábrica de pães トッパン e criador de um parque de diversões que fechou. Homem excêntrico, que se diz artista.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "槻司喜実國", "reading": "つきじきみくに", "forms": [{"word": "喜実國", "reading": "きみくに"}], "kind": "person", "text": "O avô de {鳶丸|とびまる} e chefe da família {槻司|つきじ}, influente em {三咲|みさき}.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "ルゥ・ベオウルフ", "reading": "るぅべおうるふ", "forms": [{"word": "ベオ", "reading": "べお"}, {"word": "ルゥ", "reading": "るぅ"}], "kind": "person", "text": "Criança de cabelo dourado que acompanha {橙子|とうこ}, quase sempre chamada só de ベオ. O nome vem do herói do poema épico inglês antigo Beowulf.", "facts": "Personagem do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "三咲町", "reading": "みさきちょう", "forms": [{"word": "三咲", "reading": "みさき"}], "kind": "place", "text": "A cidadezinha cheia de ladeiras, entre montanhas, onde se passa {魔法使|まほうつか}いの{夜|よる}. Faz parte da cidade de {三咲|みさき} e também serve de cenário para a {月姫|つきひめ} original.", "facts": "Lugar fictício do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜", "月姫"], "common": 15}
+{"word": "礼園女学院", "reading": "れいえんじょがくいん", "forms": [{"word": "礼園", "reading": "れいえん"}], "kind": "place", "text": "Colégio particular para moças, prestigioso e com internato, em que {有珠|ありす} estuda. O uniforme lembra um hábito de freira. Aparece também em {空|から}の{境界|きょうかい}.", "facts": "Lugar fictício do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜", "空の境界"], "common": 15}
+{"word": "プロイキッシャー", "reading": "ぷろいきっしゃー", "forms": [{"word": "プロイ", "reading": "ぷろい"}], "kind": "culture", "text": "As criaturas mágicas de {有珠|ありす}, inspiradas em contos e cantigas infantis; escreve-se também {童話|どうわ}の{怪物|かいぶつ}, \"monstros de contos de fada\". A forma curta é プロイ.", "facts": "Termo do jogo {魔法使|まほうつか}いの{夜|よる}", "related": ["魔法使いの夜"], "common": 15}
+{"word": "大源", "reading": "まな", "kind": "culture", "text": "Nas obras da TYPE-MOON, a energia mágica que existe na natureza, no ar e na terra, escrita com os kanji de \"grande fonte\" e lida マナ, \"mana\". Opõe-se a {小源|オド}, a que cada ser vivo produz.", "facts": "Termo das obras da TYPE-MOON", "related": ["魔法使いの夜"], "common": 15}
+{"word": "だった", "kind": "word", "text": "Era, foi, estava. Passado de だ, a cópula informal, depois de substantivo ou adjetivo em な: {静|しず}かだった, estava quieto. A forma polida é でした.", "common": 2}
+{"word": "でもある", "kind": "word", "text": "É também, é ao mesmo tempo. Acrescenta uma segunda identidade ou qualidade: {友人|ゆうじん}でもある, é também um amigo. É である com も no meio.", "common": 2}
+{"word": "話をする", "reading": "はなしをする", "kind": "word", "pos": "suru", "text": "Conversar ou contar algo. É mais neutro que {話|はな}す e aceita um complemento antes: {仕事|しごと}の話をする, falar de trabalho.", "common": 2}
+{"word": "歩きだす", "reading": "あるきだす", "spellings": ["歩き出す"], "kind": "word", "pos": "godan-su", "text": "Começar a andar, pôr-se a caminho. Junta {歩|ある}く, andar, com だす, que marca o início de uma ação, muitas vezes repentino.", "common": 2}
+{"word": "何もない", "reading": "なにもない", "spellings": ["何も無い"], "kind": "word", "pos": "i-adjective", "text": "Não há nada, não ter nada. Pode ser um lugar vazio, a falta de planos ou de novidades: 何もない{部屋|へや}, um quarto sem nada.", "common": 2}
+{"word": "本気で", "reading": "ほんきで", "kind": "word", "text": "A sério, de verdade, para valer. Indica que a pessoa não está brincando nem se poupando: 本気で{怒|おこ}る, ficar bravo de verdade.", "common": 2}
+{"word": "信じられない", "reading": "しんじられない", "kind": "word", "text": "Inacreditável, \"não dá para acreditar\". Dito sozinho, é exclamação de espanto ou de indignação. É a forma negativa de {信|しん}じられる, poder acreditar.", "common": 2}
+{"word": "一秒", "reading": "いちびょう", "kind": "word", "text": "Um segundo. Também aparece como imagem de tempo mínimo: 一秒でも{早|はや}く, o quanto antes, nem que seja um segundo mais cedo.", "common": 2}
+{"word": "その中", "reading": "そのなか", "kind": "word", "text": "Dentro disso, lá dentro; também \"entre eles\", quando se fala de um grupo já citado: その中で, dentre esses.", "common": 2}
+{"word": "男子生徒", "reading": "だんしせいと", "kind": "word", "text": "Aluno, estudante do sexo masculino, em geral do fundamental II ou do ensino médio. O par feminino é {女子生徒|じょしせいと}.", "common": 2}
+{"word": "西館", "reading": "にしかん", "kind": "word", "text": "Ala oeste, prédio oeste de um conjunto, como hotel, escola, hospital ou loja. O oposto é {東館|ひがしかん}, a ala leste.", "common": 2}
+{"word": "になると", "kind": "word", "text": "Quando chega a, quando se trata de: {夜|よる}になると, quando anoitece; お{金|かね}のことになると, quando o assunto é dinheiro.", "common": 2}
+{"word": "初めから", "reading": "はじめから", "kind": "word", "text": "Desde o começo, desde o princípio; também \"do zero\", ao refazer algo. Muitas vezes frisa que a coisa já era assim antes de tudo: 初めから{知|し}っていた, eu já sabia desde o início.", "common": 2}
+{"word": "数秒", "reading": "すうびょう", "kind": "word", "text": "Alguns segundos, em geral de dois ou três a uns seis. {数|すう} antes de um contador quer dizer \"alguns\", como em {数分|すうふん} e {数日|すうじつ}.", "common": 2}
+{"word": "東館", "reading": "ひがしかん", "kind": "word", "text": "Ala leste, prédio leste de um conjunto, como hotel, escola, hospital ou loja. O oposto é {西館|にしかん}, a ala oeste.", "common": 2}
+{"word": "三十分", "reading": "さんじゅっぷん", "kind": "word", "text": "Trinta minutos, meia hora. Também se lê さんじっぷん. Depois de uma hora indica o horário, mas nesse caso {半|はん}, \"e meia\", é mais comum.", "common": 2}
+{"word": "変わらない", "reading": "かわらない", "kind": "word", "text": "Não muda, continua igual; numa comparação, \"não faz diferença\", \"dá no mesmo\". É a forma negativa de {変|か}わる, mudar.", "common": 2}
+{"word": "誰にも", "reading": "だれにも", "kind": "word", "text": "A ninguém, para ninguém, por ninguém. Pede verbo na negativa: 誰にも{言|い}わない, não contar a ninguém. Para \"a qualquer um\", o comum é {誰|だれ}にでも.", "common": 2}
+{"word": "数分", "reading": "すうふん", "kind": "word", "text": "Alguns minutos. {数|すう} antes de um contador quer dizer \"alguns\", em geral de dois ou três a uns seis: 数分で{終|お}わる, acabar em poucos minutos.", "common": 2}
+{"word": "何倍も", "reading": "なんばいも", "kind": "word", "text": "Muitas vezes mais, várias vezes. Serve para comparar tamanho, força ou quantidade: 何倍も{強|つよ}い, muitas vezes mais forte.", "common": 2}
+{"word": "しようとする", "kind": "word", "pos": "suru", "text": "Tentar fazer ou estar prestes a fazer. É a forma volitiva de する, しよう, com とする. Foca a intenção ou o instante antes da ação, que muitas vezes não se completa.", "common": 2}
+{"word": "言葉にする", "reading": "ことばにする", "kind": "word", "pos": "suru", "text": "Pôr em palavras, dizer em voz alta o que se sente ou pensa. É comum com sentimentos difíceis de exprimir: {言葉|ことば}にできない, não consigo pôr em palavras.", "common": 2}
+{"word": "この中", "reading": "このなか", "kind": "word", "text": "Aqui dentro, dentro disto; também \"entre estes\", ao apontar para um grupo: この中に{犯人|はんにん}がいる, o culpado está entre nós.", "common": 2}
+{"word": "何度か", "reading": "なんどか", "kind": "word", "text": "Algumas vezes, umas quantas vezes. Número pequeno e indefinido. Compare com {何度|なんど}も, que quer dizer \"muitas vezes\".", "common": 2}
+{"word": "今も", "reading": "いまも", "kind": "word", "text": "Ainda hoje, agora também. Diz que algo continua como antes: 今も{覚|おぼ}えている, ainda me lembro. {今|いま}でも é parecido e realça mais o contraste com o passado.", "common": 2}
+{"word": "水泳部", "reading": "すいえいぶ", "kind": "word", "text": "Clube ou equipe de natação de uma escola ou faculdade. {部|ぶ} indica o clube de atividades extracurriculares.", "common": 2}
+{"word": "なければ", "spellings": ["無ければ"], "kind": "word", "text": "Se não houver, se não tiver. É a condicional de ない. Depois da base negativa de um verbo, quer dizer \"se não\" e também encurta なければならない, ter que: {行|い}かなければ, preciso ir.", "common": 2}
+{"word": "一日目", "reading": "いちにちめ", "kind": "word", "text": "O primeiro dia de uma sequência, como viagem, evento ou prova. {目|め} depois de um contador forma o ordinal: {二日目|ふつかめ}, o segundo dia.", "common": 2}
+{"word": "そうじゃなくて", "kind": "word", "text": "Não é isso, não foi o que eu quis dizer. Corrige o que o outro entendeu e abre caminho para a explicação certa. É a forma falada de そうではなくて.", "common": 2}
+{"word": "パチンコ店", "reading": "ぱちんこてん", "kind": "word", "text": "Casa de pachinko, salão com fileiras de máquinas de bolinhas de metal, meio jogo de azar, meio fliperama. No dia a dia também se diz パチンコ{屋|や}.", "common": 2}
+{"word": "ヒト形", "reading": "ひとがた", "kind": "word", "text": "Forma humana, figura com formato de gente. É outra grafia de {人型|ひとがた}. O ヒト em katakana dá um ar de termo biológico, o ser humano como espécie.", "common": 2}
+{"word": "納得のいく", "reading": "なっとくのいく", "kind": "word", "pos": "godan-ku", "text": "Que convence, que satisfaz, com que a pessoa fica em paz: 納得のいく{説明|せつめい}, uma explicação convincente. Costuma vir antes do substantivo; com が, vira {納得|なっとく}がいく.", "common": 2}
+{"word": "と同じように", "reading": "とおなじように", "kind": "word", "text": "Do mesmo jeito que, assim como. Vem depois do termo de comparação: いつもと同じように, como sempre. Também se diz {同|おな}じように sozinho, \"igualmente\".", "common": 2}
+{"word": "年後", "reading": "ねんご", "kind": "word", "text": "Anos depois, daqui a tantos anos. Usa-se sempre com um número antes: {三年後|さんねんご}, três anos depois. O contrário é {年前|ねんまえ}, anos atrás.", "common": 2}
+{"word": "便利さ", "reading": "べんりさ", "kind": "word", "text": "Praticidade, conveniência, o quanto algo é útil. O さ transforma o adjetivo {便利|べんり}, prático, em substantivo.", "common": 2}
+{"word": "あんまりに", "kind": "word", "text": "Demais, excessivamente, tanto que. Variante mais falada e enfática de あまりに: あんまりに{静|しず}かで, de tão quieto que estava.", "common": 2}
+{"word": "一度だけ", "reading": "いちどだけ", "kind": "word", "text": "Uma única vez, só uma vez. Serve para o passado e para pedidos: 一度だけ{会|あ}った, só o vi uma vez. {一度|いちど}きり dá mais a ideia de que não haverá outra.", "common": 2}
+{"word": "柄にもなく", "reading": "がらにもなく", "kind": "idiom", "text": "Fora do seu feitio, contra o próprio jeito de ser. Comenta uma atitude que não combina com a pessoa, muitas vezes ela mesma: 柄にもなく{緊張|きんちょう}した, fiquei nervoso, o que não é do meu feitio.", "common": 2}
+{"word": "彼自身", "reading": "かれじしん", "kind": "word", "text": "Ele mesmo, ele próprio. {自身|じしん} depois de um pronome ou nome dá ênfase: 彼自身の{言葉|ことば}, as palavras dele mesmo.", "common": 2}
+{"word": "なくても", "kind": "word", "text": "Mesmo sem, mesmo que não haja. Depois da base negativa de um verbo, \"mesmo sem fazer\": {言|い}わなくても, mesmo sem dizer. なくてもいい quer dizer \"não precisa\".", "common": 2}
+{"word": "冷静になる", "reading": "れいせいになる", "kind": "word", "pos": "godan-ru", "text": "Acalmar-se, esfriar a cabeça, voltar a pensar com clareza. No imperativo, {冷静|れいせい}になれ, serve para conter alguém exaltado.", "common": 2}
+{"word": "目を閉じる", "reading": "めをとじる", "kind": "word", "pos": "ichidan", "text": "Fechar os olhos. Também se diz {目|め}をつぶる, que além disso tem o sentido de \"fazer vista grossa\".", "common": 2}
+{"word": "ここから", "kind": "word", "text": "Daqui, a partir daqui. Serve para lugar, tempo ou ponto de uma história: ここから{出|だ}して, me tira daqui; ここからが{本番|ほんばん}だ, agora é que é para valer.", "common": 2}
+{"word": "必要ない", "reading": "ひつようない", "kind": "word", "pos": "i-adjective", "text": "Não é necessário, não precisa. Forma falada de {必要|ひつよう}がない, sem o が. Como resposta a uma oferta, pode soar seco.", "common": 2}
+{"word": "階段を下りる", "reading": "かいだんをおりる", "spellings": ["階段をおりる"], "kind": "word", "pos": "ichidan", "text": "Descer a escada. O を marca o lugar por onde se passa. O contrário é {階段|かいだん}を{上|のぼ}る ou {上|あ}がる, subir a escada.", "common": 2}
+{"word": "この場合", "reading": "このばあい", "kind": "word", "text": "Neste caso, nesta situação. Restringe o que se diz às circunstâncias de agora: この場合は{仕方|しかた}ない, neste caso não há o que fazer.", "common": 2}
+{"word": "眼鏡を外す", "reading": "めがねをはずす", "kind": "word", "pos": "godan-su", "text": "Tirar os óculos. O verbo é {外|はず}す, desprender. Para pôr os óculos, diz-se {眼鏡|めがね}をかける.", "common": 2}
+{"word": "数分後", "reading": "すうふんご", "kind": "word", "text": "Alguns minutos depois, dali a poucos minutos. Comum em narração para marcar um pequeno salto de tempo.", "common": 2}
+{"word": "予想以上", "reading": "よそういじょう", "kind": "word", "text": "Mais do que o esperado, além do previsto. Serve para o bem e para o mal: 予想以上に{難|むずか}しい, mais difícil do que eu imaginava.", "common": 2}
+{"word": "そうでない", "kind": "word", "text": "Que não é assim, que não é o caso. Contrasta com algo já dito: そうでない{人|ひと}, quem não é assim; そうでないと, senão, caso contrário.", "common": 2}
+{"word": "見渡せる", "reading": "みわたせる", "kind": "word", "pos": "ichidan", "text": "Dar para ver tudo ao redor, ter vista ampla. É a forma potencial de {見渡|みわた}す, correr os olhos por: {町|まち}を見渡せる{丘|おか}, uma colina com vista para a cidade toda.", "common": 2}
+{"word": "子供の頃", "reading": "こどものころ", "spellings": ["子供のころ"], "kind": "word", "text": "Na infância, quando criança. Usa-se com ou sem に: 子供の頃から, desde criança. {幼|おさな}い{頃|ころ} é parecido, um pouco mais literário.", "common": 2}
+{"word": "でしかない", "kind": "word", "pos": "i-adjective", "text": "Não passa de, é apenas. Reduz a coisa ao que vem antes: {噂|うわさ}でしかない, não passa de boato. É mais enfático que だけだ.", "common": 2}
+{"word": "様子を見る", "reading": "ようすをみる", "spellings": ["様子見る"], "kind": "word", "pos": "ichidan", "text": "Observar a situação, esperar para ver no que dá antes de agir. Também é ver como alguém está: médicos usam para \"vamos acompanhar a evolução\".", "common": 2}
+{"word": "んっ", "kind": "word", "text": "Hum, hã, ngh. Som abafado de quem estranha algo, faz força, sente dor ou prende a voz. O っ marca o corte seco no fim.", "common": 2}
+{"word": "子供たち", "reading": "こどもたち", "kind": "word", "text": "As crianças; também os filhos de alguém. たち marca o plural e deixa claro que são várias, já que {子供|こども} sozinho pode ser uma só.", "common": 2}
+{"word": "速く", "reading": "はやく", "kind": "word", "text": "Rapidamente, depressa. Forma adverbial de {速|はや}い, rápido, para velocidade. Para \"cedo\" ou \"logo\", a grafia costuma ser {早|はや}く.", "common": 2}
+{"word": "二人分", "reading": "ふたりぶん", "kind": "word", "text": "Porção ou parte para duas pessoas, o equivalente a dois: 二人分の{食事|しょくじ}, comida para dois. {分|ぶん} indica a parte que cabe a cada um.", "common": 2}
+{"word": "留守中", "reading": "るすちゅう", "kind": "word", "text": "Durante a ausência, enquanto a pessoa está fora de casa: 留守中に{誰|だれ}か{来|き}た, veio alguém enquanto não havia ninguém em casa.", "common": 2}
+{"word": "十回", "reading": "じゅっかい", "kind": "word", "text": "Dez vezes. Também se lê じっかい, leitura mais tradicional. {回|かい} conta quantas vezes algo acontece.", "common": 2}
+{"word": "風の音", "reading": "かぜのおと", "kind": "word", "text": "O som do vento. Em narração, costuma marcar o silêncio do lugar, quando não se ouve mais nada: 風の音だけ, só o barulho do vento.", "common": 2}
+{"word": "つまらなそう", "spellings": ["詰まらなそう"], "kind": "word", "text": "Com cara de tédio, com ar de quem não está achando graça; também \"parece chato\". Vem de つまらない com そう, \"parecer\": つまらなそうな{顔|かお}, cara de tédio.", "common": 2}
+{"word": "約束を守る", "reading": "やくそくをまもる", "kind": "word", "pos": "godan-ru", "text": "Cumprir a promessa, honrar o combinado. {守|まも}る aqui é \"respeitar\", não \"proteger\". O contrário é {約束|やくそく}を{破|やぶ}る, quebrar a promessa.", "common": 2}
+{"word": "質問をする", "reading": "しつもんをする", "kind": "word", "pos": "suru", "text": "Fazer uma pergunta. O mesmo que {質問|しつもん}する. Um pouco mais formal que {聞|き}く, perguntar.", "common": 2}
+{"word": "数時間", "reading": "すうじかん", "kind": "word", "text": "Algumas horas. {数|すう} antes de um contador quer dizer \"alguns\", em geral de dois ou três a uns seis: 数時間{後|ご}, algumas horas depois.", "common": 2}
+{"word": "何なのか", "reading": "なんなのか", "kind": "word", "text": "O que é, o que vem a ser. Pergunta encaixada em outra frase: {何|なに}が何なのかわからない, não entendo mais nada do que está acontecendo.", "common": 2}
+{"word": "変わっている", "reading": "かわっている", "spellings": ["変わってる"], "kind": "word", "pos": "ichidan", "text": "Ser esquisito, fora do comum, diferente dos outros; dito de alguém, é \"excêntrico\". Também quer dizer \"ter mudado\", conforme o contexto. Na fala vira {変|か}わってる.", "common": 2}
+{"word": "生き続ける", "reading": "いきつづける", "kind": "word", "pos": "ichidan", "text": "Continuar vivo, seguir vivendo. Também em sentido figurado, de quem ou do que permanece: {心|こころ}の{中|なか}で生き続ける, continuar vivo no coração.", "common": 2}
+{"word": "信用できる", "reading": "しんようできる", "kind": "word", "pos": "ichidan", "text": "Ser confiável, dar para confiar. {信用|しんよう} é a confiança baseada em histórico e provas; {信頼|しんらい} é mais afetiva e voltada para o futuro.", "common": 2}
+{"word": "だったろう", "kind": "word", "text": "Devia ser, deve ter sido. Suposição sobre o passado, de だった com ろう; o mesmo que だっただろう. Com entonação de pergunta, busca concordância: \"não era?\".", "common": 2}
+{"word": "十一時", "reading": "じゅういちじ", "kind": "word", "text": "Onze horas. Pode ser da manhã ou da noite; para esclarecer, usa-se {午前|ごぜん}, antes do meio-dia, ou {午後|ごご}, depois.", "common": 2}
+{"word": "何かあったの", "reading": "なにかあったの", "kind": "word", "text": "Aconteceu alguma coisa? Pergunta informal, em geral de preocupação, ao notar alguém estranho. Na forma polida, {何|なに}かあったんですか.", "common": 2}
+{"word": "何なん", "reading": "なんなん", "kind": "word", "text": "O que é isso, qual é. Pedaço de {何|なん}なんだ ou 何なんですか, \"o que é, afinal?\". Dito sozinho, é informal, com sabor de Kansai, e costuma mostrar irritação ou espanto.", "common": 2}
+{"word": "最終的に", "reading": "さいしゅうてきに", "kind": "word", "text": "No fim das contas, por fim, em última instância. Fala do resultado depois de todo o processo: 最終的に{決|き}める, tomar a decisão final.", "common": 2}
+{"word": "ＣＤ", "reading": "しーでぃー", "kind": "word", "text": "CD, disco compacto. Em japonês lê-se シーディー. Muito usado para música; um álbum ou single físico costuma ser chamado simplesmente de CD.", "common": 2}
+{"word": "走り続ける", "reading": "はしりつづける", "kind": "word", "pos": "ichidan", "text": "Continuar correndo, correr sem parar. つづける depois da base de um verbo indica ação que prossegue. Vale também para veículos e, no figurado, para quem não descansa.", "common": 2}
+{"word": "深い霧", "reading": "ふかいきり", "kind": "word", "text": "Nevoeiro denso, neblina fechada. Em japonês a neblina é \"funda\", {深|ふか}い, e não \"densa\"; {濃|こ}い{霧|きり} também é usado.", "common": 2}
+{"word": "見続ける", "reading": "みつづける", "kind": "word", "pos": "ichidan", "text": "Continuar olhando, não tirar os olhos de; também assistir ou acompanhar sem parar: {夢|ゆめ}を見続ける, continuar sonhando.", "common": 2}
+{"word": "正面玄関", "reading": "しょうめんげんかん", "kind": "word", "text": "Entrada principal, a porta da frente de um prédio, como escola, hotel ou hospital. Opõe-se a {裏口|うらぐち}, a porta dos fundos.", "common": 2}
+{"word": "どこにもない", "spellings": ["何処にもない"], "kind": "word", "pos": "i-adjective", "text": "Não está em lugar nenhum, não existe em parte alguma. Diz-se do que sumiu ou do que é único. Para pessoas e animais, usa-se どこにもいない.", "common": 2}
+{"word": "挨拶を交わす", "reading": "あいさつをかわす", "kind": "word", "pos": "godan-su", "text": "Trocar cumprimentos, cumprimentar-se. {交|か}わす é dar e receber em troca, como em {言葉|ことば}を{交|か}わす, trocar palavras.", "common": 2}
+{"word": "頷き", "reading": "うなずき", "kind": "word", "text": "Aceno de cabeça para dizer sim, mostrar que entendeu ou que está ouvindo. É o substantivo de {頷|うなず}く, assentir com a cabeça.", "common": 2}
+{"word": "いやぁ", "kind": "word", "text": "Ah, puxa, nossa. Interjeição que abre a fala com embaraço, admiração ou satisfação. Conforme o tom, também pode ser um \"não!\" arrastado, de いや.", "common": 2}
+{"word": "先ほどから", "reading": "さきほどから", "kind": "word", "text": "Desde há pouco, já faz um tempinho. Forma mais polida de さっきから. Usa-se para algo que começou há pouco e ainda continua.", "common": 2}
+{"word": "あんたら", "kind": "word", "text": "Vocês. Plural de あんた com ら, bem informal e muitas vezes rude ou de cima para baixo. あんたたち é parecido, um pouco menos áspero.", "common": 2}
+{"word": "目の当たりにする", "reading": "まのあたりにする", "kind": "idiom", "pos": "suru", "text": "Ver com os próprios olhos, presenciar de perto, em geral algo chocante ou impressionante. Atenção à leitura: {目|ま} aqui se lê ま, não め.", "common": 2}
+{"word": "稀少品", "reading": "きしょうひん", "kind": "word", "text": "Artigo raro, peça difícil de encontrar. Também se escreve {希少品|きしょうひん}, grafia mais comum hoje.", "common": 2}
+{"word": "見覚えのある", "reading": "みおぼえのある", "kind": "word", "text": "Que se reconhece de vista, familiar aos olhos: 見覚えのある{顔|かお}, um rosto conhecido. Para vozes e sons, diz-se {聞|き}き{覚|おぼ}えのある.", "common": 2}
+{"word": "どうなっている", "kind": "word", "text": "Como está, em que pé anda; também \"o que está acontecendo aqui?\", quando a pessoa não entende a situação. Na fala vira どうなってる.", "common": 2}
+{"word": "一度きり", "reading": "いちどきり", "kind": "word", "text": "Uma vez só e nunca mais. きり marca o limite e dá peso de coisa irrepetível: 一度きりの{人生|じんせい}, a vida, que é uma só.", "common": 2}
+{"word": "あるかないか", "kind": "word", "text": "Se há ou não há, se existe ou não. Também qualifica algo tão pequeno que mal se nota: あるかないかの{差|さ}, uma diferença quase inexistente.", "common": 2}
+{"word": "霊脈", "reading": "れいみゃく", "kind": "word", "text": "Veio espiritual, linha por onde corre energia sagrada ou mágica pela terra. Termo de ocultismo e fantasia, próximo de {龍脈|りゅうみゃく}, os \"veios do dragão\" do feng shui.", "common": 2}
+{"word": "節がある", "reading": "ふしがある", "kind": "word", "pos": "godan-ru", "text": "Haver sinais de, dar a impressão de. Baseia-se em indícios no jeito de alguém: {疑|うたが}っている節がある, há sinais de que ele desconfia. Aqui {節|ふし} é \"ponto que chama a atenção\".", "common": 2}
+{"word": "フォション", "kind": "culture", "text": "Fauchon, marca francesa de alimentos finos fundada em Paris, conhecida no Japão sobretudo pelos chás, pães e doces.", "common": 2}
+{"word": "お孫さん", "reading": "おまごさん", "kind": "word", "text": "Neto ou neta, em tom respeitoso, ao falar dos netos de outra pessoa. Para os próprios, diz-se só {孫|まご}.", "common": 2}
+{"word": "し続ける", "reading": "しつづける", "kind": "word", "pos": "ichidan", "text": "Continuar fazendo, fazer sem parar. É する com {続|つづ}ける e se junta a substantivos de ação: {努力|どりょく}し続ける, continuar se esforçando.", "common": 2}
+{"word": "一人前になる", "reading": "いちにんまえになる", "kind": "idiom", "pos": "godan-ru", "text": "Tornar-se adulto de verdade ou um profissional completo, capaz de se virar sozinho. {一人前|いちにんまえ} também é a porção de comida para uma pessoa.", "common": 2}
+{"word": "左目", "reading": "ひだりめ", "kind": "word", "text": "O olho esquerdo. O outro é {右目|みぎめ}, o direito, e os dois juntos são {両目|りょうめ}.", "common": 2}
+{"word": "最終目的", "reading": "さいしゅうもくてき", "kind": "word", "text": "Objetivo final, a meta última por trás de todos os passos. {最終|さいしゅう} é \"último, final\" e {目的|もくてき}, \"objetivo\".", "common": 2}
+{"word": "三回", "reading": "さんかい", "kind": "word", "text": "Três vezes. {回|かい} conta quantas vezes algo acontece. Não confundir com {三階|さんかい} ou さんがい, o terceiro andar na contagem japonesa.", "common": 2}
+{"word": "参加希望者", "reading": "さんかきぼうしゃ", "kind": "word", "text": "Pessoa interessada em participar, candidato a participante. Comum em avisos e inscrições de eventos, clubes e viagens.", "common": 2}
+{"word": "千円", "reading": "せんえん", "kind": "word", "text": "Mil ienes. É o valor da menor cédula de uso corrente no Japão, a {千円札|せんえんさつ}.", "common": 2}
+{"word": "息をする", "reading": "いきをする", "kind": "word", "pos": "suru", "text": "Respirar. É o jeito simples do dia a dia; {呼吸|こきゅう}する soa mais técnico. {息|いき}をしていない, não está respirando.", "common": 2}
+{"word": "夕食後", "reading": "ゆうしょくご", "kind": "word", "text": "Depois do jantar. {後|ご} colado a um substantivo indica \"após\": também se diz {食後|しょくご}, depois da refeição.", "common": 2}
+{"word": "いけません", "kind": "word", "text": "Não pode, não deve; também \"isso não é bom\". Forma polida de いけない. Depois de ては, proíbe: {入|はい}ってはいけません, não pode entrar. É comum na fala de pais e professores.", "common": 2}
+{"word": "第五", "reading": "だいご", "kind": "word", "text": "Quinto, número cinco de uma série. {第|だい} antes do número forma o ordinal: {第五章|だいごしょう}, capítulo cinco.", "common": 2}
+{"word": "それすら", "kind": "word", "text": "Nem isso, até isso. すら destaca um caso extremo e é mais literário que さえ: それすらわからない, nem isso eu sei.", "common": 2}
+{"word": "横に", "reading": "よこに", "kind": "word", "text": "Ao lado; também \"na horizontal, de lado\". {首|くび}を横に{振|ふ}る é balançar a cabeça dizendo não, e 横になる é deitar-se.", "common": 2}
+{"word": "日没前", "reading": "にちぼつまえ", "kind": "word", "text": "Antes do pôr do sol. {日没|にちぼつ} é o ocaso, palavra mais formal que {日|ひ}の{入|い}り.", "common": 2}
+{"word": "空を飛ぶ", "reading": "そらをとぶ", "kind": "word", "pos": "godan-bu", "text": "Voar pelo céu. O を marca o espaço que se atravessa: {鳥|とり}が空を飛ぶ, o pássaro voa pelo céu.", "common": 2}
+{"word": "慣れた", "reading": "なれた", "kind": "word", "text": "Acostumou-se; antes de um substantivo, \"acostumado, experiente, habitual\": 慣れた{手|て}つき, gestos de quem tem prática. Passado de {慣|な}れる.", "common": 2}
+{"word": "森の奥", "reading": "もりのおく", "kind": "word", "text": "O fundo da floresta, o meio do mato, longe da entrada. {奥|おく} é a parte mais interna de um lugar.", "common": 2}
+{"word": "あんな風に", "reading": "あんなふうに", "kind": "word", "text": "Daquele jeito, assim como aquilo. Refere-se a algo distante ou que os dois conhecem: あんなふうに{笑|わら}う, rir daquele jeito. {風|ふう} aqui é \"modo\", não \"vento\".", "common": 2}
+{"word": "回りだす", "reading": "まわりだす", "kind": "word", "pos": "godan-su", "text": "Começar a girar, pôr-se a rodar. だす marca o início da ação. Vale para rodas e máquinas e, no figurado, para algo que entra em andamento.", "common": 2}
+{"word": "数歩", "reading": "すうほ", "kind": "word", "text": "Alguns passos. {数|すう} antes de um contador quer dizer \"alguns\", e {歩|ほ} conta passos: 数歩{下|さ}がる, recuar alguns passos.", "common": 2}
+{"word": "よくなる", "spellings": ["良くなる"], "kind": "word", "pos": "godan-ru", "text": "Melhorar, ficar bom. Vale para saúde, tempo, notas ou relações: {体調|たいちょう}がよくなる, melhorar de saúde. É a forma adverbial de いい com なる.", "common": 2}
+{"word": "迎えに行く", "reading": "むかえにいく", "kind": "word", "pos": "godan-ku", "text": "Ir buscar alguém, ir ao encontro de quem chega ou espera. O contrário, visto por quem é buscado, é {迎|むか}えに{来|く}る, vir buscar.", "common": 2}
+{"word": "考えすぎ", "reading": "かんがえすぎ", "kind": "word", "text": "Pensar demais, ver problema onde não há. Dito a alguém, 考えすぎだよ é \"é coisa da sua cabeça\", \"você está pensando demais\".", "common": 2}
+{"word": "貸してあげる", "reading": "かしてあげる", "kind": "word", "pos": "ichidan", "text": "Emprestar a alguém, como favor. O てあげる marca que a ação beneficia o outro. Dito de frente a quem recebe, tem tom íntimo ou um pouco condescendente.", "common": 2}
+{"word": "一年前", "reading": "いちねんまえ", "kind": "word", "text": "Um ano atrás, há um ano. {前|まえ} depois de um período conta para trás no tempo, como em {三日前|みっかまえ}, há três dias.", "common": 2}
+{"word": "増え続ける", "reading": "ふえつづける", "kind": "word", "pos": "ichidan", "text": "Continuar aumentando, crescer sem parar em número ou quantidade: 増え続ける{人口|じんこう}, uma população que não para de crescer.", "common": 2}
+{"word": "一人分", "reading": "ひとりぶん", "kind": "word", "text": "Porção para uma pessoa, a parte de um só. {分|ぶん} indica a parte de cada um. Também mede espaço: 一人分の{隙間|すきま}, uma brecha em que cabe uma pessoa.", "common": 2}
+{"word": "何にでも", "reading": "なんにでも", "kind": "word", "text": "A qualquer coisa, em qualquer coisa, a tudo: 何にでも{興味|きょうみ}を{持|も}つ, interessar-se por tudo. É なんでも com a partícula に.", "common": 2}
+{"word": "結果的に", "reading": "けっかてきに", "kind": "word", "text": "No fim, no resultado, como consequência. Avalia o que acabou acontecendo, mesmo que não fosse a intenção: 結果的によかった, no fim deu certo.", "common": 2}
+{"word": "異常性", "reading": "いじょうせい", "kind": "word", "text": "Anormalidade, o caráter anormal de algo ou alguém. {性|せい} transforma {異常|いじょう}, anormal, em substantivo de qualidade.", "common": 2}
+{"word": "見に行く", "reading": "みにいく", "kind": "word", "pos": "godan-ku", "text": "Ir ver, ir assistir; também ir dar uma olhada para conferir: {映画|えいが}を見に行く, ir ver um filme. A base do verbo com に{行|い}く dá o propósito da ida.", "common": 2}
+{"word": "待ち合わせ場所", "reading": "まちあわせばしょ", "kind": "word", "text": "Ponto de encontro, o lugar combinado para se encontrar com alguém. {待|ま}ち{合|あ}わせ é o encontro marcado.", "common": 2}
+{"word": "興味ない", "reading": "きょうみない", "kind": "word", "pos": "i-adjective", "text": "Não ter interesse, não ligar para o assunto. Forma falada de {興味|きょうみ}がない. Dita na cara de alguém, soa seca: \"não me interessa\".", "common": 2}
+{"word": "再接続", "reading": "さいせつぞく", "kind": "word", "text": "Reconexão, ligar de novo algo que caiu ou foi desconectado, como rede, aparelho ou chamada. {再|さい} é o prefixo \"re-\".", "common": 2}
+{"word": "視覚的", "reading": "しかくてき", "kind": "word", "text": "Visual, relativo à visão: 視覚的に{伝|つた}える, transmitir visualmente. Pede な antes de substantivo e に como advérbio.", "common": 2}
+{"word": "幼い頃", "reading": "おさないころ", "kind": "word", "text": "Na primeira infância, quando bem pequeno. Soa um pouco mais terno e literário que {子供|こども}の{頃|ころ}.", "common": 2}
+{"word": "気が済まない", "reading": "きがすまない", "kind": "idiom", "text": "Não sossegar enquanto não fizer algo, não se dar por satisfeito: {謝|あやま}らないと気が済まない, só fico em paz se pedir desculpas. É a forma negativa de {気|き}が{済|す}む.", "common": 2}
+{"word": "何日か", "reading": "なんにちか", "kind": "word", "text": "Alguns dias, uns dias. Número pequeno e indefinido. Numa pergunta encaixada, pode ser \"que dia é\" ou \"quantos dias são\".", "common": 2}
+{"word": "じゃなさそう", "kind": "word", "text": "Não parece ser, pelo visto não é. Forma falada de ではなさそう: {嘘|うそ}じゃなさそう, não parece mentira. É uma impressão tirada do que se vê ou ouve.", "common": 2}
+{"word": "しちゃダメ", "kind": "word", "text": "Não pode fazer isso, não faça. Contração falada de してはだめ. Tom familiar, comum com crianças e amigos.", "common": 2}
+{"word": "これこそ", "kind": "word", "text": "Isto sim, é justamente isto. こそ destaca o termo entre todos os outros: これこそ{本物|ほんもの}だ, este sim é o verdadeiro.", "common": 2}
+{"word": "平気で", "reading": "へいきで", "kind": "word", "text": "Com a maior naturalidade, sem se abalar, sem o menor pudor. Muitas vezes é crítica: 平気で{嘘|うそ}をつく, mentir na maior cara de pau.", "common": 2}
+{"word": "開かれる", "reading": "ひらかれる", "kind": "word", "pos": "ichidan", "text": "Ser aberto; dito de evento, reunião ou festa, \"ser realizado\". É a forma passiva de {開|ひら}く: {会議|かいぎ}が開かれる, realiza-se uma reunião.", "common": 2}
+{"word": "心臓が止まる", "reading": "しんぞうがとまる", "kind": "word", "pos": "godan-ru", "text": "O coração parar. Também em exagero, de susto: 心臓が止まるかと{思|おも}った, achei que ia ter um troço.", "common": 2}
+{"word": "太刀打ちできる", "reading": "たちうちできる", "kind": "idiom", "pos": "ichidan", "text": "Ser capaz de enfrentar de igual para igual. Aparece quase sempre na negativa: {太刀打|たちう}ちできない, não ser páreo para. A imagem é a de cruzar espadas, {太刀|たち}.", "common": 2}
+{"word": "誰にだって", "reading": "だれにだって", "kind": "word", "text": "Para qualquer um, todo mundo. Forma falada e enfática de {誰|だれ}にでも: 誰にだって{秘密|ひみつ}はある, todo mundo tem segredos.", "common": 2}
+{"word": "右に曲がる", "reading": "みぎにまがる", "kind": "word", "pos": "godan-ru", "text": "Virar à direita, dobrar à direita. Comum ao dar direções: {次|つぎ}の{角|かど}を右に曲がる, virar à direita na próxima esquina.", "common": 2}
+{"word": "これなら", "kind": "word", "text": "Com isto, sendo assim, desse jeito. Mostra que, nas condições de agora, algo é possível: これなら{大丈夫|だいじょうぶ}, assim dá certo.", "common": 2}
+{"word": "ごく当たり前", "reading": "ごくあたりまえ", "kind": "word", "text": "Perfeitamente normal, a coisa mais natural do mundo. ごく, \"extremamente\", reforça {当|あ}たり{前|まえ}, óbvio, normal.", "common": 2}
+{"word": "時間が経つ", "reading": "じかんがたつ", "kind": "word", "pos": "godan-tsu", "text": "O tempo passar. 時間が経つのは{早|はや}い, como o tempo voa. O verbo {経|た}つ também se escreve em kana e não tem relação com {立|た}つ, ficar de pé.", "common": 2}
+{"word": "残念に思う", "reading": "ざんねんにおもう", "kind": "word", "pos": "godan-u", "text": "Lamentar, achar uma pena. Tem tom contido e aparece bastante em declarações formais. Na conversa, basta {残念|ざんねん}だ, \"que pena\".", "common": 2}
+{"word": "無感情", "reading": "むかんじょう", "kind": "word", "text": "Sem emoção, frio, impassível: 無感情な{声|こえ}, voz sem emoção. O prefixo {無|む} indica ausência.", "common": 2}
+{"word": "８０年代", "reading": "はちじゅうねんだい", "kind": "word", "text": "Os anos 80, em geral os de 1980 a 1989. {年代|ねんだい} depois da dezena indica a década.", "common": 2}
+{"word": "下宿先", "reading": "げしゅくさき", "kind": "word", "text": "A casa onde alguém mora de aluguel num quarto, a pensão. {下宿|げしゅく} é morar assim, em geral por estudo ou trabalho, e {先|さき} indica o local.", "common": 2}
+{"word": "目を輝かせる", "reading": "めをかがやかせる", "kind": "idiom", "pos": "ichidan", "text": "Ficar com os olhos brilhando de entusiasmo, alegria ou expectativa: {目|め}を{輝|かがや}かせて{話|はな}す, falar com brilho nos olhos.", "common": 2}
+{"word": "その調子", "reading": "そのちょうし", "kind": "idiom", "text": "Isso aí, continue assim. Incentivo a quem está indo bem, muitas vezes その調子だ ou その調子で. Ao pé da letra, \"nesse ritmo\".", "common": 2}
+{"word": "九割", "reading": "きゅうわり", "kind": "word", "text": "Noventa por cento, nove décimos. {割|わり} conta décimos do total; no uso comum, 九割 também equivale a \"quase tudo\".", "common": 2}
+{"word": "あってはならない", "kind": "word", "text": "Que não pode acontecer, inadmissível: あってはならない{事故|じこ}, um acidente que jamais deveria ocorrer. Tom sério e formal, de ある com てはならない.", "common": 2}
+{"word": "確率変動", "reading": "かくりつへんどう", "kind": "word", "text": "Mudança de probabilidade. No pachinko, é o modo em que a chance de sair o prêmio grande aumenta por um tempo, abreviado para {確変|かくへん}.", "common": 2}
+{"word": "素で", "reading": "すで", "kind": "word", "text": "Ao natural, sem fingir nem fazer pose. Na gíria, também \"de verdade, sem querer\": 素で{間違|まちが}えた, errei de verdade, não foi brincadeira.", "common": 2}
+{"word": "六人", "reading": "ろくにん", "kind": "word", "text": "Seis pessoas. {人|にん} conta pessoas a partir de três; para uma e duas, diz-se {一人|ひとり} e {二人|ふたり}.", "common": 2}
+{"word": "卓越した", "reading": "たくえつした", "kind": "word", "text": "Excepcional, que se destaca muito acima dos outros: 卓越した{技術|ぎじゅつ}, técnica excepcional. Vem do verbo {卓越|たくえつ}する e tem tom formal.", "common": 2}
+{"word": "そう言われる", "reading": "そういわれる", "kind": "word", "pos": "ichidan", "text": "Ouvir isso de alguém, ser chamado assim. É a passiva de {言|い}う. そう{言|い}われても quer dizer \"mesmo que me diga isso...\", e そう{言|い}われると, \"agora que você falou...\".", "common": 2}
+{"word": "魔術的", "reading": "まじゅつてき", "kind": "word", "text": "Mágico, relativo à magia ou com ar de magia. Pede な antes de substantivo. {魔術|まじゅつ} sugere magia como arte ou técnica oculta.", "common": 2}
+{"word": "絶対条件", "reading": "ぜったいじょうけん", "kind": "word", "text": "Condição indispensável, exigência de que não se abre mão. Mais forte que {必要条件|ひつようじょうけん}, condição necessária.", "common": 2}
+{"word": "この結果", "reading": "このけっか", "kind": "word", "text": "Este resultado; no começo da frase, \"em consequência disso\". Para ligar causa e efeito também se usa その{結果|けっか}, um pouco mais comum.", "common": 2}
+{"word": "しやすい", "kind": "word", "pos": "i-adjective", "text": "Fácil de fazer; também \"que tende a\": {理解|りかい}しやすい, fácil de entender; {風邪|かぜ}をひきやすい, que se resfria fácil. O contrário é しにくい.", "common": 2}
+{"word": "というわけ", "spellings": ["という訳"], "kind": "word", "text": "Quer dizer que, é por isso que. Resume ou conclui uma explicação: というわけで, sendo assim. No fim da frase, \"e foi isso\", \"é assim que é\".", "common": 2}
+{"word": "に関しちゃ", "reading": "にかんしちゃ", "kind": "word", "text": "No que diz respeito a, quanto a. Contração falada de に{関|かん}しては: {料理|りょうり}に関しちゃ{負|ま}けない, em matéria de cozinha não perco para ninguém.", "common": 2}
+{"word": "まじまじと見る", "reading": "まじまじとみる", "kind": "word", "pos": "ichidan", "text": "Olhar fixamente, encarar com atenção, sem desviar. Muitas vezes vem de surpresa ou curiosidade: {顔|かお}をまじまじと見る, examinar o rosto de alguém.", "common": 2}
+{"word": "何千", "reading": "なんぜん", "kind": "word", "text": "Milhares; como pergunta, \"quantos mil?\". Costuma vir com contador: 何千{人|にん}, milhares de pessoas. Com も, dá ênfase à quantidade.", "common": 2}
+{"word": "可能性が高い", "reading": "かのうせいがたかい", "kind": "word", "pos": "i-adjective", "text": "Ser bem provável, ter grande chance de. Em japonês a possibilidade é \"alta\": {失敗|しっぱい}する可能性が高い, é bem provável que fracasse.", "common": 2}
+{"word": "稼げる", "reading": "かせげる", "kind": "word", "pos": "ichidan", "text": "Dar para ganhar dinheiro, ser lucrativo. É a forma potencial de {稼|かせ}ぐ, ganhar com trabalho; também vale para ganhar tempo ou pontos.", "common": 2}
+{"word": "含まれない", "reading": "ふくまれない", "kind": "word", "text": "Não estar incluído, não fazer parte. Forma negativa de {含|ふく}まれる, ser incluído: {税金|ぜいきん}は含まれない, os impostos não estão incluídos.", "common": 2}
+{"word": "あげられる", "kind": "word", "pos": "ichidan", "text": "Poder dar, poder erguer. É a forma potencial ou passiva de あげる, e o sentido depende do verbo: {上|あ}げる, erguer; {挙|あ}げる, citar. Na passiva, \"ser citado\", por exemplo.", "common": 2}
+{"word": "見当がつかない", "reading": "けんとうがつかない", "kind": "idiom", "text": "Não fazer ideia, não conseguir nem estimar. {見当|けんとう} é o palpite, a noção aproximada. É a forma negativa de {見当|けんとう}がつく, ter uma ideia.", "common": 2}
+{"word": "しはじめる", "kind": "word", "pos": "ichidan", "text": "Começar a fazer. É する com {始|はじ}める e se junta a substantivos de ação: {練習|れんしゅう}しはじめる, começar a praticar.", "common": 2}
+{"word": "あたりめえ", "kind": "word", "text": "É claro, óbvio. Pronúncia rude e masculina de {当|あ}たり{前|まえ}, com ae virando ee: あたりめえだ, mas é claro!", "common": 2}
+{"word": "背中の痛み", "reading": "せなかのいたみ", "kind": "word", "text": "Dor nas costas. {背中|せなか} é a parte de trás do tronco; a dor na lombar costuma ser chamada de {腰痛|ようつう}.", "common": 2}
+{"word": "判断基準", "reading": "はんだんきじゅん", "kind": "word", "text": "Critério, a base em que alguém se apoia para julgar ou decidir. {判断|はんだん} é o julgamento e {基準|きじゅん}, o padrão.", "common": 2}
+{"word": "裸になる", "reading": "はだかになる", "kind": "word", "pos": "godan-ru", "text": "Ficar nu, tirar a roupa toda. No figurado, pode ser despir-se de aparências e mostrar-se como é.", "common": 2}
+{"word": "疲れた", "reading": "つかれた", "kind": "word", "text": "Cansei, estou cansado. Passado de {疲|つか}れる; em japonês usa-se o passado para o cansaço de agora. Antes de um substantivo, \"cansado\": 疲れた{顔|かお}, cara de cansaço.", "common": 2}
+{"word": "二百", "reading": "にひゃく", "kind": "word", "text": "Duzentos. Combina com contadores: 二百{円|えん}, duzentos ienes. Em outras centenas o som muda, como em {三百|さんびゃく}, trezentos.", "common": 2}
+{"word": "四百", "reading": "よんひゃく", "kind": "word", "text": "Quatrocentos. Combina com contadores: 四百{円|えん}, quatrocentos ienes. O quatro aqui se lê よん, não し.", "common": 2}
+{"word": "階段を上る", "reading": "かいだんをのぼる", "kind": "word", "pos": "godan-ru", "text": "Subir a escada. O を marca o lugar por onde se passa. Também se diz {階段|かいだん}を{上|あ}がる; o contrário é {階段|かいだん}を{下|お}りる.", "common": 2}
+{"word": "鏡に映る", "reading": "かがみにうつる", "kind": "word", "pos": "godan-ru", "text": "Refletir-se no espelho, aparecer no espelho: 鏡に映る{自分|じぶん}, a própria imagem no espelho. {映|うつ}る também vale para telas e superfícies de água.", "common": 2}
+{"word": "囲みを破る", "reading": "かこみをやぶる", "kind": "word", "pos": "godan-ru", "text": "Romper o cerco, abrir caminho entre os que rodeiam. {囲|かこ}み é o cerco; {包囲|ほうい}を{破|やぶ}る é parecido, com ar mais militar.", "common": 2}
+{"word": "坂を下りる", "reading": "さかをおりる", "kind": "word", "pos": "ichidan", "text": "Descer a ladeira. O を marca o lugar por onde se passa. Também se diz {坂|さか}を{下|くだ}る; o contrário é {坂|さか}を{上|のぼ}る.", "common": 2}
+{"word": "自分のために", "reading": "じぶんのために", "kind": "word", "text": "Por si mesmo, para o próprio bem, em benefício próprio. Conforme o contexto, vai de \"cuidar de si\" a \"por egoísmo\".", "common": 2}
+{"word": "ただ一度", "reading": "ただいちど", "kind": "word", "text": "Uma única vez. ただ, \"só, somente\", reforça que não houve nem haverá outra: ただ一度の{機会|きかい}, uma oportunidade única. Tom um pouco literário.", "common": 2}
+{"word": "煙草を吸う", "reading": "たばこをすう", "kind": "word", "pos": "godan-u", "text": "Fumar. O verbo é {吸|す}う, inalar, tragar. {煙草|たばこ} também se escreve タバコ ou たばこ.", "common": 2}
+{"word": "遠い昔", "reading": "とおいむかし", "kind": "word", "text": "Um passado distante, há muito, muito tempo. Tem ar de narrativa e serve também, com exagero, para lembranças que parecem longínquas.", "common": 2}
+{"word": "認めがたい", "reading": "みとめがたい", "kind": "word", "pos": "i-adjective", "text": "Difícil de aceitar ou de admitir. がたい depois da base do verbo quer dizer \"difícil de\", em geral por barreira moral ou emocional; é mais formal que にくい.", "common": 2}
+{"word": "二日間", "reading": "ふつかかん", "kind": "word", "text": "Dois dias, durante dois dias. {間|かん} marca a duração: 二日間{眠|ねむ}り{続|つづ}ける, dormir por dois dias seguidos.", "common": 2}
+{"word": "忘れかける", "reading": "わすれかける", "kind": "word", "pos": "ichidan", "text": "Começar a esquecer, estar quase esquecendo. かける depois da base do verbo indica ação começada e não concluída: {忘|わす}れかけた{記憶|きおく}, uma lembrança quase apagada.", "common": 2}
+{"word": "しつつある", "kind": "word", "pos": "godan-ru", "text": "Estar em processo de, ir se tornando aos poucos. Descreve mudança em andamento: {変化|へんか}しつつある, está mudando. É mais formal e literário que している.", "common": 2}
+{"word": "どうするか", "kind": "word", "text": "O que fazer, como agir. Dito para si mesmo, \"e agora, o que eu faço?\". Também vem encaixado: どうするか{決|き}める, decidir o que fazer.", "common": 2}
+{"word": "丸裸にする", "reading": "まるはだかにする", "kind": "word", "pos": "suru", "text": "Deixar completamente nu. No figurado, tirar tudo de alguém, despojar de dinheiro, defesas ou segredos. {丸|まる} dá a ideia de \"por inteiro\".", "common": 2}
+{"word": "噂を聞く", "reading": "うわさをきく", "kind": "word", "pos": "godan-ku", "text": "Ouvir um boato, ouvir falar de algo ou alguém: {妙|みょう}な{噂|うわさ}を{聞|き}いた, ouvi um boato estranho.", "common": 2}
+{"word": "何人か", "reading": "なんにんか", "kind": "word", "text": "Algumas pessoas. Número pequeno e indefinido. Compare com {何人|なんにん}も, que quer dizer \"muitas pessoas\".", "common": 2}
+{"word": "はーあ", "kind": "word", "text": "Ai, ai; ufa. Suspiro alongado de cansaço, tédio, decepção ou resignação, na mesma linha de はあ e あーあ.", "common": 2}
+{"word": "そうみたい", "kind": "word", "text": "Parece que sim, pelo visto é isso. Resposta informal que confirma algo com base no que se viu ou ouviu. Mais polido: そうみたいです.", "common": 2}
+{"word": "大きすぎる", "reading": "おおきすぎる", "kind": "word", "pos": "ichidan", "text": "Ser grande demais, passar do tamanho certo. すぎる junto à raiz de um adjetivo quer dizer \"em excesso\": {靴|くつ}が大きすぎる, o sapato está grande demais.", "common": 2}
+{"word": "御業", "reading": "みわざ", "kind": "word", "text": "Obra divina, feito de um deus. O {御|み} é prefixo de reverência: {神|かみ}の御業, a obra de Deus ou dos deuses. Também se escreve {御技|みわざ}.", "common": 2}
+{"word": "誰にでも", "reading": "だれにでも", "kind": "word", "text": "A qualquer um, para todo mundo, sem distinção: 誰にでも{優|やさ}しい, gentil com todos; 誰にでもできる, qualquer um consegue.", "common": 2}
+{"word": "一万", "reading": "いちまん", "spellings": ["１万"], "kind": "word", "text": "Dez mil. O japonês conta em blocos de dez mil, {万|まん}, e o \"um\" é obrigatório aqui, ao contrário de {千|せん}, mil.", "common": 2}
+{"word": "死にそう", "reading": "しにそう", "kind": "word", "text": "Parece que vai morrer. Muito usado como exagero: {疲|つか}れて死にそう, estou morto de cansaço. É a base de {死|し}ぬ com そう, \"prestes a\".", "common": 2}
+{"word": "でなければならない", "kind": "word", "text": "Tem que ser, precisa ser. Exprime exigência ou dever com substantivos: {本物|ほんもの}でなければならない, tem que ser o verdadeiro. Tom formal.", "common": 2}
+{"word": "意味をなさない", "reading": "いみをなさない", "kind": "idiom", "text": "Não fazer sentido, perder o valor, não servir para nada: そんな{言|い}い{訳|わけ}は意味をなさない, uma desculpa dessas não vale nada. Tom escrito.", "common": 2}
+{"word": "守りきる", "reading": "まもりきる", "kind": "word", "pos": "godan-ru", "text": "Proteger até o fim, conseguir defender por completo. きる depois da base do verbo indica levar a ação até o fim.", "common": 2}
+{"word": "しばらくの間", "reading": "しばらくのあいだ", "kind": "word", "text": "Por algum tempo, durante um bom tempo. A duração é vaga: de alguns minutos a meses, conforme o contexto.", "common": 2}
+{"word": "気配もない", "reading": "けはいもない", "kind": "word", "pos": "i-adjective", "text": "Não haver nem sinal, não se notar o menor indício: {人|ひと}の気配もない, nem sinal de gente. O も dá o sentido de \"nem mesmo\".", "common": 2}
+{"word": "無駄にしない", "reading": "むだにしない", "kind": "word", "text": "Não desperdiçar, não deixar que seja em vão: {時間|じかん}を無駄にしない, não perder tempo. É a forma negativa de {無駄|むだ}にする.", "common": 2}
+{"word": "保管庫", "reading": "ほかんこ", "kind": "word", "text": "Depósito, armário ou sala onde se guardam coisas com segurança, como documentos, remédios ou objetos de valor. {保管|ほかん} é a guarda.", "common": 2}
+{"word": "気さえする", "reading": "きさえする", "kind": "word", "pos": "suru", "text": "Ter até a impressão de que, chegar a sentir que. É {気|き}がする, ter a impressão, com さえ, \"até\": {夢|ゆめ}だったような気さえする, chega a parecer que foi um sonho.", "common": 2}
+{"word": "ＪＲ", "reading": "じぇいあーる", "kind": "culture", "text": "JR, sigla de Japan Railways: o grupo de empresas ferroviárias criado em 1987 com a privatização da antiga estatal. Lê-se ジェイアール.", "common": 2}
+{"word": "何種類", "reading": "なんしゅるい", "kind": "word", "text": "Quantos tipos, quantas variedades. Com か, 何種類か, \"alguns tipos\"; com も, 何種類も, \"muitos tipos\".", "common": 2}
+{"word": "わねえ", "kind": "word", "text": "Né, viu, hein. Fim de frase de tom feminino ou de certos personagens: わ dá suavidade e ねえ, alongado, busca concordância: {困|こま}ったわねえ, mas que problema, né. Também pode ser parte de um verbo na negativa rude, como {言|い}わねえ, não digo.", "common": 2}
+{"word": "抑えきれない", "reading": "おさえきれない", "kind": "word", "text": "Não conseguir conter, incontrolável: 抑えきれない{怒|いか}り, uma raiva que não dá para segurar. きれない indica não dar conta até o fim.", "common": 2}
+{"word": "男同士", "reading": "おとこどうし", "kind": "word", "text": "Entre homens, de homem para homem: 男同士の{話|はなし}, conversa de homem para homem. {同士|どうし} indica pessoas da mesma condição.", "common": 2}
+{"word": "不思議なくらい", "reading": "ふしぎなくらい", "kind": "word", "text": "A ponto de ser estranho, surpreendentemente: 不思議なくらい{静|しず}か, tão quieto que chega a ser estranho. くらい marca o grau.", "common": 2}
+{"word": "二時", "reading": "にじ", "kind": "word", "text": "Duas horas, no relógio. Pode ser da tarde ou da madrugada. Para duração, diz-se {二時間|にじかん}, duas horas de tempo.", "common": 2}
+{"word": "留学先", "reading": "りゅうがくさき", "kind": "word", "text": "O lugar onde alguém faz intercâmbio, o país ou a escola no exterior. {先|さき} aqui é o destino, o local da atividade.", "common": 2}
+{"word": "柔らかさ", "reading": "やわらかさ", "kind": "word", "text": "Maciez, suavidade, flexibilidade. É o substantivo de {柔|やわ}らかい, macio. Vale para tecido, pele, comida e também para o jeito de falar ou de pensar.", "common": 2}
+{"word": "頷きあう", "reading": "うなずきあう", "kind": "word", "pos": "godan-u", "text": "Acenar com a cabeça um para o outro, em sinal de acordo ou cumplicidade. あう depois da base do verbo indica ação recíproca.", "common": 2}
+{"word": "数年前", "reading": "すうねんまえ", "kind": "word", "text": "Alguns anos atrás, há poucos anos. {数|すう} antes de um contador quer dizer \"alguns\", em geral de dois ou três a uns seis.", "common": 2}
+{"word": "たったひとつ", "spellings": ["たった一つ"], "kind": "word", "text": "Um só, um único. たった realça como é pouco: たったひとつの{願|ねが}い, um único desejo. Também se diz ただひとつ, com menos ênfase na pequena quantidade.", "common": 2}
+{"word": "裕福層", "reading": "ゆうふくそう", "kind": "word", "text": "A camada rica da população, os mais abastados. A forma mais corrente é {富裕層|ふゆうそう}. {層|そう} é \"camada\".", "common": 2}
+{"word": "利用客", "reading": "りようきゃく", "kind": "word", "text": "Usuário, cliente que utiliza um serviço ou instalação, como trem, hotel ou loja. É palavra comum em notícias e avisos.", "common": 2}
+{"word": "仮眠をとる", "reading": "かみんをとる", "kind": "word", "pos": "godan-ru", "text": "Tirar um cochilo, dormir um pouco para recuperar as forças, em geral durante um turno ou antes de seguir. {仮眠|かみん} é um sono breve e provisório.", "common": 2}
+{"word": "隠しきれる", "reading": "かくしきれる", "kind": "word", "pos": "ichidan", "text": "Conseguir esconder por completo. Aparece sobretudo na negativa: {動揺|どうよう}を{隠|かく}しきれない, não conseguir disfarçar o abalo.", "common": 2}
+{"word": "なりかける", "kind": "word", "pos": "ichidan", "text": "Estar quase se tornando, começar a virar. É なる com かける, que indica algo começado e não concluído: {病気|びょうき}になりかける, quase adoecer.", "common": 2}
+{"word": "やったら", "kind": "word", "text": "Se fizer, quando fizer. Condicional de やる. No dialeto de Kansai, também equivale a だったら, \"se for\".", "common": 2}
+{"word": "金物店", "reading": "かなものてん", "kind": "word", "text": "Loja de ferragens, que vende panelas, ferramentas e utensílios de metal. No dia a dia também se diz {金物屋|かなものや}.", "common": 2}
+{"word": "だよねー", "kind": "word", "text": "Né? Pois é! Concordância informal e animada, ou pedido de confirmação. O alongamento do fim dá tom leve, de conversa entre amigos.", "common": 2}
+{"word": "悪い癖", "reading": "わるいくせ", "kind": "word", "text": "Mau hábito, mania ruim: 悪い癖が{出|で}る, o velho vício aparece. Dito de si mesmo, é um jeito de admitir um defeito recorrente.", "common": 2}
+{"word": "来い", "reading": "こい", "kind": "word", "text": "Venha, vem cá. Imperativo de {来|く}る, irregular. É ordem direta, de tom masculino ou de superior. かかって来い é \"pode vir!\", em desafio.", "common": 2}
+{"word": "血が流れる", "reading": "ちがながれる", "kind": "word", "pos": "ichidan", "text": "O sangue escorrer, sangrar. No figurado, haver mortos e feridos, \"correr sangue\"; também \"ter o sangue de\", ao falar de linhagem.", "common": 2}
+{"word": "悪口を言う", "reading": "わるぐちをいう", "kind": "word", "pos": "godan-u", "text": "Falar mal de alguém, xingar pelas costas ou na cara. {悪口|わるぐち} também se lê わるくち.", "common": 2}
+{"word": "してもいい", "kind": "word", "pos": "i-adjective", "text": "Pode fazer, não tem problema fazer. Dá permissão; como pergunta, pede: してもいい?, posso? Também mostra disposição: \"eu até faria\".", "common": 2}
+{"word": "上半身を起こす", "reading": "じょうはんしんをおこす", "kind": "word", "pos": "godan-su", "text": "Erguer o tronco, sentar-se a partir da posição deitada, como na cama. {上半身|じょうはんしん} é a metade de cima do corpo.", "common": 2}
+{"word": "害のない", "reading": "がいのない", "kind": "word", "pos": "i-adjective", "text": "Inofensivo, que não faz mal. Vem antes do substantivo: 害のない{嘘|うそ}, uma mentira inofensiva. No fim da frase, o comum é {害|がい}がない.", "common": 2}
+{"word": "聞き慣れた", "reading": "ききなれた", "kind": "word", "text": "Que o ouvido já conhece, familiar: 聞き慣れた{声|こえ}, uma voz conhecida. Vem de {聞|き}き{慣|な}れる, acostumar-se a ouvir.", "common": 2}
+{"word": "少し間をおいて", "reading": "すこしまをおいて", "kind": "word", "text": "Depois de uma breve pausa, passado um instante. {間|ま} é o intervalo, o silêncio entre uma fala e outra; おく aqui é \"deixar\".", "common": 2}
+{"word": "しばらくしてから", "kind": "word", "text": "Depois de algum tempo, passado um tempo. A demora é vaga e depende do contexto. Também se diz しばらくして.", "common": 2}
+{"word": "人目につかない", "reading": "ひとめにつかない", "kind": "idiom", "text": "Que não chama a atenção, longe dos olhares: 人目につかない{場所|ばしょ}, um lugar discreto, onde ninguém vê. É a forma negativa de {人目|ひとめ}につく.", "common": 2}
+{"word": "数週間", "reading": "すうしゅうかん", "kind": "word", "text": "Algumas semanas. {数|すう} antes de um contador quer dizer \"alguns\", em geral de dois ou três a uns seis.", "common": 2}
+{"word": "素手で", "reading": "すでで", "kind": "word", "text": "Com as mãos nuas, sem luvas, ferramentas ou armas: 素手で{戦|たたか}う, lutar de mãos limpas. O segundo で é a partícula de meio.", "common": 2}
+{"word": "最有力候補", "reading": "さいゆうりょくこうほ", "kind": "word", "text": "O favorito, o candidato mais forte a um cargo, prêmio ou título. Também vale para a hipótese ou opção mais provável, como o principal suspeito.", "common": 2}
+{"word": "粉々にする", "reading": "こなごなにする", "kind": "word", "pos": "suru", "text": "Fazer em pedacinhos, reduzir a cacos ou a pó. Também em sentido figurado, com sonhos ou orgulho. Para algo que se quebra sozinho, {粉々|こなごな}になる.", "common": 2}
+{"word": "パーティー会場", "reading": "ぱーてぃーかいじょう", "kind": "word", "text": "Local da festa, salão onde ela acontece. {会場|かいじょう} é o lugar de um evento, como show, reunião ou cerimônia.", "common": 2}
+{"word": "死んでいる", "reading": "しんでいる", "kind": "word", "pos": "ichidan", "text": "Estar morto. Em japonês ている aqui indica o estado resultante, não \"estar morrendo\", que seria {死|し}にかけている. Na fala, {死|し}んでる.", "common": 2}
+{"word": "風が強い", "reading": "かぜがつよい", "kind": "word", "pos": "i-adjective", "text": "Ventar forte, estar com muito vento. Em japonês diz-se que \"o vento é forte\": {今日|きょう}は風が強い, hoje está ventando muito.", "common": 2}
+{"word": "何割", "reading": "なんわり", "kind": "word", "text": "Que porcentagem, quantos décimos. {割|わり} equivale a dez por cento. 何割か quer dizer \"uma parte, algumas dezenas por cento\".", "common": 2}
+{"word": "住みやすい", "reading": "すみやすい", "kind": "word", "pos": "i-adjective", "text": "Bom de morar, agradável para viver: 住みやすい{町|まち}, uma cidade boa para se viver. O contrário é {住|す}みにくい.", "common": 2}
+{"word": "後になって", "reading": "あとになって", "kind": "word", "text": "Só mais tarde, passado um tempo. Costuma indicar que algo foi percebido tarde demais: 後になって{気|き}づく, só perceber depois.", "common": 2}
+{"word": "訳ではありません", "reading": "わけではありません", "kind": "word", "text": "Não é que, não quer dizer que. Nega em parte uma conclusão que o outro poderia tirar: {嫌|きら}いな訳ではありません, não é que eu não goste. Forma polida de わけではない.", "common": 2}
+{"word": "大口を開ける", "reading": "おおぐちをあける", "kind": "word", "pos": "ichidan", "text": "Abrir bem a boca, escancarar a boca, para rir, comer ou bocejar. Não confundir com {大口|おおぐち}を{叩|たた}く, contar vantagem.", "common": 2}
+{"word": "為す術", "reading": "なすすべ", "spellings": ["なす術"], "kind": "word", "text": "O que fazer, meio de reagir. Vem quase sempre com negação: 為す術もなく, sem poder fazer nada. {術|すべ} é \"meio, recurso\".", "common": 2}
+{"word": "いいって言う", "reading": "いいっていう", "kind": "word", "pos": "godan-u", "text": "Dizer que pode, dizer que está bom. って marca o que foi dito. Conforme o contexto, いい também é recusa: \"dizer que não precisa\".", "common": 2}
+{"word": "どのあたり", "kind": "word", "text": "Em que altura, por onde, mais ou menos em que lugar. Pergunta um ponto aproximado, no espaço ou num assunto. Também se diz どの{辺|へん}.", "common": 2}
+{"word": "支配率", "reading": "しはいりつ", "kind": "word", "text": "Taxa de domínio, a porcentagem de um todo que alguém controla. No futebol, ボール{支配率|しはいりつ} é a posse de bola.", "common": 2}
+{"word": "そいつら", "kind": "word", "text": "Esses caras, aqueles sujeitos. Plural de そいつ. É rude ou bem informal, para gente de que se acabou de falar ou que está perto do ouvinte.", "common": 2}
+{"word": "現実社会", "reading": "げんじつしゃかい", "kind": "word", "text": "O mundo real, a sociedade de verdade, em contraste com a ficção, a internet, os jogos ou a teoria.", "common": 2}
+{"word": "邪魔にならない", "reading": "じゃまにならない", "kind": "word", "text": "Que não atrapalha, que não fica no caminho: 邪魔にならない{場所|ばしょ}, um lugar onde não atrapalhe. É a forma negativa de {邪魔|じゃま}になる.", "common": 2}
+{"word": "比ではない", "reading": "ひではない", "kind": "idiom", "pos": "i-adjective", "text": "Não ter comparação com, ser incomparavelmente mais. Vem depois de の: {前回|ぜんかい}の比ではない, nem se compara com a vez anterior. Na fala, {比|ひ}じゃない.", "common": 2}
+{"word": "フルに", "kind": "word", "text": "Por completo, ao máximo: {時間|じかん}をフルに{使|つか}う, aproveitar todo o tempo. Vem do inglês full.", "common": 2}
+{"word": "どこから見ても", "reading": "どこからみても", "kind": "word", "text": "De qualquer ângulo, por onde quer que se olhe. No figurado, \"sem sombra de dúvida, em tudo\": どこから見ても{普通|ふつう}, normal em todos os aspectos.", "common": 2}
+{"word": "八割", "reading": "はちわり", "kind": "word", "text": "Oitenta por cento, oito décimos. {割|わり} conta décimos do total. 八割{方|がた} quer dizer \"uns oitenta por cento, quase tudo\".", "common": 2}
+{"word": "おはよ", "kind": "word", "text": "Bom dia, oi. Forma encurtada e íntima de おはよう, para família, amigos e colegas próximos. A forma polida é おはようございます.", "common": 2}
+{"word": "洗練された", "reading": "せんれんされた", "kind": "word", "text": "Refinado, sofisticado, elegante: 洗練された{動|うご}き, movimentos apurados. Vale para estilo, gestos, texto ou design. É a passiva de {洗練|せんれん}する, refinar, no passado.", "common": 2}
+{"word": "私好み", "reading": "わたしごのみ", "kind": "word", "text": "Do meu gosto, do jeito que eu gosto. {好|この}み depois de uma pessoa quer dizer \"ao gosto de\" e aqui se lê ごのみ, com o som alterado.", "common": 2}
+{"word": "普段通り", "reading": "ふだんどおり", "kind": "word", "text": "Como de costume, como sempre: 普段通りに{振|ふ}る{舞|ま}う, agir normalmente. {通|とお}り depois de substantivo se lê どおり e quer dizer \"conforme\".", "common": 2}
+{"word": "やるじゃん", "kind": "word", "text": "Mandou bem, olha só, até que você é bom! Elogio informal, muitas vezes com surpresa. É やる, \"fazer\", com o じゃん de constatação.", "common": 2}
+{"word": "どうなってる", "kind": "word", "text": "O que está acontecendo, em que pé está. Forma falada de どうなっている. Com espanto ou irritação, どうなってるんだ é \"que diabos está acontecendo?\".", "common": 2}
+{"word": "どちらでも", "kind": "word", "text": "Qualquer um dos dois, tanto faz: どちらでもいい, por mim, qualquer um. Mais polido que どっちでも. Com negação, \"nem um nem outro\".", "common": 2}
+{"word": "ほんのちょっと", "kind": "word", "text": "Só um pouquinho, um tiquinho. ほんの realça como é pouco: ほんのちょっとの{差|さ}, uma diferença mínima. Tom de conversa.", "common": 2}
+{"word": "ゲームクリア", "kind": "word", "text": "Fim de jogo com vitória, zerar o jogo. Em japonês, クリア é passar de fase ou terminar o jogo. O contrário é ゲームオーバー, game over.", "common": 2}
+{"word": "家を出る", "reading": "いえをでる", "kind": "word", "pos": "ichidan", "text": "Sair de casa. Conforme o contexto, é sair para a rua, sair da casa dos pais ou abandonar a família. O を marca o lugar de onde se sai.", "common": 2}
+{"word": "１８時", "reading": "じゅうはちじ", "kind": "word", "text": "Dezoito horas, seis da tarde. O formato de 24 horas é comum em horários de trem, avisos e programação.", "common": 2}
+{"word": "２０時", "reading": "にじゅうじ", "kind": "word", "text": "Vinte horas, oito da noite. O formato de 24 horas é comum em horários de trem, avisos e programação.", "common": 2}
+{"word": "２２時", "reading": "にじゅうにじ", "kind": "word", "text": "Vinte e duas horas, dez da noite. O formato de 24 horas é comum em horários de trem, avisos e programação.", "common": 2}
+{"word": "スイッチをいれる", "spellings": ["スイッチを入れる"], "kind": "word", "pos": "ichidan", "text": "Ligar o interruptor, ligar um aparelho. No figurado, \"ligar a chave\": animar-se ou entrar no modo sério. O contrário é スイッチを{切|き}る.", "common": 2}
+{"word": "中華包丁", "reading": "ちゅうかぼうちょう", "kind": "word", "text": "Cutelo chinês, faca de cozinha de lâmina larga e retangular. Serve para picar, fatiar e amassar. {包丁|ほうちょう} é a faca de cozinha em geral.", "common": 2}
+{"word": "有効利用", "reading": "ゆうこうりよう", "kind": "word", "text": "Bom aproveitamento, uso eficaz de algo, como tempo, espaço ou recursos. Com する vira verbo: 有効利用する, aproveitar bem.", "common": 2}
+{"word": "と思うと", "reading": "とおもうと", "kind": "word", "text": "Ao pensar que; também \"mal aconteceu isso, já\": {光|ひか}ったと思うと, mal brilhou e... No primeiro sentido, costuma trazer o sentimento que o pensamento provoca.", "common": 2}
+{"word": "いずれは", "kind": "word", "text": "Mais cedo ou mais tarde, algum dia. Fala de algo que se espera que aconteça, sem data: いずれは{帰|かえ}る, um dia eu volto.", "common": 2}
+{"word": "頭に入る", "reading": "あたまにはいる", "kind": "idiom", "pos": "godan-ru", "text": "Entrar na cabeça, ser entendido e guardado na memória. É comum na negativa: {話|はなし}が{頭|あたま}に{入|はい}らない, não consigo absorver o que dizem.", "common": 2}
+{"word": "思いをする", "reading": "おもいをする", "kind": "word", "pos": "suru", "text": "Passar por uma experiência que provoca certo sentimento. Sempre vem com algo antes: {怖|こわ}い思いをする, passar medo; {嫌|いや}な思いをする, passar por algo desagradável.", "common": 2}
+{"word": "急いては事を", "reading": "せいてはことを", "kind": "idiom", "text": "Começo do provérbio 急いては事を{仕損|しそん}じる: quem se afoba estraga o que faz, \"a pressa é inimiga da perfeição\". Muitas vezes só a primeira parte é dita. Aqui {急|せ}く se lê せく, não いそぐ.", "common": 2}
+{"word": "見るも無惨", "reading": "みるもむざん", "kind": "idiom", "text": "Terrível de se ver, em estado lastimável: 見るも無惨な{姿|すがた}, uma figura de dar pena. {見|み}るも antes de certos adjetivos quer dizer \"só de olhar já é\".", "common": 2}
+{"word": "連鎖的", "reading": "れんさてき", "kind": "word", "text": "Em cadeia, um puxando o outro: 連鎖的に{起|お}こる, acontecer em cadeia. {連鎖|れんさ} é a cadeia, a sequência de elos.", "common": 2}
+{"word": "暗示的", "reading": "あんじてき", "kind": "word", "text": "Sugestivo, que insinua sem dizer abertamente. Pede な antes de substantivo. O oposto é {明示的|めいじてき}, explícito.", "common": 2}
+{"word": "ここから先", "reading": "ここからさき", "kind": "word", "text": "Daqui em diante, deste ponto para a frente. Vale para lugar, tempo ou assunto: ここから先は{危険|きけん}だ, daqui para a frente é perigoso.", "common": 2}
+{"word": "そこから先", "reading": "そこからさき", "kind": "word", "text": "Dali em diante, daquele ponto para a frente. Refere-se a um ponto já citado, no espaço, no tempo ou numa história: そこから先は{知|し}らない, dali em diante não sei.", "common": 2}
+{"word": "約束された", "reading": "やくそくされた", "kind": "word", "text": "Prometido, garantido: 約束された{勝利|しょうり}, uma vitória assegurada. É a passiva de {約束|やくそく}する no passado, usada antes de substantivo.", "common": 2}
+{"word": "参考までに", "reading": "さんこうまでに", "kind": "word", "text": "Só para referência, a título de informação. Suaviza o que se diz ou pergunta, sem dar peso de conselho: 参考までに{聞|き}くけど, só por curiosidade.", "common": 2}
+{"word": "入れ直す", "reading": "いれなおす", "kind": "word", "pos": "godan-su", "text": "Pôr de novo, refazer: お{茶|ちゃ}を入れ直す, preparar outro chá. {直|なお}す depois da base de um verbo quer dizer \"fazer de novo\". {気合|きあ}いを入れ直す é recobrar o ânimo.", "common": 2}
+{"word": "魔的", "reading": "まてき", "kind": "word", "text": "Demoníaco, de um fascínio sobrenatural e perturbador. Pede な antes de substantivo. É palavra literária, para beleza ou atração que parece obra de demônio.", "common": 2}
+{"word": "通り魔事件", "reading": "とおりまじけん", "kind": "word", "text": "Caso de ataque a desconhecidos na rua, sem motivo aparente. {通|とお}り{魔|ま} é o agressor que fere quem passa ao acaso.", "common": 2}
+{"word": "破滅的", "reading": "はめつてき", "kind": "word", "text": "Desastroso, ruinoso, que leva à destruição: 破滅的な{結果|けっか}, um resultado catastrófico. Também se diz de quem tem um jeito autodestrutivo de viver.", "common": 2}
+{"word": "初撃", "reading": "しょげき", "kind": "word", "text": "O primeiro golpe, o ataque inicial de uma luta. É vocabulário de combate, comum em jogos e ficção de ação.", "common": 2}
+{"word": "廃工場", "reading": "はいこうじょう", "kind": "word", "text": "Fábrica abandonada, desativada. {廃|はい} indica algo fora de uso, como em {廃墟|はいきょ}, ruínas. É cenário frequente em ficção.", "common": 2}
+{"word": "千々に乱れる", "reading": "ちぢにみだれる", "kind": "idiom", "pos": "ichidan", "text": "Ficar em total desordem, dilacerar-se em mil sentimentos. Diz-se sobretudo do coração: {心|こころ}が千々に乱れる. {千々|ちぢ} quer dizer \"em mil pedaços\"; tom literário.", "common": 2}
+{"word": "木乃実", "reading": "きのみ", "kind": "word", "text": "Fruto de árvore, como noz ou castanha. É uma grafia pouco comum de {木|き}の{実|み}, com {乃|の} no lugar de の, estilo antigo que também aparece em nomes de pessoas.", "common": 2}
+{"word": "緊箍児", "reading": "きんこじ", "kind": "culture", "text": "O aro de metal na cabeça de Sun Wukong, o rei macaco de \"Jornada ao Oeste\". Ele aperta quando o monge recita uma fórmula e serve para castigar e conter o macaco.", "common": 2}
+{"word": "おざなりになる", "kind": "word", "pos": "godan-ru", "text": "Passar a ser feito de qualquer jeito, só para constar: {対応|たいおう}がおざなりになる, o atendimento vira mera formalidade. なおざり é parecido, mas é deixar de lado, negligenciar.", "common": 2}
+{"word": "お風呂に入る", "reading": "おふろにはいる", "kind": "word", "pos": "godan-ru", "text": "Tomar banho, sobretudo de banheira. No Japão, lava-se o corpo antes e depois se entra na água quente. Só no chuveiro, diz-se シャワーを{浴|あ}びる.", "common": 2}
+{"word": "じっと見る", "reading": "じっとみる", "kind": "word", "pos": "ichidan", "text": "Olhar fixamente, fitar sem desviar os olhos. じっと dá a ideia de ficar imóvel e concentrado.", "common": 2}
+{"word": "できるようになる", "kind": "word", "pos": "godan-ru", "text": "Passar a conseguir, aprender a fazer. Marca a mudança de não poder para poder: {料理|りょうり}ができるようになる, aprender a cozinhar.", "common": 2}
+{"word": "ウインドウショッピング", "kind": "word", "text": "Passeio para olhar vitrines, sem a intenção de comprar. Do inglês window shopping. Também se escreve ウィンドウショッピング.", "common": 2}
+{"word": "シンメトリ", "kind": "word", "text": "Simetria. Do inglês symmetry; a grafia シンメトリー também é comum. A palavra japonesa é {対称|たいしょう}. O oposto é アシンメトリー, assimetria.", "common": 2}
+{"word": "ある人", "reading": "あるひと", "kind": "word", "text": "Certa pessoa, alguém. ある aqui é \"um certo\", para não dizer quem é. Não confundir com o verbo ある, haver.", "common": 2}
+{"word": "意志の強い", "reading": "いしのつよい", "kind": "word", "pos": "i-adjective", "text": "De vontade firme, determinado. Vem antes do substantivo: 意志の強い{人|ひと}, pessoa de força de vontade. No fim da frase, {意志|いし}が{強|つよ}い.", "common": 2}
+{"word": "しがたい", "kind": "word", "pos": "i-adjective", "text": "Difícil de fazer, quase impossível de: {理解|りかい}しがたい, difícil de compreender. É mais formal que しにくい e costuma falar de barreira moral, emocional ou lógica.", "common": 2}
+{"word": "一台", "reading": "いちだい", "kind": "word", "text": "Uma unidade de máquina ou veículo: um carro, um computador, uma câmera. {台|だい} é o contador de aparelhos e veículos.", "common": 2}
+{"word": "一年間", "reading": "いちねんかん", "kind": "word", "text": "Um ano inteiro, durante um ano. {間|かん} marca a duração: 一年間{留学|りゅうがく}する, fazer um ano de intercâmbio.", "common": 2}
+{"word": "影響を及ぼす", "reading": "えいきょうをおよぼす", "kind": "word", "pos": "godan-su", "text": "Exercer influência, afetar, ter impacto em: {健康|けんこう}に影響を及ぼす, afetar a saúde. É mais formal que {影響|えいきょう}を{与|あた}える.", "common": 2}
+{"word": "くっだらねえ", "kind": "word", "text": "Que besteira, que coisa mais idiota. Pronúncia rude e enfática de くだらない: o っ dá força e o ない vira ねえ.", "common": 2}
+{"word": "我が心", "reading": "わがこころ", "kind": "word", "text": "Meu coração, minha alma. {我|わ}が é \"meu, nosso\" em tom literário ou solene; na conversa se diz {私|わたし}の{心|こころ}.", "common": 2}
+{"word": "回目", "reading": "かいめ", "kind": "word", "text": "A enésima vez. Usa-se com número antes para formar o ordinal: {三回目|さんかいめ}, a terceira vez. Com {何|なん}, pergunta: {何回目|なんかいめ}, quantas vezes já foram com esta?", "common": 2}
+{"word": "急な坂", "reading": "きゅうなさか", "kind": "word", "text": "Ladeira íngreme. {急|きゅう} aqui é \"íngreme\", não \"urgente\" nem \"repentino\". O oposto é {緩|ゆる}やかな{坂|さか}, ladeira suave.", "common": 2}
+{"word": "拠点とする", "reading": "きょてんとする", "kind": "word", "pos": "suru", "text": "Ter como base, usar como centro de operações: {東京|とうきょう}を拠点とする{会社|かいしゃ}, empresa sediada em Tóquio. Também se diz {拠点|きょてん}にする.", "common": 2}
+{"word": "挙げた", "reading": "あげた", "kind": "word", "text": "Passado de {挙|あ}げる: levantou (a mão), citou (um exemplo), realizou (um casamento) ou obteve (um resultado). O complemento decide: {手|て}を挙げた, ergueu a mão.", "common": 2}
+{"word": "共同者", "reading": "きょうどうしゃ", "kind": "word", "text": "Parceiro, quem faz algo em conjunto com outro. Palavra pouco comum sozinha; são mais usuais {協力者|きょうりょくしゃ}, colaborador, e {共同経営者|きょうどうけいえいしゃ}, sócio.", "common": 2}
+{"word": "近い将来", "reading": "ちかいしょうらい", "kind": "word", "text": "Futuro próximo, em breve. É comum com に: 近い将来に, num futuro próximo. Tom um pouco formal, de previsão.", "common": 2}
+{"word": "金を使う", "reading": "かねをつかう", "kind": "word", "pos": "godan-u", "text": "Gastar dinheiro. Sem o お, soa mais direto e masculino; na fala neutra, diz-se お{金|かね}を{使|つか}う.", "common": 2}
+{"word": "軍事産業", "reading": "ぐんじさんぎょう", "kind": "word", "text": "Indústria bélica, o setor que produz armas e equipamento militar. Também se diz {軍需産業|ぐんじゅさんぎょう}.", "common": 2}
+{"word": "降り始める", "reading": "ふりはじめる", "spellings": ["降りはじめる"], "kind": "word", "pos": "ichidan", "text": "Começar a chover ou a nevar, começar a cair do céu: {雨|あめ}が降り始める, começa a chover. {始|はじ}める marca o início da ação.", "common": 2}
+{"word": "根拠のない", "reading": "こんきょのない", "kind": "word", "pos": "i-adjective", "text": "Sem fundamento, infundado: 根拠のない{自信|じしん}, uma confiança sem motivo nenhum. {根拠|こんきょ} é a base de uma afirmação.", "common": 2}
+{"word": "使用可能", "reading": "しようかのう", "kind": "word", "text": "Disponível para uso, utilizável. Comum em avisos, manuais e telas. O oposto é {使用不可|しようふか}, uso proibido ou impossível.", "common": 2}
+{"word": "授業を受ける", "reading": "じゅぎょうをうける", "kind": "word", "pos": "ichidan", "text": "Assistir à aula, ter aula, do ponto de vista do aluno. Do lado do professor, dar aula é {授業|じゅぎょう}をする.", "common": 2}
+{"word": "十倍", "reading": "じゅうばい", "kind": "word", "text": "Dez vezes mais, o décuplo. {倍|ばい} multiplica; sozinho, quer dizer \"o dobro\". Cuidado: 十倍 é multiplicação, {十回|じゅっかい} é \"em dez ocasiões\".", "common": 2}
+{"word": "十分の一", "reading": "じゅうぶんのいち", "kind": "word", "text": "Um décimo. Em japonês, a fração começa pelo denominador: \"de dez partes, uma\". Aqui {十分|じゅうぶん} não tem o sentido de \"suficiente\".", "common": 2}
+{"word": "状況によって", "reading": "じょうきょうによって", "kind": "word", "text": "Dependendo da situação, conforme as circunstâncias. によって aqui indica variação. Com は, 状況によっては quer dizer \"em certos casos\".", "common": 2}
+{"word": "生死に関わる問題", "reading": "せいしにかかわるもんだい", "kind": "word", "text": "Questão de vida ou morte. {生死|せいし} é \"vida e morte\" e に{関|かか}わる, \"que diz respeito a, que põe em jogo\".", "common": 2}
+{"word": "絶対必要", "reading": "ぜったいひつよう", "kind": "word", "text": "Absolutamente necessário, imprescindível. {絶対|ぜったい} dá a força do \"de qualquer jeito\". Com に no meio, {絶対|ぜったい}に{必要|ひつよう}, é a forma mais comum na fala.", "common": 2}
+{"word": "想像しにくい", "reading": "そうぞうしにくい", "kind": "word", "pos": "i-adjective", "text": "Difícil de imaginar. にくい depois da base do verbo quer dizer \"difícil de\". O contrário é {想像|そうぞう}しやすい, fácil de imaginar.", "common": 2}
+{"word": "単独で", "reading": "たんどくで", "kind": "word", "text": "Sozinho, por conta própria, sem ajuda: 単独で{行動|こうどう}する, agir sozinho. É mais formal que {一人|ひとり}で e vale também para coisas e empresas.", "common": 2}
+{"word": "度量の広さ", "reading": "どりょうのひろさ", "kind": "word", "text": "Grandeza de espírito, generosidade para aceitar os outros e seus erros. {度量|どりょう} é a capacidade de tolerar, que em japonês é \"larga\" ou \"estreita\".", "common": 2}
+{"word": "同程度", "reading": "どうていど", "kind": "word", "text": "Do mesmo grau, no mesmo nível: 同程度の{実力|じつりょく}, capacidade equivalente. É mais formal que {同|おな}じくらい.", "common": 2}
+{"word": "内部闘争", "reading": "ないぶとうそう", "kind": "word", "text": "Luta interna, disputa de poder dentro de um grupo, partido ou organização. Parecido com {内輪揉|うちわも}め, que é mais coloquial e pode ser só uma briga entre próximos.", "common": 2}
+{"word": "二ヶ所", "reading": "にかしょ", "kind": "word", "text": "Dois lugares, dois pontos. ヶ{所|しょ} conta locais ou partes, e o ヶ se lê か. Também se escreve {二箇所|にかしょ} ou {二か所|にかしょ}.", "common": 2}
+{"word": "二割", "reading": "にわり", "kind": "word", "text": "Vinte por cento, um quinto. {割|わり} conta décimos do total: 二割{引|び}き, vinte por cento de desconto.", "common": 2}
+{"word": "辞めさせる", "reading": "やめさせる", "kind": "word", "pos": "ichidan", "text": "Fazer alguém deixar o cargo, a escola ou o clube; demitir ou obrigar a sair. É a causativa de {辞|や}める. Para fazer parar uma ação, a grafia é {止|や}めさせる.", "common": 2}
+{"word": "付け加えると", "reading": "つけくわえると", "kind": "word", "text": "Acrescentando, vale acrescentar que. Introduz uma informação a mais depois do ponto principal. É {付|つ}け{加|くわ}える, acrescentar, com と.", "common": 2}
+{"word": "かたわらに", "spellings": ["傍らに"], "kind": "word", "text": "Ao lado, junto de. Mais literário que そばに ou {横|よこ}に. O parente かたわら, sozinho, também quer dizer \"ao mesmo tempo que\", para uma atividade paralela.", "common": 2}
+{"word": "妹さん", "reading": "いもうとさん", "kind": "word", "text": "Irmã mais nova, em tom respeitoso, ao falar da irmã de outra pessoa. Para a própria, diz-se só {妹|いもうと}.", "common": 2}
+{"word": "万全の策", "reading": "ばんぜんのさく", "kind": "word", "text": "Plano sem falhas, medida que cobre todas as possibilidades. {万全|ばんぜん} é \"perfeito, sem nenhum descuido\". É comum em 万全の策をとる, tomar todas as precauções.", "common": 2}
+{"word": "無事に", "reading": "ぶじに", "kind": "word", "text": "Em segurança, sem incidentes, são e salvo: 無事に{帰|かえ}る, voltar são e salvo. Também \"sem problemas\", para algo que terminou bem.", "common": 2}
+{"word": "無断で", "reading": "むだんで", "kind": "word", "text": "Sem permissão, sem avisar: 無断で{休|やす}む, faltar sem avisar. Tom mais formal que {勝手|かって}に, que critica mais o egoísmo da ação.", "common": 2}
+{"word": "ありそう", "kind": "word", "text": "Parece haver, é bem provável que haja; também \"bem possível de acontecer\": ありそうな{話|はなし}, uma história plausível. É a base de ある com そう.", "common": 2}
+{"word": "両肘", "reading": "りょうひじ", "kind": "word", "text": "Os dois cotovelos: 両肘をつく, apoiar os cotovelos na mesa. {両|りょう} indica os dois de um par, como em {両手|りょうて}, as duas mãos.", "common": 2}
+{"word": "例外なく", "reading": "れいがいなく", "kind": "word", "text": "Sem exceção, todos: 例外なく{従|したが}う, obedecer sem exceção. É {例外|れいがい}, exceção, com なく, \"sem\".", "common": 2}
+{"word": "六本", "reading": "ろっぽん", "kind": "word", "text": "Seis unidades de coisa comprida e fina, como lápis, garrafas, dedos ou árvores. {本|ほん} muda de som conforme o número: ろっぽん, mas {二本|にほん}.", "common": 2}
+{"word": "うつむきがち", "kind": "word", "text": "Meio cabisbaixo, com tendência a olhar para baixo, por timidez, tristeza ou vergonha. がち depois da base do verbo indica inclinação frequente.", "common": 2}
+{"word": "ああぁ", "kind": "word", "text": "Aah, oh. Som prolongado de desespero, lamento, espanto ou alívio, conforme a cena. O ぁ pequeno mostra a voz que se arrasta.", "common": 2}
+{"word": "合える", "reading": "あえる", "kind": "word", "pos": "ichidan", "text": "Poder combinar, conseguir ajustar-se. É a potencial de {合|あ}う e aparece mais depois de outro verbo, com sentido recíproco: わかり合える, conseguir se entender. Para \"poder se encontrar\", a grafia é {会|あ}える.", "common": 2}
+{"word": "何人も", "reading": "なんにんも", "kind": "word", "text": "Muitas pessoas, várias pessoas. Com negação, pode ser \"não muitos\". Em leis e textos solenes lê-se なにびとも ou なんぴとも e quer dizer \"quem quer que seja\" ou, com negação, \"ninguém\".", "common": 2}
+{"word": "左に曲がる", "reading": "ひだりにまがる", "kind": "word", "pos": "godan-ru", "text": "Virar à esquerda, dobrar à esquerda. Comum ao dar direções. O contrário é {右|みぎ}に{曲|ま}がる, virar à direita.", "common": 2}
+{"word": "ごく希", "reading": "ごくまれ", "kind": "word", "text": "Raríssimo, muito pouco frequente: ごく希に, em raríssimas ocasiões. ごく é \"extremamente\". まれ também se escreve {稀|まれ} ou em kana.", "common": 2}
+{"word": "優しくする", "reading": "やさしくする", "kind": "word", "pos": "suru", "text": "Tratar bem, ser gentil com alguém; também \"fazer com delicadeza\". A pessoa vem com に: {人|ひと}に優しくする, ser gentil com os outros.", "common": 2}
+{"word": "地球上", "reading": "ちきゅうじょう", "kind": "word", "text": "Na Terra, na face do planeta: 地球上の{生物|せいぶつ}, os seres vivos da Terra. {上|じょう} aqui é \"sobre, na superfície de\".", "common": 2}
+{"word": "この類", "reading": "このるい", "kind": "word", "text": "Deste tipo, coisas dessa espécie: この類の{話|はなし}, histórias desse gênero. {類|るい} é \"categoria\"; também se lê たぐい, com o mesmo sentido e tom mais literário.", "common": 2}
+{"word": "２４日", "reading": "にじゅうよっか", "kind": "word", "text": "Dia vinte e quatro do mês; também vinte e quatro dias. A leitura é irregular: termina em よっか, como {四日|よっか}, dia quatro.", "common": 2}
+{"word": "なければいけません", "kind": "word", "text": "Tem que, é preciso. Forma polida de なければいけない, depois da base negativa do verbo: {行|い}かなければいけません, preciso ir. Exprime dever ou necessidade.", "common": 2}
+{"word": "侵しがたい", "reading": "おかしがたい", "kind": "word", "pos": "i-adjective", "text": "Inviolável, que impõe respeito e não se ousa profanar: 侵しがたい{威厳|いげん}, uma dignidade intocável. É {侵|おか}す, violar, com がたい, \"difícil de\". Tom literário.", "common": 2}
+{"word": "ざけんなよ", "kind": "word", "text": "Vai se ferrar, não brinca comigo! Forma cortada e agressiva de ふざけんなよ, de ふざけるな, \"não me venha com palhaçada\". Mostra raiva.", "common": 2}
+{"word": "衛生上", "reading": "えいせいじょう", "kind": "word", "text": "Do ponto de vista da higiene, por razões sanitárias: 衛生上の{問題|もんだい}, um problema de higiene. {上|じょう} aqui é \"no aspecto de\".", "common": 2}
+{"word": "四千", "reading": "よんせん", "kind": "word", "text": "Quatro mil. O quatro aqui se lê よん, não し. Combina com contadores: 四千{円|えん}, quatro mil ienes.", "common": 2}
+{"word": "安定した", "reading": "あんていした", "kind": "word", "text": "Estável, firme, constante: 安定した{生活|せいかつ}, uma vida estável. É o passado de {安定|あんてい}する, estabilizar-se, usado antes de substantivo.", "common": 2}
+{"word": "一日を過ごす", "reading": "いちにちをすごす", "kind": "word", "pos": "godan-su", "text": "Passar o dia: {家|いえ}で一日を過ごす, passar o dia em casa. {過|す}ごす fala de como se usa o tempo.", "common": 2}
+{"word": "うちの会社", "reading": "うちのかいしゃ", "kind": "word", "text": "A minha empresa, a empresa onde trabalho. うち é \"o nosso lado, o nosso grupo\". Informal; em tom modesto e formal, usa-se {弊社|へいしゃ}.", "common": 2}
+{"word": "選ばれる", "reading": "えらばれる", "kind": "word", "pos": "ichidan", "text": "Ser escolhido, ser eleito. É a passiva de {選|えら}ぶ. {選|えら}ばれた{者|もの} é \"o escolhido\", em tom solene.", "common": 2}
+{"word": "円を描く", "reading": "えんをえがく", "kind": "word", "pos": "godan-ku", "text": "Desenhar um círculo; também mover-se em círculo: {円|えん}を{描|えが}いて{飛|と}ぶ, voar em círculos. {描|えが}く também se lê かく, mais no sentido literal de desenhar.", "common": 2}
+{"word": "会社を起こす", "reading": "かいしゃをおこす", "kind": "word", "pos": "godan-su", "text": "Abrir uma empresa, fundar um negócio próprio. {起|お}こす aqui é dar início a algo; com o mesmo sentido também se escreve {興|おこ}す.", "common": 2}
+{"word": "肩に担ぐ", "reading": "かたにかつぐ", "kind": "word", "pos": "godan-gu", "text": "Carregar no ombro, pôr nas costas. {担|かつ}ぐ se usa para carga apoiada no ombro, como uma tora, uma espingarda ou um saco.", "common": 2}
+{"word": "辛い味", "reading": "からいあじ", "kind": "word", "text": "Gosto picante, sabor apimentado. Lido からい, {辛|から}い é ardido e, em alguns casos, salgado; lido つらい, seria \"doloroso\", mas não é o caso com {味|あじ}.", "common": 2}
+{"word": "霧に包まれる", "reading": "きりにつつまれる", "kind": "word", "pos": "ichidan", "text": "Ficar envolto em névoa, ser tomado pela neblina. Vale para paisagens e, em sentido figurado, para algo misterioso, de contornos pouco claros.", "common": 2}
+{"word": "クダまく", "kind": "idiom", "pos": "godan-ku", "text": "Resmungar sem parar, repetir queixas sem nexo, sobretudo quando se está bêbado. É a forma sem partícula de くだを{巻|ま}く.", "common": 2}
+{"word": "口から漏れる", "reading": "くちからもれる", "kind": "word", "pos": "ichidan", "text": "Escapar da boca, sair sem querer: um suspiro, um gemido, uma palavra que a pessoa não pretendia dizer. O que escapa é marcado com が.", "common": 2}
+{"word": "口笛を吹く", "reading": "くちぶえをふく", "kind": "word", "pos": "godan-ku", "text": "Assobiar com a boca. {口笛|くちぶえ} é o assobio, literalmente \"flauta de boca\", e {吹|ふ}く é soprar, o mesmo verbo dos instrumentos de sopro.", "common": 2}
+{"word": "群をなして", "reading": "ぐんをなして", "kind": "idiom", "text": "Em bando, em grande grupo: animais ou pessoas que se juntam e se movem em conjunto. Também se lê むれをなして, leitura comum na grafia {群|む}れをなして.", "common": 2}
+{"word": "計画を立てる", "reading": "けいかくをたてる", "kind": "word", "pos": "ichidan", "text": "Fazer um plano, planejar. É a combinação usual com {計画|けいかく}: {旅行|りょこう}の計画を立てる, planejar uma viagem.", "common": 2}
+{"word": "逆になる", "reading": "ぎゃくになる", "kind": "word", "pos": "godan-ru", "text": "Ficar ao contrário, inverter-se. Usa-se para ordem, posição, papéis ou resultado que sai o oposto do esperado.", "common": 2}
+{"word": "質問に答える", "reading": "しつもんにこたえる", "kind": "word", "pos": "ichidan", "text": "Responder a uma pergunta. A pergunta vai com に, não com を: {答|こた}える pede o alvo da resposta marcado com に.", "common": 2}
+{"word": "事情を話す", "reading": "じじょうをはなす", "kind": "word", "pos": "godan-su", "text": "Explicar a situação, contar o que está acontecendo ou o que houve. {事情|じじょう} são as circunstâncias e os motivos por trás de algo.", "common": 2}
+{"word": "自分の分", "reading": "じぶんのぶん", "kind": "word", "text": "A própria parte, o que cabe a si: a porção de comida, a cota de trabalho, a fatia da conta. Aqui {分|ぶん} quer dizer \"parte, porção\".", "common": 2}
+{"word": "授業中", "reading": "じゅぎょうちゅう", "kind": "word", "text": "Durante a aula, em plena aula. O sufixo {中|ちゅう} indica que algo está em andamento, como em {電話中|でんわちゅう}, ao telefone.", "common": 2}
+{"word": "熟練した", "reading": "じゅくれんした", "kind": "word", "text": "Experiente, hábil, tarimbado. Vem antes do substantivo: 熟練した{職人|しょくにん}, um artesão experiente. É a forma em た de {熟練|じゅくれん}する, adquirir perícia.", "common": 2}
+{"word": "楽しい思い出", "reading": "たのしいおもいで", "kind": "word", "text": "Boa lembrança, recordação feliz. {思|おも}い{出|で} é a memória de algo vivido, em geral com carga afetiva; {楽|たの}しい é divertido, agradável.", "common": 2}
+{"word": "知識を広める", "reading": "ちしきをひろめる", "kind": "word", "pos": "ichidan", "text": "Ampliar os conhecimentos, aprender mais sobre assuntos variados. {広|ひろ}める é alargar; dependendo da frase, também pode ser difundir o conhecimento entre outras pessoas.", "common": 2}
+{"word": "天の一角", "reading": "てんのいっかく", "kind": "word", "text": "Um canto do céu, um ponto do firmamento. Expressão literária, comum em descrições de alguém que fita um ponto distante no alto.", "common": 2}
+{"word": "電灯をつける", "reading": "でんとうをつける", "kind": "word", "pos": "ichidan", "text": "Acender a luz. {電灯|でんとう} é a lâmpada elétrica, palavra um pouco antiga; no dia a dia se diz mais {電気|でんき}をつける.", "common": 2}
+{"word": "時と場合によって", "reading": "ときとばあいによって", "kind": "idiom", "text": "Dependendo da hora e da situação, conforme o caso. Diz que algo não vale sempre. Aparentado a {時|とき}と{場合|ばあい}による, \"depende da ocasião\".", "common": 2}
+{"word": "整った", "reading": "ととのった", "kind": "word", "text": "Arrumado, bem proporcionado, em ordem: 整った{顔|かお}, um rosto de traços harmoniosos. É a forma em た de {整|ととの}う; no fim da frase pode ser \"ficou pronto\".", "common": 2}
+{"word": "涙を流す", "reading": "なみだをながす", "kind": "word", "pos": "godan-su", "text": "Derramar lágrimas, chorar. Soa mais descritivo que {泣|な}く e destaca as lágrimas correndo, sem indicar choro barulhento.", "common": 2}
+{"word": "遥か昔", "reading": "はるかむかし", "kind": "word", "text": "Muito tempo atrás, em tempos remotos. {遥|はる}か intensifica a distância, no espaço ou no tempo. Dá um tom de narração.", "common": 2}
+{"word": "犯人を捕まえる", "reading": "はんにんをつかまえる", "kind": "word", "pos": "ichidan", "text": "Prender o culpado, pegar o criminoso. {犯人|はんにん} é quem cometeu o crime, e {捕|つか}まえる é capturar.", "common": 2}
+{"word": "必死になって", "reading": "ひっしになって", "kind": "word", "text": "Desesperadamente, com todas as forças, dando tudo de si. É a forma em て de {必死|ひっし}になる, empenhar-se como se a vida dependesse disso.", "common": 2}
+{"word": "一口食べる", "reading": "ひとくちたべる", "kind": "word", "pos": "ichidan", "text": "Comer um bocado, dar uma mordida ou uma provada. {一口|ひとくち} é a quantidade que cabe na boca de uma vez.", "common": 2}
+{"word": "暇がない", "reading": "ひまがない", "kind": "word", "pos": "i-adjective", "text": "Não ter tempo livre, estar ocupado demais. Com um verbo antes, diz para que falta tempo: {寝|ね}る暇がない, não ter tempo nem de dormir.", "common": 2}
+{"word": "秘密を漏らす", "reading": "ひみつをもらす", "kind": "word", "pos": "godan-su", "text": "Revelar um segredo, deixar vazar uma informação sigilosa. {漏|も}らす serve para o vazamento proposital e para o descuido.", "common": 2}
+{"word": "蓋を閉める", "reading": "ふたをしめる", "kind": "word", "pos": "ichidan", "text": "Tampar, fechar a tampa de uma panela, um pote ou uma caixa. O contrário é {蓋|ふた}を{開|あ}ける, destampar.", "common": 2}
+{"word": "耳が利く", "reading": "みみがきく", "kind": "idiom", "pos": "godan-ku", "text": "Ter bom ouvido, escutar o que outros não percebem. Aqui {利|き}く é funcionar bem, como em {鼻|はな}が{利|き}く, ter bom faro.", "common": 2}
+{"word": "妙に思う", "reading": "みょうにおもう", "kind": "word", "pos": "godan-u", "text": "Achar estranho, ficar intrigado. {妙|みょう} indica algo esquisito, que foge do normal sem que se saiba bem por quê.", "common": 2}
+{"word": "みるたびに", "kind": "word", "text": "Toda vez que vejo, a cada vez que se vê. たびに depois do verbo quer dizer \"sempre que\" e costuma introduzir uma reação que se repete.", "common": 2}
+{"word": "元は", "reading": "もとは", "kind": "word", "text": "Originalmente, antes, no começo. Contrasta a origem com o estado atual: 元は{倉庫|そうこ}だった, antes era um depósito.", "common": 2}
+{"word": "夕食抜き", "reading": "ゆうしょくぬき", "kind": "word", "text": "Sem jantar, ficar sem o jantar. {抜|ぬ}き depois de um substantivo quer dizer \"sem\". Pode ser castigo, pressa ou opção.", "common": 2}
+{"word": "横から", "reading": "よこから", "kind": "word", "text": "Do lado, pela lateral. Também descreve quem se intromete numa conversa ou assunto alheio: 横から{口|くち}を{出|だ}す, meter-se na conversa.", "common": 2}
+{"word": "鈴を鳴らす", "reading": "すずをならす", "kind": "word", "pos": "godan-su", "text": "Tocar um sino pequeno, fazer soar um guizo. {鈴|すず} é o sininho ou guizo; lido りん, é o sininho de campainha ou o do altar budista doméstico.", "common": 2}
+{"word": "混乱状態", "reading": "こんらんじょうたい", "kind": "word", "text": "Estado de confusão, caos. Serve para uma pessoa desnorteada e para um lugar ou sistema em desordem. Muitas vezes vem com に{陥|おちい}る, cair em.", "common": 2}
+{"word": "西欧諸国", "reading": "せいおうしょこく", "kind": "word", "text": "Os países da Europa Ocidental. {諸国|しょこく} é \"vários países\" e aparece em nomes de grupos de nações. Termo de noticiário e de textos de história.", "common": 2}
+{"word": "前衛美術", "reading": "ぜんえいびじゅつ", "kind": "word", "text": "Arte de vanguarda, artes plásticas que rompem com as formas tradicionais. {前衛|ぜんえい} traduz \"avant-garde\"; {美術|びじゅつ} são as artes visuais.", "common": 2}
+{"word": "報復行為", "reading": "ほうふくこうい", "kind": "word", "text": "Ato de represália, retaliação. {報復|ほうふく} é revidar um dano sofrido. Termo formal, usado para pessoas, grupos e países.", "common": 2}
+{"word": "三分の一", "reading": "さんぶんのいち", "kind": "word", "text": "Um terço. As frações em japonês se leem do denominador para o numerador: \"de três partes, uma\".", "common": 2}
+{"word": "あれ以来", "reading": "あれいらい", "kind": "word", "text": "Desde então, desde aquilo. Marca um acontecimento conhecido pelos dois lados da conversa como ponto de partida: あれ{以来|いらい}{会|あ}っていない, não nos vemos desde então.", "common": 2}
+{"word": "管理コスト", "reading": "かんりこすと", "kind": "word", "text": "Custo de administração, gasto para manter e gerenciar algo, como um imóvel, um estoque ou um sistema. コスト vem do inglês \"cost\".", "common": 2}
+{"word": "左肩", "reading": "ひだりかた", "kind": "word", "text": "Ombro esquerdo. O direito é {右肩|みぎかた}. Junta {左|ひだり}, esquerda, e {肩|かた}, ombro.", "common": 2}
+{"word": "彼女ら", "reading": "かのじょら", "kind": "word", "text": "Elas. Plural de {彼女|かのじょ}, com o sufixo ら. {彼女|かのじょ}たち soa mais suave; ら é mais seco e comum em textos escritos.", "common": 2}
+{"word": "そうねえ", "kind": "word", "text": "Pois é, deixa eu ver, é mesmo. Usa-se para concordar ou para ganhar tempo enquanto se pensa. O ねえ alongado, sem だ, costuma soar feminino.", "common": 2}
+{"word": "早くから", "reading": "はやくから", "kind": "word", "text": "Desde cedo: cedo do dia ou desde uma fase inicial da vida ou do processo. {朝|あさ}早くから, desde de manhãzinha.", "common": 2}
+{"word": "怒りだす", "reading": "おこりだす", "kind": "word", "pos": "godan-su", "text": "Ficar bravo de repente, começar a se irritar. Junta {怒|おこ}る, zangar-se, com だす, que marca início repentino.", "common": 2}
+{"word": "踊りだす", "reading": "おどりだす", "kind": "word", "pos": "godan-su", "text": "Começar a dançar, sair dançando. O だす depois do verbo marca o início da ação, muitas vezes espontâneo. Também se escreve {踊|おど}り{出|だ}す.", "common": 2}
+{"word": "息を呑むほど", "reading": "いきをのむほど", "kind": "idiom", "text": "De tirar o fôlego, a ponto de prender a respiração. Vem antes do que impressiona: 息を呑むほど{美|うつく}しい, de uma beleza de tirar o fôlego.", "common": 2}
+{"word": "息を飲むよう", "reading": "いきをのむよう", "kind": "idiom", "text": "Como que prendendo a respiração, de tirar o fôlego. Costuma vir com な ou に: 息を飲むような{景色|けしき}, uma paisagem de tirar o fôlego.", "common": 2}
+{"word": "よりいい", "kind": "word", "text": "Melhor, ainda melhor. より antes do adjetivo faz o comparativo, \"mais\": よりいい{方法|ほうほう}, um jeito melhor. Depois de um substantivo, より é \"do que\".", "common": 2}
+{"word": "ためらいながら", "kind": "word", "text": "Hesitante, com hesitação, meio relutante. ためらう é hesitar, e ながら mostra que a hesitação acompanha outra ação ou não a impede.", "common": 2}
+{"word": "へぇー", "kind": "word", "text": "Ah é?, olha só, puxa. Reação de surpresa leve ou interesse diante de uma novidade. Dito sem ânimo, pode soar indiferente. É informal.", "common": 2}
+{"word": "一目見る", "reading": "ひとめみる", "kind": "word", "pos": "ichidan", "text": "Dar uma olhada, ver nem que seja uma vez. {一目|ひとめ} é um só olhar. Com て, indica que bastou olhar: {一目見|ひとめみ}て{分|わ}かった, percebi só de ver.", "common": 2}
+{"word": "使いすぎ", "reading": "つかいすぎ", "kind": "word", "text": "Uso excessivo, usar ou gastar demais. {使|つか}う com すぎ, \"em excesso\": お{金|かね}の使いすぎ, gastança; {目|め}の使いすぎ, vista cansada de tanto usar.", "common": 2}
+{"word": "ほとんどない", "kind": "word", "pos": "i-adjective", "text": "Quase não há, praticamente inexistente. ほとんど com negativa quer dizer \"quase nada\". Depois de verbo, indica que algo raramente acontece.", "common": 2}
+{"word": "自分の力", "reading": "じぶんのちから", "kind": "word", "text": "A própria força, a própria capacidade. Com で, é \"por conta própria, sem ajuda\": 自分の力で{解決|かいけつ}する, resolver por si mesmo.", "common": 2}
+{"word": "迎えに来る", "reading": "むかえにくる", "kind": "word", "pos": "kuru", "text": "Vir buscar alguém. Quem fala está no lugar aonde a pessoa vem. Para ir buscar, usa-se {迎|むか}えに{行|い}く.", "common": 2}
+{"word": "貫禄不足", "reading": "かんろくぶそく", "kind": "word", "text": "Falta de presença, de autoridade ou de peso. {貫禄|かんろく} é o ar imponente de quem inspira respeito, e {不足|ふそく} é falta.", "common": 2}
+{"word": "貧血気味", "reading": "ひんけつぎみ", "kind": "word", "text": "Meio anêmico, com tendência à anemia. {気味|ぎみ} depois de um substantivo indica sinais leves de algo, como em {風邪気味|かぜぎみ}, meio resfriado.", "common": 2}
+{"word": "訳にはいきません", "reading": "わけにはいきません", "kind": "idiom", "text": "Não posso, não dá para fazer isso. A impossibilidade vem do dever, da moral ou da situação, não da falta de capacidade. Forma polida de わけにはいかない.", "common": 2}
+{"word": "返答次第", "reading": "へんとうしだい", "kind": "word", "text": "Dependendo da resposta, conforme o que a pessoa responder. {次第|しだい} depois de um substantivo é \"a depender de\". Pode ter tom de ameaça.", "common": 2}
+{"word": "ぶち開ける", "reading": "ぶちあける", "kind": "word", "pos": "ichidan", "text": "Abrir com violência, arrombar, abrir um buraco à força. O prefixo ぶち dá ideia de brutalidade e soa coloquial.", "common": 2}
+{"word": "はぁー", "kind": "word", "text": "Suspiro ou bufada: cansaço, desânimo, alívio ou admiração, conforme a cena. Com entonação de pergunta, equivale a um \"hã?!\" irritado.", "common": 2}
+{"word": "骨董品屋", "reading": "こっとうひんや", "kind": "word", "text": "Loja de antiguidades, antiquário. {骨董品|こっとうひん} são objetos antigos de valor, e {屋|や} indica a loja ou o comerciante.", "common": 2}
+{"word": "探しに", "reading": "さがしに", "kind": "word", "text": "Para procurar, em busca de. Vem antes de verbo de movimento: 探しに{行|い}く, ir procurar. É o radical de {探|さが}す com に de finalidade.", "common": 2}
+{"word": "日本初", "reading": "にほんはつ", "kind": "word", "text": "O primeiro do Japão, inédito no país. {初|はつ} depois de um lugar quer dizer \"o primeiro de lá\", como em {世界初|せかいはつ}, o primeiro do mundo.", "common": 2}
+{"word": "麻雀牌", "reading": "まーじゃんぱい", "kind": "word", "text": "Peça de mahjong. São pequenas pedras retangulares com desenhos e números, usadas no jogo de origem chinesa. {牌|ぱい} é a peça.", "common": 2}
+{"word": "適した", "reading": "てきした", "kind": "word", "text": "Adequado, apropriado. Vem antes do substantivo, e aquilo a que se adapta leva に: {子供|こども}に適した{本|ほん}, um livro adequado para crianças. Vem de {適|てき}する.", "common": 2}
+{"word": "受け続ける", "reading": "うけつづける", "kind": "word", "pos": "ichidan", "text": "Continuar recebendo ou sofrendo algo, sem interrupção: tratamento, ataques, influência. O {続|つづ}ける indica que a ação se prolonga.", "common": 2}
+{"word": "ほったらかしにする", "kind": "word", "pos": "suru", "text": "Largar de lado, deixar abandonado, não cuidar. Usa-se para tarefas, objetos e pessoas que ficam sem atenção. É coloquial.", "common": 2}
+{"word": "そうかもしれない", "kind": "word", "text": "Pode ser, talvez seja isso mesmo. Resposta que admite a possibilidade sem se comprometer. A forma polida é そうかもしれません.", "common": 2}
+{"word": "ならしめる", "kind": "word", "pos": "ichidan", "text": "Fazer com que seja, tornar aquilo que é. Forma literária e formal, com o causativo antigo しめる: {人|ひと}を{人|ひと}ならしめる, fazer do homem um ser humano.", "common": 2}
+{"word": "六百", "reading": "ろっぴゃく", "kind": "word", "text": "Seiscentos. A pronúncia muda com o encontro dos sons: {六|ろく} e {百|ひゃく} viram ろっぴゃく. Em algarismos, 600.", "common": 2}
+{"word": "日本全国", "reading": "にほんぜんこく", "kind": "word", "text": "Todo o Japão, o país inteiro. Também se lê にっぽんぜんこく. Usa-se para algo que ocorre ou existe em todas as regiões.", "common": 2}
+{"word": "大学進学", "reading": "だいがくしんがく", "kind": "word", "text": "Ingresso na universidade, prosseguir os estudos no ensino superior. {進学|しんがく} é passar à etapa seguinte da vida escolar.", "common": 2}
+{"word": "計画を実行する", "reading": "けいかくをじっこうする", "kind": "word", "pos": "suru", "text": "Pôr o plano em prática, executá-lo. {実行|じっこう} é realizar de fato o que estava só na ideia.", "common": 2}
+{"word": "順を追って", "reading": "じゅんをおって", "kind": "idiom", "text": "Em ordem, passo a passo, na sequência certa. Muito usado para explicar algo do começo: 順を追って{話|はな}す, contar tudo na ordem.", "common": 2}
+{"word": "飛ぶ鳥", "reading": "とぶとり", "kind": "word", "text": "Pássaro voando, ave em voo. Aparece na expressão 飛ぶ鳥を{落|お}とす{勢|いきお}い, \"ímpeto de derrubar pássaro em voo\": estar no auge do sucesso ou do poder.", "common": 2}
+{"word": "経験を得る", "reading": "けいけんをえる", "kind": "word", "pos": "ichidan", "text": "Ganhar experiência, adquirir vivência. {得|え}る é obter e soa um pouco formal; na conversa também se diz {経験|けいけん}を{積|つ}む, acumular experiência.", "common": 2}
+{"word": "負担をかける", "reading": "ふたんをかける", "kind": "word", "pos": "ichidan", "text": "Sobrecarregar, dar trabalho ou despesa a alguém. {負担|ふたん} é o peso, físico, financeiro ou emocional; quem o sofre vai com に.", "common": 2}
+{"word": "区別がつかない", "reading": "くべつがつかない", "kind": "word", "text": "Não dar para distinguir, não saber qual é qual. Os itens confundidos vão com と ou の: {本物|ほんもの}と区別がつかない, indistinguível do verdadeiro.", "common": 2}
+{"word": "見に来る", "reading": "みにくる", "kind": "word", "pos": "kuru", "text": "Vir ver, vir assistir ou dar uma olhada. O radical {見|み} com に indica o objetivo do movimento. O contrário é {見|み}に{行|い}く, ir ver.", "common": 2}
+{"word": "あははは", "kind": "word", "text": "Ha ha ha, risada aberta e alegre. Conforme a cena, pode ser riso sem graça, para disfarçar. É onomatopeia do riso.", "common": 2}
+{"word": "二者択一を迫られる", "reading": "にしゃたくいつをせまられる", "kind": "word", "pos": "ichidan", "text": "Ser forçado a escolher entre duas opções. {二者択一|にしゃたくいつ} é a escolha de uma entre duas; {迫|せま}られる é ser pressionado.", "common": 2}
+{"word": "たったひとり", "kind": "word", "text": "Sozinho, uma única pessoa. たった reforça que é só isso, e pode dar tom de solidão: たったひとりの{家族|かぞく}, o único familiar.", "common": 2}
+{"word": "休憩をとる", "reading": "きゅうけいをとる", "kind": "word", "pos": "godan-ru", "text": "Fazer uma pausa, descansar um pouco no meio do trabalho ou do estudo. {休憩|きゅうけい} é o intervalo.", "common": 2}
+{"word": "言いやがって", "reading": "いいやがって", "kind": "word", "text": "Falando desse jeito, disse o desgraçado. É {言|い}う com やがる, que mostra raiva ou desprezo por quem age. Muito grosseiro, comum em reclamações.", "common": 2}
+{"word": "質がいい", "reading": "しつがいい", "kind": "word", "pos": "i-adjective", "text": "Ser de boa qualidade: produtos, materiais, serviços. Lido たちがいい, fala da índole ou natureza de alguém ou de algo; aparece mais no negativo たちが{悪|わる}い, maldoso.", "common": 2}
+{"word": "一年半", "reading": "いちねんはん", "kind": "word", "text": "Um ano e meio. {半|はん} depois da unidade de tempo acrescenta metade dela, como em {二時間半|にじかんはん}, duas horas e meia.", "common": 2}
+{"word": "何回か", "reading": "なんかいか", "kind": "word", "text": "Algumas vezes, várias vezes. O か transforma {何回|なんかい}, \"quantas vezes\", em quantidade indefinida. Indica um número não muito grande.", "common": 2}
+{"word": "行き道", "reading": "いきみち", "kind": "word", "text": "Caminho de ida, trajeto até o destino. Também se lê ゆきみち. O contrário é {帰|かえ}り{道|みち}, o caminho de volta.", "common": 2}
+{"word": "何か別", "reading": "なにかべつ", "kind": "word", "text": "Alguma outra coisa, algo diferente. Costuma vir com の: 何か別の{方法|ほうほう}, algum outro método. {別|べつ} é \"outro, à parte\".", "common": 2}
+{"word": "より小さい", "reading": "よりちいさい", "kind": "word", "text": "Menor, de tamanho mais reduzido. より antes do adjetivo faz o comparativo, \"mais\": より小さい{箱|はこ}, uma caixa menor.", "common": 2}
+{"word": "ループ状", "reading": "るーぷじょう", "kind": "word", "text": "Em forma de laço, em anel. O sufixo {状|じょう} indica formato ou aspecto; ループ vem do inglês \"loop\".", "common": 2}
+{"word": "基本状態", "reading": "きほんじょうたい", "kind": "word", "text": "Estado básico, condição padrão, aquilo que vale antes de qualquer mudança. {基本|きほん} é a base, e {状態|じょうたい} é o estado.", "common": 2}
+{"word": "使用条件", "reading": "しようじょうけん", "kind": "word", "text": "Condições de uso, requisitos para poder usar algo, como um produto, um serviço ou uma habilidade.", "common": 2}
+{"word": "切り捨てられる", "reading": "きりすてられる", "kind": "word", "pos": "ichidan", "text": "Ser descartado, ser cortado como dispensável. Passiva de {切|き}り{捨|す}てる, usada para pessoas abandonadas por um grupo e para frações desprezadas num cálculo.", "common": 2}
+{"word": "範囲内", "reading": "はんいない", "kind": "word", "text": "Dentro dos limites, dentro da faixa: {予想|よそう}の範囲内, dentro do esperado. O contrário é {範囲外|はんいがい}, fora do alcance.", "common": 2}
+{"word": "されつつある", "kind": "word", "text": "Está sendo feito aos poucos, vem sendo. Junta a passiva される com つつある, que mostra uma mudança em curso. Tom escrito, comum em notícias.", "common": 2}
+{"word": "空気を読めない", "reading": "くうきをよめない", "kind": "idiom", "text": "Não perceber o clima, ser sem noção. Diz-se de quem não capta o que os outros sentem e fala ou age fora de hora. {空気|くうき} é o \"ar\" da situação.", "common": 2}
+{"word": "宿泊客", "reading": "しゅくはくきゃく", "kind": "word", "text": "Hóspede, cliente que pernoita num hotel ou numa pousada. {宿泊|しゅくはく} é a hospedagem, e {客|きゃく} é o cliente.", "common": 2}
+{"word": "彼個人", "reading": "かれこじん", "kind": "word", "text": "Ele como indivíduo, ele em pessoa, separado do grupo, da empresa ou do cargo: 彼個人の{意見|いけん}, a opinião pessoal dele.", "common": 2}
+{"word": "若い頃", "reading": "わかいころ", "kind": "word", "text": "Quando jovem, na juventude, os tempos de moço. {頃|ころ} indica uma época aproximada da vida ou do ano.", "common": 2}
+{"word": "町全体", "reading": "まちぜんたい", "kind": "word", "text": "A cidade inteira, toda a cidade. {全体|ぜんたい} depois de um substantivo quer dizer \"como um todo\". {町|まち} serve para cidade pequena ou bairro.", "common": 2}
+{"word": "ああいう風に", "reading": "ああいうふうに", "kind": "word", "text": "Daquele jeito, daquela maneira. Refere-se a algo que quem fala e quem ouve conhecem ou veem à distância. O paralelo mais próximo é こういう{風|ふう}に, deste jeito.", "common": 2}
+{"word": "険しい目", "reading": "けわしいめ", "kind": "word", "text": "Olhar severo, olhos duros. {険|けわ}しい descreve montanhas íngremes e também expressões tensas, de raiva ou desconfiança.", "common": 2}
+{"word": "そうなんです", "kind": "word", "text": "É isso mesmo, pois é, exatamente. Confirma o que o outro disse, com tom de explicação dado pelo んです. É polido e comum na conversa.", "common": 2}
+{"word": "最終報告", "reading": "さいしゅうほうこく", "kind": "word", "text": "Relatório final, a comunicação que encerra um trabalho, uma investigação ou um projeto. {中間報告|ちゅうかんほうこく} é o relatório parcial.", "common": 2}
+{"word": "罰せられる", "reading": "ばっせられる", "kind": "word", "pos": "ichidan", "text": "Ser punido, ser castigado. Passiva de {罰|ばっ}する, punir. Usa-se para leis, regras e castigos divinos.", "common": 2}
+{"word": "話し始める", "reading": "はなしはじめる", "kind": "word", "pos": "ichidan", "text": "Começar a falar. Junta {話|はな}す com {始|はじ}める, que marca o início de uma ação de modo neutro, sem a ideia de repente de だす.", "common": 2}
+{"word": "歩き始める", "reading": "あるきはじめる", "kind": "word", "pos": "ichidan", "text": "Começar a andar. Também se diz da criança que dá os primeiros passos. É mais neutro que {歩|ある}き{出|だ}す, que sugere um início repentino.", "common": 2}
+{"word": "実経験", "reading": "じつけいけん", "kind": "word", "text": "Experiência real, prática de verdade, em contraste com teoria ou treino. {実|じつ} é \"real, de fato\". No dia a dia são mais comuns {実体験|じったいけん} e {実務経験|じつむけいけん}.", "common": 2}
+{"word": "見抜ける", "reading": "みぬける", "kind": "word", "pos": "ichidan", "text": "Conseguir perceber o que está por trás, saber desmascarar uma mentira ou intenção. Potencial de {見抜|みぬ}く, enxergar através das aparências.", "common": 2}
+{"word": "言い表せる", "reading": "いいあらわせる", "kind": "word", "pos": "ichidan", "text": "Conseguir expressar em palavras. Potencial de {言|い}い{表|あらわ}す. Aparece muito no negativo, para sentimentos difíceis de descrever.", "common": 2}
+{"word": "ばきっと", "kind": "word", "text": "Crac, com um estalo forte. Som ou modo de algo duro que se quebra de uma vez, como um galho, uma tábua ou um osso.", "common": 2}
+{"word": "懲りない", "reading": "こりない", "kind": "word", "text": "Que não aprende a lição, que não se emenda. Diz-se de quem repete o mesmo erro mesmo depois de se dar mal. Negativa de {懲|こ}りる.", "common": 2}
+{"word": "理解しがたい", "reading": "りかいしがたい", "kind": "word", "pos": "i-adjective", "text": "Difícil de entender ou de aceitar. O sufixo がたい indica algo que quase não se consegue fazer e soa mais formal que にくい.", "common": 2}
+{"word": "少なすぎる", "reading": "すくなすぎる", "kind": "word", "pos": "ichidan", "text": "Ser pouco demais, insuficiente. Junta {少|すく}ない com すぎる, \"em excesso\". Note que o な permanece e só o い final cai.", "common": 2}
+{"word": "ありていに", "kind": "word", "text": "Francamente, sem rodeios, dizendo as coisas como são. Quase sempre em ありていに{言|い}えば, \"para falar a verdade\".", "common": 2}
+{"word": "したがる", "kind": "word", "pos": "godan-ru", "text": "Querer fazer, mostrar vontade de fazer. É したい com がる, usado para o desejo de outra pessoa visto pelo comportamento: {話|はなし}をしたがる, vive querendo conversar.", "common": 2}
+{"word": "無事か", "reading": "ぶじか", "kind": "word", "text": "Você está bem?, está a salvo? Pergunta curta e direta, de tom masculino ou de urgência. No meio da frase é \"se está a salvo\": 無事かどうか, se está bem ou não.", "common": 2}
+{"word": "考えれば考えるほど", "reading": "かんがえればかんがえるほど", "kind": "word", "text": "Quanto mais se pensa. A estrutura ば mais ほど indica que duas coisas crescem juntas: quanto mais penso, mais confuso fico, por exemplo.", "common": 2}
+{"word": "指示を出す", "reading": "しじをだす", "kind": "word", "pos": "godan-su", "text": "Dar instruções, dar ordens sobre o que fazer. {指示|しじ} é a orientação de quem comanda, menos rígida que {命令|めいれい}, ordem.", "common": 2}
+{"word": "世界全体", "reading": "せかいぜんたい", "kind": "word", "text": "O mundo inteiro, o mundo como um todo. {全体|ぜんたい} vem depois do substantivo e abrange todas as partes dele.", "common": 2}
+{"word": "大儀そうに", "reading": "たいぎそうに", "kind": "word", "text": "Com ar de cansaço, como se fosse um esforço enorme. {大儀|たいぎ} é algo penoso ou trabalhoso, e そうに descreve a aparência de quem age.", "common": 2}
+{"word": "気にもしない", "reading": "きにもしない", "kind": "word", "text": "Nem se importar, não dar a menor atenção. O も reforça a negativa de {気|き}にする, preocupar-se com algo.", "common": 2}
+{"word": "握手を交わす", "reading": "あくしゅをかわす", "kind": "word", "pos": "godan-su", "text": "Trocar um aperto de mão. {交|か}わす indica ação recíproca, como em {挨拶|あいさつ}を{交|か}わす, trocar cumprimentos. Soa mais formal que {握手|あくしゅ}する.", "common": 2}
+{"word": "親犬", "reading": "おやいぬ", "kind": "word", "text": "Cão ou cadela que tem filhotes, a mãe ou o pai deles. O filhote é {子犬|こいぬ}. {親|おや} antes de um animal indica o genitor.", "common": 2}
+{"word": "渦巻き状", "reading": "うずまきじょう", "kind": "word", "text": "Em forma de espiral, em redemoinho. {渦巻|うずま}き é o redemoinho ou a espiral, e {状|じょう} indica formato.", "common": 2}
+{"word": "ぶつかり合い", "reading": "ぶつかりあい", "kind": "word", "text": "Choque, embate entre forças, corpos ou opiniões. É o substantivo de ぶつかり{合|あ}う, chocar-se um contra o outro.", "common": 2}
+{"word": "大盛況", "reading": "だいせいきょう", "kind": "word", "text": "Grande sucesso de público, casa cheia, movimento enorme. Usa-se para eventos, lojas e festas. {盛況|せいきょう} é a animação de um lugar cheio.", "common": 2}
+{"word": "その下に", "reading": "そのしたに", "kind": "word", "text": "Embaixo disso, por baixo dele. {下|した}に indica posição inferior, e その retoma algo já mencionado.", "common": 2}
+{"word": "反対方向", "reading": "はんたいほうこう", "kind": "word", "text": "Direção oposta, sentido contrário. 反対方向に{歩|ある}く é andar para o outro lado. Também se diz {逆方向|ぎゃくほうこう}.", "common": 2}
+{"word": "ゲマトリア", "kind": "culture", "text": "Gematria, método que atribui valores numéricos às letras e compara palavras por eles. É ligado sobretudo à tradição mística judaica e ao alfabeto hebraico.", "common": 2}
+{"word": "鮮魚店", "reading": "せんぎょてん", "kind": "word", "text": "Peixaria, loja de peixe fresco e frutos do mar. É o termo mais formal; na conversa se diz {魚屋|さかなや}.", "common": 2}
+{"word": "驚かせる", "reading": "おどろかせる", "kind": "word", "pos": "ichidan", "text": "Assustar, surpreender alguém. É a forma causativa de {驚|おどろ}く, espantar-se. A surpresa pode ser boa ou ruim.", "common": 2}
+{"word": "意識を変える", "reading": "いしきをかえる", "kind": "word", "pos": "ichidan", "text": "Mudar a mentalidade, mudar a forma de encarar algo. {意識|いしき} aqui é a atitude ou a consciência diante de um assunto.", "common": 2}
+{"word": "企業間", "reading": "きぎょうかん", "kind": "word", "text": "Entre empresas. {間|かん} depois de um substantivo quer dizer \"entre\": 企業間の{競争|きょうそう}, a concorrência entre empresas.", "common": 2}
+{"word": "友人宅", "reading": "ゆうじんたく", "kind": "word", "text": "Casa de um amigo. O sufixo {宅|たく} indica a residência de alguém. É mais formal que {友達|ともだち}の{家|いえ}.", "common": 2}
+{"word": "まずあり得ない", "reading": "まずありえない", "kind": "word", "text": "Praticamente impossível, quase certamente não acontece. まず com negativa dá o sentido de \"com quase toda a certeza\".", "common": 2}
+{"word": "確かなものにする", "reading": "たしかなものにする", "kind": "word", "pos": "suru", "text": "Consolidar, tornar certo, garantir: a vitória, uma posição, uma convicção. {確|たし}かな é seguro, firme.", "common": 2}
+{"word": "有利になる", "reading": "ゆうりになる", "kind": "word", "pos": "godan-ru", "text": "Ficar em vantagem, tornar-se favorável. {有利|ゆうり} é vantajoso, e o contrário é {不利|ふり}. Quem se beneficia costuma ir com に.", "common": 2}
+{"word": "それだけの価値がある", "reading": "それだけのかちがある", "kind": "word", "pos": "godan-ru", "text": "Valer a pena, ter valor à altura do preço ou do esforço. それだけの retoma o custo já citado: \"o tanto de valor que justifica isso\".", "common": 2}
+{"word": "好きでも嫌いでも", "reading": "すきでもきらいでも", "kind": "word", "text": "Nem gosto nem desgosto. Costuma continuar com ない: 好きでも嫌いでもない, ser indiferente, não ter opinião forte sobre algo.", "common": 2}
+{"word": "調査中", "reading": "ちょうさちゅう", "kind": "word", "text": "Em investigação, sendo apurado. {調査|ちょうさ} é a pesquisa ou averiguação, e {中|ちゅう} indica que está em andamento. Comum em notícias e comunicados.", "common": 2}
+{"word": "ぶつけ合う", "reading": "ぶつけあう", "kind": "word", "pos": "godan-u", "text": "Atirar um contra o outro, confrontar: golpes, opiniões, sentimentos. {意見|いけん}をぶつけ合う, discutir abertamente. O {合|あ}う marca a reciprocidade.", "common": 2}
+{"word": "時の流れ", "reading": "ときのながれ", "kind": "word", "text": "A passagem do tempo, o correr dos anos. {流|なが}れ é a correnteza: o tempo é visto como um rio que não volta.", "common": 2}
+{"word": "試験中", "reading": "しけんちゅう", "kind": "word", "text": "Durante a prova, em pleno exame. Conforme o contexto, também pode ser \"em teste\", dito de máquinas ou produtos ainda em avaliação.", "common": 2}
+{"word": "まがうことなき", "kind": "idiom", "text": "Inconfundível, autêntico, sem sombra de dúvida. Vem antes do substantivo, em tom literário: まがうことなき{本物|ほんもの}, o verdadeiro, sem dúvida.", "common": 2}
+{"word": "にやっと笑う", "reading": "にやっとわらう", "kind": "word", "pos": "godan-u", "text": "Abrir um sorrisinho de canto, dar um sorriso malicioso ou satisfeito. にやっと mostra que o sorriso surge por um instante.", "common": 2}
+{"word": "女子生徒", "reading": "じょしせいと", "kind": "word", "text": "Aluna, estudante do sexo feminino, em geral do fundamental II ou do ensino médio. O masculino é {男子生徒|だんしせいと}.", "common": 2}
+{"word": "わりとどうでもいい", "kind": "word", "text": "Meio que tanto faz, não tem lá muita importância. わりと, \"até que, relativamente\", suaviza a franqueza de どうでもいい.", "common": 2}
+{"word": "普段から", "reading": "ふだんから", "kind": "word", "text": "No dia a dia, normalmente, desde sempre. Fala de um hábito mantido com regularidade, e não só em ocasiões especiais.", "common": 2}
+{"word": "拳を打つ", "reading": "けんをうつ", "kind": "word", "pos": "godan-tsu", "text": "Dar um soco, desferir um golpe com o punho. Lido けん, lembra as artes marciais. {拳|こぶし} é a leitura para o punho fechado em si.", "common": 2}
+{"word": "薄れゆく", "reading": "うすれゆく", "kind": "word", "text": "Que vai se apagando, que se desvanece aos poucos: 薄れゆく{意識|いしき}, a consciência que se esvai. ゆく dá um tom literário de mudança gradual.", "common": 2}
+{"word": "県立高校", "reading": "けんりつこうこう", "kind": "word", "text": "Escola de ensino médio mantida pela província. {県立|けんりつ} é \"provincial\", ao lado de {市立|しりつ}, municipal, e {私立|しりつ}, particular.", "common": 2}
+{"word": "代わりになる", "reading": "かわりになる", "kind": "word", "pos": "godan-ru", "text": "Servir de substituto, ficar no lugar de alguém ou de algo. O que é substituído vai com の: {母|はは}の代わりになる, fazer as vezes de mãe.", "common": 2}
+{"word": "早すぎる", "reading": "はやすぎる", "kind": "word", "pos": "ichidan", "text": "Ser cedo demais ou rápido demais. Com {早|はや}い, refere-se ao momento; para velocidade, a grafia usual é {速|はや}すぎる.", "common": 2}
+{"word": "酷すぎる", "reading": "ひどすぎる", "kind": "word", "pos": "ichidan", "text": "Ser cruel demais, péssimo, horrível. Junta {酷|ひど}い com すぎる, \"em excesso\". Usa-se para atos, tratamento, estado ou qualidade.", "common": 2}
+{"word": "関心を持つ", "reading": "かんしんをもつ", "kind": "word", "pos": "godan-tsu", "text": "Ter interesse, interessar-se por um assunto. O assunto vai com に: {歴史|れきし}に関心を持つ, interessar-se por história. Mais sério que {興味|きょうみ}.", "common": 2}
+{"word": "利用法", "reading": "りようほう", "kind": "word", "text": "Modo de usar, forma de aproveitar algo. {法|ほう} aqui é \"método\", não \"lei\". Fala do proveito que se tira de uma coisa.", "common": 2}
+{"word": "黒い目", "reading": "くろいめ", "kind": "word", "text": "Olhos pretos ou escuros. É a cor de olhos mais comum no Japão. Já {黒目|くろめ} é a parte escura do olho, íris e pupila.", "common": 2}
+{"word": "ほしいだけ", "kind": "word", "text": "Só querer, apenas desejar algo. だけ limita: é isso e nada além. ほしい pede coisa ou, depois de て, a ação de outra pessoa.", "common": 2}
+{"word": "保護法", "reading": "ほごほう", "kind": "word", "text": "Lei de proteção, como a de animais, do consumidor ou de dados pessoais. Aparece no fim do nome das leis. {保護|ほご} é proteção.", "common": 2}
+{"word": "見上げるよう", "reading": "みあげるよう", "kind": "word", "text": "Como que olhando para cima. Costuma vir com な ou に: 見上げるような{大男|おおおとこ}, um homem tão alto que é preciso erguer os olhos.", "common": 2}
+{"word": "登りきる", "reading": "のぼりきる", "kind": "word", "pos": "godan-ru", "text": "Subir até o fim, chegar ao topo de uma escada, ladeira ou montanha. O きる depois do verbo indica ação levada até o final.", "common": 2}
+{"word": "治療中", "reading": "ちりょうちゅう", "kind": "word", "text": "Em tratamento, durante o tratamento médico ou dentário. {治療|ちりょう} é o cuidado para curar, e {中|ちゅう} indica que está em curso.", "common": 2}
+{"word": "役にもたたない", "reading": "やくにもたたない", "kind": "word", "text": "Não servir para nada, ser inútil. O も reforça a negativa de {役|やく}に{立|た}つ, ser útil. Costuma ter tom de desprezo ou frustração.", "common": 2}
+{"word": "月日が経つ", "reading": "つきひがたつ", "kind": "word", "pos": "godan-tsu", "text": "Passarem-se os dias e os meses, o tempo passar. {月日|つきひ} é o tempo visto em meses e dias, um pouco mais literário que {時間|じかん}.", "common": 2}
+{"word": "火炎温度", "reading": "かえんおんど", "kind": "word", "text": "Temperatura da chama. {火炎|かえん} é chama, labareda, palavra técnica ou formal; na linguagem comum se diz {炎|ほのお}.", "common": 2}
+{"word": "より上", "reading": "よりうえ", "kind": "word", "text": "Mais acima, superior, de nível mais alto. O より antes de {上|うえ} faz o comparativo. Vale para posição física, hierarquia e qualidade.", "common": 2}
+{"word": "のこさず", "kind": "word", "text": "Sem deixar nada, tudo, até o fim. Negativa de {残|のこ}す com ず: のこさず{食|た}べる, comer tudo, sem deixar sobra.", "common": 2}
+{"word": "興味を引く", "reading": "きょうみをひく", "spellings": ["興味をひく"], "kind": "word", "pos": "godan-ku", "text": "Despertar o interesse, chamar a atenção, atrair. {人|ひと}の興味を引く, interessar as pessoas. {引|ひ}く aqui é atrair, puxar para si.", "common": 2}
+{"word": "香りがする", "reading": "かおりがする", "kind": "word", "pos": "suru", "text": "Ter cheiro, exalar um aroma. O cheiro é marcado com の: {花|はな}の香りがする, cheira a flores. {香|かお}り é cheiro agradável, ao contrário do neutro {匂|にお}い.", "common": 2}
+{"word": "何階", "reading": "なんがい", "kind": "word", "text": "Que andar? Também se lê なんかい. Pergunta o andar de um prédio ou, conforme a frase, quantos andares ele tem.", "common": 2}
+{"word": "ユーモアセンス", "kind": "word", "text": "Senso de humor. Vem do inglês \"humor\" e \"sense\". Costuma aparecer com が ou の: ユーモアセンスがある, ter senso de humor.", "common": 2}
+{"word": "ボテッと", "kind": "word", "text": "De modo pesado e rechonchudo, com um baque surdo. Descreve algo gordo ou volumoso, ou que cai com peso e moleza.", "common": 2}
+{"word": "指芸", "reading": "ゆびげい", "kind": "word", "text": "Arte feita com os dedos, truques ou habilidades de dedo. Composto transparente de {指|ゆび}, dedo, e {芸|げい}, arte ou número de habilidade; pouco comum.", "common": 2}
+{"word": "肉食魚", "reading": "にくしょくぎょ", "kind": "word", "text": "Peixe carnívoro. {肉食|にくしょく} é \"que come carne\", e a leitura de {魚|ぎょ} é a dos compostos. Exemplos são a piranha e muitos tubarões.", "common": 2}
+{"word": "犠牲者が出る", "reading": "ぎせいしゃがでる", "kind": "word", "pos": "godan-ru", "text": "Haver vítimas, resultar em mortes. {犠牲者|ぎせいしゃ} é a vítima, em geral fatal, de acidente, desastre, guerra ou crime.", "common": 2}
+{"word": "顔を覗く", "reading": "かおをのぞく", "kind": "word", "pos": "godan-ku", "text": "Olhar bem de perto o rosto de alguém, inclinar-se para ver a expressão da pessoa. É parecido com {顔|かお}を{覗|のぞ}き{込|こ}む, mais frequente.", "common": 2}
+{"word": "先に進める", "reading": "さきにすすめる", "kind": "word", "pos": "ichidan", "text": "Conseguir seguir em frente, poder avançar; ou levar algo adiante. Pode ser o potencial de {進|すす}む ou o verbo transitivo {進|すす}める, conforme a frase.", "common": 2}
+{"word": "頬を紅潮させる", "reading": "ほおをこうちょうさせる", "kind": "word", "pos": "ichidan", "text": "Ficar com as bochechas coradas, enrubescer de vergonha, emoção ou excitação. {紅潮|こうちょう} é o rubor do rosto. Tom de narração. Também se lê ほほ.", "common": 2}
+{"word": "ピンク色", "reading": "ぴんくいろ", "kind": "word", "text": "Cor-de-rosa. ピンク vem do inglês \"pink\", e {色|いろ} é cor. Com の, vem antes do substantivo: ピンク色の{花|はな}, uma flor rosa.", "common": 2}
+{"word": "美味しそう", "reading": "おいしそう", "kind": "word", "text": "Parece gostoso, que cara boa. O そう ligado ao adjetivo indica impressão pela aparência ou pelo cheiro, antes de provar.", "common": 2}
+{"word": "一千万", "reading": "いっせんまん", "kind": "word", "text": "Dez milhões. O japonês conta de dez mil em dez mil: {一千|いっせん} vezes {万|まん}. Em algarismos, 10.000.000.", "common": 2}
+{"word": "数年後", "reading": "すうねんご", "kind": "word", "text": "Alguns anos depois, daqui a alguns anos. {数|すう} indica um número pequeno e vago, e {後|ご}, \"depois de\", conta a partir de certo momento.", "common": 2}
+{"word": "あたしたち", "spellings": ["あたし達"], "kind": "word", "text": "Nós. Plural de あたし, \"eu\" informal e de tom feminino, com o sufixo たち. Equivale a {私|わたし}たち numa fala mais descontraída.", "common": 2}
+{"word": "勇気を持つ", "reading": "ゆうきをもつ", "kind": "word", "pos": "godan-tsu", "text": "Ter coragem, criar coragem. Muito usado em conselhos e incentivos: {勇気|ゆうき}を{持|も}って, com coragem. {勇気|ゆうき} é a coragem.", "common": 2}
+{"word": "後になる", "reading": "あとになる", "kind": "word", "pos": "godan-ru", "text": "Ficar para depois, ser deixado para mais tarde. Em {後|あと}になって, quer dizer \"só mais tarde\", como quando se percebe algo passado o momento.", "common": 2}
+{"word": "旅に出る", "reading": "たびにでる", "kind": "word", "pos": "ichidan", "text": "Partir em viagem, sair pelo mundo. {旅|たび} tem um tom mais poético que {旅行|りょこう} e sugere jornada, muitas vezes longa.", "common": 2}
+{"word": "少ししたら", "reading": "すこししたら", "kind": "word", "text": "Daqui a pouco, depois de um tempinho. É {少|すこ}しする, \"passar um pouco de tempo\", na forma condicional たら.", "common": 2}
+{"word": "息を止める", "reading": "いきをとめる", "kind": "word", "pos": "ichidan", "text": "Prender a respiração, por vontade própria ou por tensão. O verbo {止|と}める é parar algo; {息|いき}が{止|と}まる é a respiração parar sozinha.", "common": 2}
+{"word": "くー", "kind": "word", "text": "Som de quem dorme tranquilo, de barriga roncando ou de quem geme de frustração, \"ai, que raiva!\". O sentido depende da cena.", "common": 2}
+{"word": "死に繋がる", "reading": "しにつながる", "kind": "word", "pos": "godan-ru", "text": "Levar à morte, ser fatal. Usa-se para doenças, erros ou perigos capazes de matar. {繋|つな}がる é ligar-se a algo, ter como resultado.", "common": 2}
+{"word": "足を踏み出す", "reading": "あしをふみだす", "kind": "word", "pos": "godan-su", "text": "Dar um passo à frente. Em sentido figurado, é dar o primeiro passo em algo novo. {踏|ふ}み{出|だ}す é avançar o pé.", "common": 2}
+{"word": "結論を出す", "reading": "けつろんをだす", "kind": "word", "pos": "godan-su", "text": "Chegar a uma conclusão, decidir depois de pensar ou discutir. {結論|けつろん} é a conclusão. Já {結論|けつろん}が{出|で}る é a conclusão surgir.", "common": 2}
+{"word": "女性らしい", "reading": "じょせいらしい", "kind": "word", "pos": "i-adjective", "text": "Feminino, próprio de mulher. らしい depois do substantivo indica o que é típico dele. É um pouco mais formal que {女|おんな}らしい.", "common": 2}
+{"word": "足音を立てる", "reading": "あしおとをたてる", "spellings": ["足音をたてる"], "kind": "word", "pos": "ichidan", "text": "Fazer barulho ao andar. Muito comum no negativo: {足音|あしおと}を{立|た}てずに, sem fazer barulho com os passos. {足音|あしおと} é o som dos passos.", "common": 2}
+{"word": "勇気ある", "reading": "ゆうきある", "kind": "word", "text": "Corajoso, valente. Vem antes do substantivo: 勇気ある{行動|こうどう}, um ato de coragem. É {勇気|ゆうき}がある sem o が, com tom mais escrito.", "common": 2}
+{"word": "組み分ける", "reading": "くみわける", "kind": "word", "pos": "ichidan", "text": "Dividir em grupos ou equipes, separar em turmas. É o verbo ligado ao substantivo {組分|くみわ}け, a divisão em grupos.", "common": 2}
+{"word": "生涯最高", "reading": "しょうがいさいこう", "kind": "word", "text": "O melhor da vida toda, o ponto mais alto de uma vida. {生涯|しょうがい} é a vida inteira, e {最高|さいこう} é o máximo.", "common": 2}
+{"word": "すまなかった", "kind": "word", "text": "Desculpe, me perdoe pelo que fiz. Passado de すまない. Tom sério e contido, mais comum em fala masculina ou de gente mais velha.", "common": 2}
+{"word": "どうしたん", "kind": "word", "text": "O que foi?, que houve? É どうしたの em fala regional, sobretudo do oeste do Japão, ou apenas descontraída. Mostra preocupação ou curiosidade.", "common": 2}
+{"word": "うまいこと", "kind": "word", "text": "Com jeito, direitinho, de modo a dar certo: うまいことやる, sair-se bem, dar um jeito esperto. É coloquial e muito ouvido na região de Kansai.", "common": 2}
+{"word": "不満点", "reading": "ふまんてん", "kind": "word", "text": "Ponto de insatisfação, aspecto que desagrada em um produto, serviço ou situação. {不満|ふまん} é o descontentamento, e {点|てん} é o ponto.", "common": 2}
+{"word": "行きは良い良い帰りは怖い", "reading": "いきはよいよいかえりはこわい", "kind": "culture", "text": "\"A ida é tranquila, a volta dá medo\". Verso da cantiga infantil とおりゃんせ, citado quando é fácil entrar em algo e difícil sair.", "common": 2}
+{"word": "コートハンガー", "kind": "word", "text": "Cabide ou cabideiro para casacos. Vem do inglês \"coat hanger\", mas também se usa para o móvel de pé ou o gancho onde se penduram os casacos.", "common": 2}
+{"word": "名前だけ", "reading": "なまえだけ", "kind": "word", "text": "Só o nome, apenas de nome. Pode ser \"saber só o nome\" ou algo que tem o título, mas não o conteúdo: 名前だけの{社長|しゃちょう}, presidente só de nome.", "common": 2}
+{"word": "競泳水着", "reading": "きょうえいみずぎ", "kind": "word", "text": "Maiô de competição, roupa de natação esportiva. {競泳|きょうえい} é a natação competitiva, e {水着|みずぎ} é traje de banho.", "common": 2}
+{"word": "アヴァン", "kind": "word", "text": "Do francês \"avant\", antes. Costuma ser a forma curta de アヴァンタイトル, a cena que passa antes da abertura em animes, filmes e séries.", "common": 2}
+{"word": "あぶなかしい", "kind": "word", "pos": "i-adjective", "text": "Que dá insegurança, instável, arriscado. Variante de {危|あぶ}なっかしい, a forma mais comum. Diz-se de um jeito desajeitado que parece prestes a dar errado.", "common": 2}
+{"word": "四文字", "reading": "よんもじ", "kind": "word", "text": "Quatro letras, quatro caracteres. {文字|もじ} vale para kanji, kana ou letras. Também se lê よもじ.", "common": 2}
+{"word": "北西部", "reading": "ほくせいぶ", "kind": "word", "text": "Região noroeste, a parte noroeste de um país, província ou cidade. {北西|ほくせい} é noroeste, e {部|ぶ} indica parte de um todo.", "common": 2}
+{"word": "近隣住民", "reading": "きんりんじゅうみん", "kind": "word", "text": "Moradores da vizinhança, os vizinhos em geral. Termo de notícias e comunicados; na conversa se diz {近所|きんじょ}の{人|ひと}.", "common": 2}
+{"word": "ピーン", "kind": "word", "text": "Som agudo e limpo, \"plim\", ou algo bem esticado, retesado. Também marca o estalo de uma ideia súbita, e a tensão no ar.", "common": 2}
+{"word": "油で揚げる", "reading": "あぶらであげる", "kind": "word", "pos": "ichidan", "text": "Fritar em óleo, fazer por imersão. {揚|あ}げる se usa para tempura e croquetes; {炒|いた}める é refogar ou saltear.", "common": 2}
+{"word": "若い子", "reading": "わかいこ", "kind": "word", "text": "Jovem, moça ou rapaz. {子|こ} aqui não é só criança: serve para pessoas novas vistas por alguém mais velho, com tom de familiaridade.", "common": 2}
+{"word": "宙に舞う", "reading": "ちゅうにまう", "kind": "word", "pos": "godan-u", "text": "Voar pelos ares, flutuar no ar, esvoaçar: papéis, pétalas, poeira ou até um corpo lançado. {宙|ちゅう} é o espaço, o ar.", "common": 2}
+{"word": "大抜擢", "reading": "だいばってき", "kind": "word", "text": "Promoção ou escolha surpreendente para um papel importante, passando à frente de outros. {抜擢|ばってき} é a escolha de alguém para um posto, e {大|だい} intensifica.", "common": 2}
+{"word": "史上初", "reading": "しじょうはつ", "kind": "word", "text": "O primeiro da história, inédito. Vem com の: 史上初の{快挙|かいきょ}, uma façanha inédita. {史上|しじょう} é \"na história\".", "common": 2}
+{"word": "皮肉なことに", "reading": "ひにくなことに", "kind": "word", "text": "Ironicamente, por ironia. Comenta um fato que saiu ao contrário do esperado. {皮肉|ひにく} é ironia ou sarcasmo.", "common": 2}
+{"word": "雨が降る", "reading": "あめがふる", "kind": "word", "pos": "godan-ru", "text": "Chover. Em japonês se diz que a chuva \"cai\": {雨|あめ} é o sujeito, e {降|ふ}る serve também para neve e granizo.", "common": 2}
+{"word": "お名前", "reading": "おなまえ", "kind": "word", "text": "Seu nome, o nome do senhor ou da senhora. O お mostra respeito, por isso não se usa para o próprio nome. お名前は? é \"qual o seu nome?\".", "common": 2}
+{"word": "なし崩し的", "reading": "なしくずしてき", "kind": "word", "text": "Feito aos poucos, sem decisão clara, até virar fato consumado. Aparece muito em なし崩し的に. Costuma ser crítica a quem deixa a situação correr.", "common": 2}
+{"word": "同時刻", "reading": "どうじこく", "kind": "word", "text": "No mesmo horário, na mesma hora. Aparece em relatos para mostrar o que ocorria em outro lugar. {同|どう} é \"o mesmo\".", "common": 2}
+{"word": "ショウタイム", "kind": "word", "text": "Hora do show. Do inglês \"showtime\". Anuncia o começo de um espetáculo ou, em tom teatral, de uma ação empolgante. A grafia mais comum é ショータイム.", "common": 2}
+{"word": "正確に言うと", "reading": "せいかくにいうと", "kind": "word", "text": "Para ser exato, mais precisamente. Introduz uma correção ou um detalhe sobre o que se acabou de dizer. {正確|せいかく} é exato.", "common": 2}
+{"word": "いかなる理由", "reading": "いかなるりゆう", "kind": "word", "text": "Qualquer motivo, seja qual for a razão. Costuma continuar com でも ou があろうと: いかなる理由があろうと, seja qual for o motivo. Tom formal.", "common": 2}
+{"word": "大迫力", "reading": "だいはくりょく", "kind": "word", "text": "Muito impactante, de grande força visual ou sonora. Comum em propaganda de filmes e espetáculos. {迫力|はくりょく} é o impacto, a intensidade.", "common": 2}
+{"word": "詐欺グループ", "reading": "さぎぐるーぷ", "kind": "word", "text": "Quadrilha de golpistas, grupo de estelionatários. {詐欺|さぎ} é fraude, golpe, e グループ vem do inglês \"group\".", "common": 2}
+{"word": "その名の通り", "reading": "そのなのとおり", "kind": "idiom", "text": "Como o nome diz, fazendo jus ao nome. Introduz algo cuja natureza já está clara no próprio nome.", "common": 2}
+{"word": "生きて帰る", "reading": "いきてかえる", "kind": "word", "pos": "godan-ru", "text": "Voltar com vida, voltar vivo de uma guerra, de uma missão ou de um perigo. {生|い}きて mostra o estado em que a pessoa volta.", "common": 2}
+{"word": "経営手腕", "reading": "けいえいしゅわん", "kind": "word", "text": "Talento para administrar, competência nos negócios. {手腕|しゅわん} é a habilidade de conduzir as coisas, e {経営|けいえい} é a gestão de empresa.", "common": 2}
+{"word": "その場その場", "reading": "そのばそのば", "kind": "word", "text": "Cada ocasião, caso a caso. Com で, descreve quem age conforme o momento, às vezes sem planejamento: その場その場で{決|き}める, decidir na hora.", "common": 2}
+{"word": "四割", "reading": "よんわり", "kind": "word", "text": "Quarenta por cento, quatro décimos. {割|わり} equivale a 10%. No comércio, 四割{引|び}き é desconto de 40%.", "common": 2}
+{"word": "運動機能", "reading": "うんどうきのう", "kind": "word", "text": "Função motora, a capacidade do corpo de se mover. Termo de medicina, fisioterapia e envelhecimento.", "common": 2}
+{"word": "横の繋がり", "reading": "よこのつながり", "kind": "word", "text": "Laços entre iguais, rede de contatos entre colegas, setores ou grupos do mesmo nível. Contrasta com {縦|たて}の{繋|つな}がり, a relação hierárquica.", "common": 2}
+{"word": "それよりも", "kind": "word", "text": "Mais do que isso; mudando de assunto. No começo da frase, põe de lado o tema atual e passa a algo que quem fala considera mais importante.", "common": 2}
+{"word": "睨みを利かす", "reading": "にらみをきかす", "kind": "idiom", "pos": "godan-su", "text": "Impor respeito com o olhar ou a autoridade, manter os outros na linha. {睨|にら}み é o olhar fixo e severo, e {利|き}かす é fazer valer.", "common": 2}
+{"word": "どすのきいた", "kind": "idiom", "text": "Ameaçador, grave e intimidador. Quase sempre de voz: どすのきいた{声|こえ}, voz grossa e ameaçadora. どす é gíria para punhal.", "common": 2}
+{"word": "念頭にいれる", "reading": "ねんとうにいれる", "kind": "idiom", "pos": "ichidan", "text": "Ter em mente, levar em conta. {念頭|ねんとう} é o pensamento, a mente. É próximo de {念頭|ねんとう}に{置|お}く, a forma mais tradicional.", "common": 2}
+{"word": "おくびにも出さず", "reading": "おくびにもださず", "kind": "idiom", "text": "Sem dar o menor sinal, sem deixar escapar nada do que pensa ou sabe. おくび é arroto: nem isso se deixa sair.", "common": 2}
+{"word": "通常版", "reading": "つうじょうばん", "kind": "word", "text": "Edição normal, versão comum de um livro, disco ou jogo. Contrasta com {限定版|げんていばん}, a edição limitada.", "common": 2}
+{"word": "あるようでない", "kind": "word", "text": "Parece que há, mas não há. Diz-se de algo que parece comum ou claro, mas que, olhando bem, quase não se encontra.", "common": 2}
+{"word": "破壊活動", "reading": "はかいかつどう", "kind": "word", "text": "Sabotagem, atividade destrutiva contra instalações, organizações ou o Estado. {破壊|はかい} é destruição, e {活動|かつどう} é atividade.", "common": 2}
+{"word": "非の打ちどころのない", "reading": "ひのうちどころのない", "kind": "idiom", "text": "Impecável, sem um defeito a apontar. Vem antes do substantivo. {非|ひ} é falha, e {打|う}ちどころ, \"lugar onde marcar\", fica sem ter onde.", "common": 2}
+{"word": "決着がつく", "reading": "けっちゃくがつく", "kind": "word", "pos": "godan-ku", "text": "Decidir-se, ter um desfecho: uma luta, uma disputa, uma discussão. Já {決着|けっちゃく}を{付|つ}ける é resolver a questão por iniciativa própria.", "common": 2}
+{"word": "大事な所", "reading": "だいじなところ", "kind": "word", "text": "Parte importante, ponto essencial. Pode ser um trecho de conversa, uma etapa ou um lugar. Às vezes é eufemismo para as partes íntimas.", "common": 2}
+{"word": "もとから", "kind": "word", "text": "Desde o começo, já de origem. Diz que algo não mudou nem é novidade: もとから{好|す}きだった, já gostava desde antes.", "common": 2}
+{"word": "ゴミ回収", "reading": "ごみかいしゅう", "kind": "word", "text": "Coleta de lixo. {回収|かいしゅう} é recolher. No Japão, a coleta tem dias certos para cada tipo de lixo, separado pelos moradores.", "common": 2}
+{"word": "残念な事", "reading": "ざんねんなこと", "kind": "word", "text": "Algo lamentável, uma pena, uma má notícia. 残念な事に abre a frase com \"infelizmente\". {残念|ざんねん} mistura pena e frustração.", "common": 2}
+{"word": "言えなくもない", "reading": "いえなくもない", "kind": "word", "pos": "i-adjective", "text": "Até dá para dizer isso, não deixa de ser verdade. A dupla negativa admite algo com reserva, sem concordar por inteiro.", "common": 2}
+{"word": "均整の取れた", "reading": "きんせいのとれた", "kind": "word", "text": "Bem proporcionado, harmonioso. Muito usado para o corpo: 均整の取れた{体|からだ}, um corpo de boas proporções. {均整|きんせい} é simetria, equilíbrio.", "common": 2}
+{"word": "ＵＫ", "reading": "ゆーけー", "kind": "word", "text": "Reino Unido, sigla do inglês \"United Kingdom\". Também aparece ligada ao rock e à cultura britânica. O nome comum em japonês é イギリス.", "common": 2}
+{"word": "五次元", "reading": "ごじげん", "kind": "word", "text": "Quinta dimensão, cinco dimensões. Termo de física teórica, matemática e ficção científica. {次元|じげん} é dimensão.", "common": 2}
+{"word": "をいいことに", "kind": "word", "text": "Aproveitando-se de, valendo-se de. Vem depois do pretexto, com crítica a quem abusa: {親|おや}の{留守|るす}をいいことに, aproveitando que os pais saíram.", "common": 2}
+{"word": "１００パー", "reading": "ひゃくぱー", "kind": "word", "text": "Cem por cento, com certeza. パー é a abreviação de パーセント. Na gíria, usa-se como \"certeza absoluta\".", "common": 2}
+{"word": "校舎裏", "reading": "こうしゃうら", "kind": "word", "text": "Atrás do prédio da escola. Lugar pouco movimentado, por isso cenário típico de declarações de amor e de brigas em histórias escolares.", "common": 2}
+{"word": "肩を抱く", "reading": "かたをだく", "kind": "word", "pos": "godan-ku", "text": "Passar o braço pelos ombros de alguém, abraçar pelos ombros. É gesto de carinho, amizade ou consolo.", "common": 2}
+{"word": "笑いあう", "reading": "わらいあう", "kind": "word", "pos": "godan-u", "text": "Rir juntos, trocar risadas. {合|あ}う depois do verbo indica ação recíproca ou em conjunto.", "common": 2}
+{"word": "擬似的", "reading": "ぎじてき", "kind": "word", "text": "Simulado, que imita o real, pseudo. Vem com な ou に: 擬似的に{体験|たいけん}する, vivenciar de forma simulada. Também se escreve {疑似的|ぎじてき}.", "common": 2}
+{"word": "罵り合う", "reading": "ののしりあう", "kind": "word", "pos": "godan-u", "text": "Xingar um ao outro, trocar insultos. {罵|ののし}る é insultar com palavras duras, e {合|あ}う marca a reciprocidade.", "common": 2}
+{"word": "二晩", "reading": "ふたばん", "kind": "word", "text": "Duas noites. {晩|ばん} serve como contador de noites, com leitura japonesa: {一晩|ひとばん}, uma noite; 二晩, duas.", "common": 2}
+{"word": "先陣をきる", "reading": "せんじんをきる", "kind": "idiom", "pos": "godan-ru", "text": "Tomar a dianteira, ser o primeiro a agir, puxar a fila. {先陣|せんじん} é a tropa da frente, que abria o ataque na batalha.", "common": 2}
+{"word": "正拳", "reading": "せいけん", "kind": "word", "text": "Soco com o punho cerrado de frente, golpe básico do caratê. O punho atinge o alvo com os nós dos dedos. {正拳突|せいけんづ}き é o soco direto.", "common": 2}
+{"word": "時空連続体", "reading": "じくうれんぞくたい", "kind": "word", "text": "Contínuo espaço-tempo. Termo da física relativística, que trata espaço e tempo como uma coisa só. Muito usado na ficção científica.", "common": 2}
+{"word": "微動だにする", "reading": "びどうだにする", "kind": "word", "pos": "suru", "text": "Mover-se um mínimo que seja. Usa-se quase só no negativo: {微動|びどう}だにしない, não se mexer nem um milímetro. だに é \"nem sequer\", em estilo antigo.", "common": 2}
+{"word": "交渉役", "reading": "こうしょうやく", "kind": "word", "text": "Negociador, a pessoa encarregada de negociar em nome do grupo. {役|やく} é o papel ou a função, e {交渉|こうしょう} é negociação.", "common": 2}
+{"word": "見覚えがある", "reading": "みおぼえがある", "kind": "word", "pos": "godan-ru", "text": "Ter a impressão de já ter visto, reconhecer. O que se reconhece vai com に: この{顔|かお}に見覚えがある, este rosto me é familiar.", "common": 2}
+{"word": "今しかない", "reading": "いましかない", "kind": "word", "pos": "i-adjective", "text": "É agora ou nunca, só pode ser agora. しか com ない quer dizer \"não há senão\". Mostra que a oportunidade não vai se repetir.", "common": 2}
+{"word": "面倒見る", "reading": "めんどうみる", "kind": "word", "pos": "godan-ru", "text": "Cuidar de alguém, tomar conta. É {面倒|めんどう}を{見|み}る sem a partícula を, como se fala na conversa. {面倒|めんどう} é trabalho, incômodo.", "common": 2}
+{"word": "調子狂う", "reading": "ちょうしくるう", "kind": "idiom", "pos": "godan-u", "text": "Sair do ritmo, ficar desconcertado. É {調子|ちょうし}が{狂|くる}う sem a partícula. Comum quando alguém age diferente do normal: あー、調子狂う, assim você me quebra.", "common": 2}
+{"word": "客入り", "reading": "きゃくいり", "kind": "word", "text": "Movimento de clientes, público presente numa loja, num teatro ou num evento. 客入りがいい é ter boa casa.", "common": 2}
+{"word": "気持ち程度", "reading": "きもちていど", "kind": "word", "text": "Só um pouquinho, só para constar. Diz-se de quantidade simbólica ou gesto modesto. Usa-se também com humildade ao falar do que se oferece.", "common": 2}
+{"word": "１６時", "reading": "じゅうろくじ", "kind": "word", "text": "Dezesseis horas, quatro da tarde. O formato de 24 horas é comum em horários de trem, escalas e avisos; na conversa se diz {午後|ごご}{四時|よじ}.", "common": 2}
+{"word": "まあいいや", "kind": "word", "text": "Ah, tudo bem, deixa para lá. Mostra que a pessoa desiste de insistir ou aceita algo sem muito entusiasmo. É informal, muitas vezes dito para si.", "common": 2}
+{"word": "成果をあげる", "reading": "せいかをあげる", "kind": "word", "pos": "ichidan", "text": "Obter resultados, dar frutos. Fala do resultado positivo de um esforço, no trabalho ou no estudo. {成果|せいか} é o fruto do que se fez.", "common": 2}
+{"word": "一駅", "reading": "ひとえき", "kind": "word", "text": "Uma estação, a distância de uma parada de trem até a seguinte: 一駅{歩|ある}く, andar o trecho de uma estação.", "common": 2}
+{"word": "ごく普通", "reading": "ごくふつう", "kind": "word", "text": "Bem comum, totalmente normal. ごく é \"extremamente\", um intensificador que dá precisão. Com の ou に: ごく普通の{人|ひと}, uma pessoa como outra qualquer.", "common": 2}
+{"word": "心の拠り所", "reading": "こころのよりどころ", "kind": "word", "text": "Apoio emocional, aquilo em que a pessoa se ampara. Pode ser alguém, uma crença ou uma lembrança. {拠|よ}り{所|どころ} é o ponto de apoio.", "common": 2}
+{"word": "平静を装う", "reading": "へいせいをよそおう", "kind": "word", "pos": "godan-u", "text": "Fingir calma, disfarçar a perturbação. {平静|へいせい} é a serenidade, e {装|よそお}う é aparentar. Mostra que por dentro a pessoa está abalada.", "common": 2}
+{"word": "無下にはできない", "reading": "むげにはできない", "kind": "word", "text": "Não dá para tratar com descaso, não se pode recusar assim sem mais. {無下|むげ}に é \"secamente, sem consideração\", comum com recusas.", "common": 2}
+{"word": "そぞろ歩く", "reading": "そぞろあるく", "kind": "word", "pos": "godan-ku", "text": "Passear sem rumo, caminhar devagar por prazer. Palavra de tom literário. O substantivo é {漫|そぞ}ろ{歩|ある}き.", "common": 2}
+{"word": "階段を上がる", "reading": "かいだんをあがる", "kind": "word", "pos": "godan-ru", "text": "Subir a escada. O caminho percorrido leva を. {上|あ}がる destaca a chegada em cima; {登|のぼ}る ou {上|のぼ}る, o percurso da subida.", "common": 2}
+{"word": "洋食店", "reading": "ようしょくてん", "kind": "word", "text": "Restaurante de culinária ocidental adaptada ao gosto japonês, com pratos como omurice, hambúrguer no prato e croquete. {洋食|ようしょく} é essa cozinha.", "common": 2}
+{"word": "降ったり止んだり", "reading": "ふったりやんだり", "kind": "word", "text": "Ora chovendo, ora parando. A estrutura たり…たり lista ações que se alternam. Descreve tempo instável, de chuva ou neve intermitente.", "common": 2}
+{"word": "理論上", "reading": "りろんじょう", "kind": "word", "text": "Em teoria, teoricamente. Sugere que na prática pode ser diferente: 理論上は{可能|かのう}だ, em teoria é possível. {上|じょう} aqui é \"do ponto de vista de\".", "common": 2}
+{"word": "我慢の限界", "reading": "がまんのげんかい", "kind": "word", "text": "Limite da paciência. É dito quando já não dá para aguentar: もう我慢の限界だ, já cheguei ao meu limite. {我慢|がまん} é aguentar calado.", "common": 2}
+{"word": "爪の先ほど", "reading": "つめのさきほど", "kind": "idiom", "text": "Um tiquinho, quase nada, do tamanho da ponta da unha. Muito usado com negativa: 爪の先ほども…ない, nem um pingo de.", "common": 2}
+{"word": "恐れ知らず", "reading": "おそれしらず", "kind": "word", "text": "Destemido, que não tem medo de nada, às vezes a ponto de ser imprudente. Vale para a pessoa e para a atitude. {知|し}らず é \"que não conhece\".", "common": 2}
+{"word": "再生ボタン", "reading": "さいせいぼたん", "kind": "word", "text": "Botão de reprodução, o \"play\" de um aparelho ou aplicativo. {再生|さいせい} é tocar áudio ou vídeo; em outros contextos, regenerar.", "common": 2}
+{"word": "何なの", "reading": "なんなの", "kind": "word", "text": "O que é isso?, qual é a sua? O の dá tom de cobrança ou de perplexidade, conforme a entonação. No meio da frase, é \"o que é\".", "common": 2}
+{"word": "ただひとつ", "spellings": ["ただ一つ"], "kind": "word", "text": "Um só, apenas um, o único. ただ reforça a exclusividade: ただひとつの{願|ねが}い, um único desejo.", "common": 2}
+{"word": "社会見学", "reading": "しゃかいけんがく", "kind": "word", "text": "Visita de estudo, passeio escolar para conhecer fábricas, museus ou repartições. Também se diz, em tom leve, de quem vai ver um mundo que não conhece.", "common": 2}
+{"word": "サバ読む", "reading": "さばよむ", "kind": "idiom", "pos": "godan-mu", "text": "Mentir nos números a seu favor, sobretudo diminuir a idade. É a forma sem partícula de サバを{読|よ}む. サバ é o peixe cavala.", "common": 2}
+{"word": "体に良い", "reading": "からだにいい", "kind": "word", "text": "Bom para a saúde, saudável: alimentos, hábitos, exercícios. Também se lê からだによい. O contrário é {体|からだ}に{悪|わる}い.", "common": 2}
+{"word": "必要最小限", "reading": "ひつようさいしょうげん", "kind": "word", "text": "O mínimo necessário, só o indispensável. Junta {必要|ひつよう}, necessário, e {最小限|さいしょうげん}, o mínimo. Usa-se para gastos, bagagem, palavras.", "common": 2}
+{"word": "どう転んでも", "reading": "どうころんでも", "kind": "idiom", "text": "Aconteça o que acontecer, seja qual for o resultado. {転|ころ}ぶ, tombar, é aqui o rumo que as coisas tomam.", "common": 2}
+{"word": "立ち入り禁止区域", "reading": "たちいりきんしくいき", "kind": "word", "text": "Área de acesso proibido, zona restrita. {立|た}ち{入|い}り{禁止|きんし} é o aviso \"entrada proibida\", e {区域|くいき} é a área.", "common": 2}
+{"word": "失礼ですが", "reading": "しつれいですが", "kind": "idiom", "text": "Com licença, desculpe perguntar. Fórmula polida antes de uma pergunta pessoal ou delicada, como o nome de alguém: 失礼ですが、お{名前|なまえ}は?, desculpe, qual é o seu nome?", "common": 2}
+{"word": "ダメージを与える", "reading": "だめーじをあたえる", "kind": "word", "pos": "ichidan", "text": "Causar dano, ferir ou abalar. Usa-se para corpo, imagem, economia e jogos. Quem sofre vai com に. ダメージ vem do inglês \"damage\".", "common": 2}
+{"word": "ご存じの通り", "reading": "ごぞんじのとおり", "kind": "idiom", "text": "Como o senhor sabe, como é do seu conhecimento. ご{存|ぞん}じ é a forma respeitosa de \"saber\", dita da outra pessoa. Comum em discursos e reuniões.", "common": 2}
+{"word": "予備電源", "reading": "よびでんげん", "kind": "word", "text": "Fonte de energia reserva, gerador ou bateria de emergência. {予備|よび} é o que fica de reserva, e {電源|でんげん} é a fonte de energia.", "common": 2}
+{"word": "来週中", "reading": "らいしゅうちゅう", "kind": "word", "text": "Durante a semana que vem, em algum momento dela. Como prazo, 来週中に é \"até o fim da próxima semana\".", "common": 2}
+{"word": "格調高い", "reading": "かくちょうたかい", "kind": "word", "pos": "i-adjective", "text": "Elevado, refinado, de estilo nobre. Diz-se de textos, música, discursos e ambientes. {格調|かくちょう} é a dignidade do estilo.", "common": 2}
+{"word": "悪うございました", "reading": "わるうございました", "kind": "word", "text": "Peço desculpas, foi erro meu. Forma polida e antiquada de {悪|わる}かった. Hoje soa muitas vezes sarcástica: \"ah, me desculpe, viu?\".", "common": 2}
+{"word": "しいていうなら", "kind": "word", "text": "Se for para dizer algo, se eu tivesse que escolher. Introduz uma resposta dada sem muita convicção. {強|し}いて é \"forçando\".", "common": 2}
+{"word": "質より量", "reading": "しつよりりょう", "kind": "word", "text": "Quantidade acima da qualidade. É o inverso de {量|りょう}より{質|しつ}, a qualidade antes da quantidade. O より marca o que fica em segundo plano.", "common": 2}
+{"word": "殺害現場", "reading": "さつがいげんば", "kind": "word", "text": "Cena do assassinato, local onde alguém foi morto. {現場|げんば} é o lugar do acontecimento. Termo de polícia, noticiário e histórias de mistério.", "common": 2}
+{"word": "両頬", "reading": "りょうほお", "kind": "word", "text": "As duas bochechas, ambas as faces. {両|りょう} antes do substantivo indica o par, como em {両手|りょうて}, as duas mãos. Também se lê りょうほほ.", "common": 2}
+{"word": "ギネス級", "reading": "ぎねすきゅう", "kind": "word", "text": "De nível de recorde mundial, digno do Guinness. {級|きゅう} indica a categoria. É elogio exagerado ou brincadeira sobre algo fora do comum.", "common": 2}
+{"word": "気持ちがいい", "reading": "きもちがいい", "kind": "word", "pos": "i-adjective", "text": "Gostoso, agradável, que dá sensação boa: brisa, banho, massagem. Também descreve uma atitude que dá gosto de ver.", "common": 2}
+{"word": "じりっ", "kind": "word", "text": "Avanço ou recuo lento e tenso, centímetro a centímetro, como numa luta. Também pode ser o calor que arde ou o chiado de algo queimando.", "common": 2}
+{"word": "ざざっ", "kind": "word", "text": "Som áspero e rápido: passos arrastados, areia ou folhas, água que bate, muita gente se movendo ao mesmo tempo. Também o chiado de um rádio.", "common": 2}
+{"word": "加虐趣味", "reading": "かぎゃくしゅみ", "kind": "word", "text": "Gosto por fazer sofrer, tendência sádica. {加虐|かぎゃく} é infligir dor. O oposto é {被虐趣味|ひぎゃくしゅみ}, o gosto por sofrer.", "common": 2}
+{"word": "やむをえまい", "kind": "word", "text": "Não há outro jeito, será inevitável. É やむをえない com まい, negativa de suposição, de tom antigo e solene. Mostra aceitação resignada.", "common": 2}
+{"word": "あるところにはある", "kind": "word", "text": "Quem procura acha: há lugares onde tem. Diz-se de algo raro, como dinheiro, que falta para muitos mas existe de sobra em certos lugares.", "common": 2}
+{"word": "感銘を受ける", "reading": "かんめいをうける", "kind": "word", "pos": "ichidan", "text": "Ficar profundamente tocado, comover-se. Usa-se para livros, palavras e exemplos que marcam a pessoa. O que comove vai com に. Tom formal.", "common": 2}
+{"word": "術理", "reading": "じゅつり", "kind": "word", "text": "Os princípios por trás de uma técnica, a lógica de uma arte. Termo usado sobretudo em artes marciais. Junta {術|じゅつ}, técnica, e {理|り}, razão.", "common": 2}
+{"word": "巨腕", "reading": "きょわん", "kind": "word", "text": "Braço enorme, braço gigantesco. Palavra rara, de tom literário, comum em ficção para monstros, gigantes e máquinas.", "common": 2}
+{"word": "礼を欠く", "reading": "れいをかく", "kind": "word", "pos": "godan-ku", "text": "Faltar com o respeito, ser descortês. {礼|れい} é a cortesia devida, e {欠|か}く é deixar faltar. Tom formal; é parecido com {失礼|しつれい}である.", "common": 2}
+{"word": "うひゃ", "kind": "word", "text": "Uau!, ui! Grito curto de surpresa, susto ou alegria, também diante de frio ou cócegas. É bem informal e cômico.", "common": 2}
+{"word": "兄妹愛", "reading": "きょうだいあい", "kind": "word", "text": "Amor entre irmão mais velho e irmã mais nova. {兄妹|きょうだい} se lê também けいまい, leitura mais formal. Pode ser o afeto familiar ou, na ficção, amor romântico.", "common": 2}
+{"word": "親の仇", "reading": "おやのかたき", "kind": "word", "text": "Assassino do pai ou da mãe, inimigo de quem se quer vingança. Na expressão 親の仇のように, \"como se fosse um inimigo mortal\", descreve fúria exagerada.", "common": 2}
+{"word": "逸る気持ち", "reading": "はやるきもち", "kind": "idiom", "text": "Ansiedade, impaciência, o coração que se adianta. 逸る気持ちを{抑|おさ}える é conter a pressa. {逸|はや}る é estar afoito para agir.", "common": 2}
+{"word": "倒錯的", "reading": "とうさくてき", "kind": "word", "text": "Pervertido, que foge do que se tem como normal, sobretudo em matéria de desejo e estética. {倒錯|とうさく} é inversão, perversão.", "common": 2}
+{"word": "言葉を詰まらせる", "reading": "ことばをつまらせる", "kind": "word", "pos": "ichidan", "text": "Ficar sem palavras, engasgar no meio da fala, por emoção ou por não saber responder. {詰|つ}まる é entalar.", "common": 2}
+{"word": "物量作戦", "reading": "ぶつりょうさくせん", "kind": "word", "text": "Estratégia de vencer pela quantidade, com muita gente, material ou dinheiro. {物量|ぶつりょう} é o volume de recursos. Usa-se além do sentido militar.", "common": 2}
+{"word": "校則違反", "reading": "こうそくいはん", "kind": "word", "text": "Infração do regulamento escolar, como as regras sobre uniforme, cabelo ou celular. {校則|こうそく} são as normas da escola.", "common": 2}
+{"word": "アカシャ", "kind": "culture", "text": "Akasha, do sânscrito: o éter ou espaço, um dos elementos no pensamento indiano. No ocultismo, os registros akáshicos guardariam a memória de tudo.", "common": 2}
+{"word": "失踪事件", "reading": "しっそうじけん", "kind": "word", "text": "Caso de desaparecimento, o sumiço de alguém tratado como ocorrência policial ou mistério. {失踪|しっそう} é desaparecer sem deixar rastro.", "common": 2}
+{"word": "二本足", "reading": "にほんあし", "kind": "word", "text": "Duas pernas, dois pés. Com で, descreve andar ereto: 二本足で{歩|ある}く, andar sobre duas pernas. {本|ほん} é o contador de coisas compridas.", "common": 2}
+{"word": "無断使用", "reading": "むだんしよう", "kind": "word", "text": "Uso sem permissão, uso não autorizado de imagem, texto, música ou objeto alheio. {無断|むだん} é \"sem avisar nem pedir\".", "common": 2}
+{"word": "操縦者", "reading": "そうじゅうしゃ", "kind": "word", "text": "Piloto, operador, quem conduz uma aeronave ou máquina. {操縦|そうじゅう} é o manejo dos controles; para carro, usa-se {運転者|うんてんしゃ}.", "common": 2}
+{"word": "お役に立てる", "reading": "おやくにたてる", "kind": "word", "pos": "ichidan", "text": "Poder ser útil, conseguir ajudar. Potencial polido de {役|やく}に{立|た}つ. É a frase de quem se põe à disposição: お{役|やく}に{立|た}てれば, se eu puder ajudar.", "common": 2}
+{"word": "ごんぶと", "kind": "word", "text": "Bem grosso, grossão. Diz-se do macarrão udon de fios grossos e, por extensão, de outras coisas grossas, como feixes de luz. É coloquial.", "common": 2}
+{"word": "ごひいきに", "kind": "idiom", "text": "Contamos com a sua preferência, continue nos prestigiando. Fórmula de comerciantes e artistas ao público, como em {今後|こんご}ともごひいきに. ひいき é o apoio do freguês.", "common": 2}
+{"word": "偏執的", "reading": "へんしゅうてき", "kind": "word", "text": "Obsessivo, que se apega a algo de modo doentio. Também se lê へんしつてき. {偏執|へんしゅう} é a fixação que não aceita outra opinião.", "common": 2}
+{"word": "森作り", "reading": "もりづくり", "kind": "word", "text": "Formação de florestas, plantio e cuidado da mata. {作|づく}り depois do substantivo é o ato de fazer ou cultivar algo.", "common": 2}
+{"word": "先を見る", "reading": "さきをみる", "kind": "word", "pos": "ichidan", "text": "Olhar para a frente, pensar no futuro, antever. {先|さき} é o que vem adiante, no espaço ou no tempo.", "common": 2}
+{"word": "空き教室", "reading": "あききょうしつ", "kind": "word", "text": "Sala de aula vazia ou sem uso. Em histórias escolares, costuma ser lugar de clube ou de conversa reservada. {空|あ}き é vago, livre.", "common": 2}
+{"word": "トスン", "kind": "word", "text": "Baque leve, \"tum\": algo não muito pesado que cai, encosta ou se senta com um som abafado. Mais suave que ドスン.", "common": 2}
+{"word": "ドジスン", "kind": "person", "text": "Dodgson, sobrenome inglês. O mais conhecido é Charles Lutwidge Dodgson, matemático e verdadeiro nome de Lewis Carroll, autor de \"Alice no País das Maravilhas\".", "common": 2}
+{"word": "フォートナム", "kind": "word", "text": "Fortnum, nome que remete à Fortnum & Mason, loja tradicional de Londres famosa pelos chás. Em japonês, a loja é フォートナム・アンド・メイソン.", "common": 2}
+{"word": "丘の公園", "reading": "おかのこうえん", "kind": "word", "text": "Parque na colina, parque no alto do morro. Combinação simples de {丘|おか}, colina, e {公園|こうえん}, parque; também pode fazer parte de nome próprio.", "common": 2}
+{"word": "黒瞳", "reading": "こくどう", "kind": "word", "text": "Olhos negros, pupilas escuras. Palavra literária, vista em descrições de personagens. A leitura varia: também aparece como くろひとみ.", "common": 2}
+{"word": "二口", "reading": "ふたくち", "kind": "word", "text": "Duas mordidas, dois goles, duas bocadas. {口|くち} conta o que se leva à boca. Também pode contar cotas ou contas, como em doações.", "common": 2}
+{"word": "２人", "reading": "ふたり", "same": "二人|ふたり"}
+{"word": "罵迦", "reading": "ばか", "same": "馬鹿|ばか"}
+{"word": "そう言った", "reading": "そういった", "same": "そういった|そういった"}
+{"word": "こう言った", "reading": "こういった", "same": "こういった|こういった"}
+{"word": "ここに来て", "reading": "ここにきて", "same": "ここにきて|ここにきて"}
+{"word": "ＯＫ", "reading": "おっけー", "same": "OK|おっけー"}
+{"word": "女ども", "reading": "おんなども", "same": "女共|おんなども"}
+{"word": "聞きなれる", "reading": "ききなれる", "same": "聞き慣れる|ききなれる"}
+{"word": "聴き慣れる", "reading": "ききなれる", "same": "聞き慣れる|ききなれる"}
+{"word": "てっとり早い", "reading": "てっとりばやい", "same": "手っ取り早い|てっとりばやい"}
+{"word": "笑いだす", "reading": "わらいだす", "same": "笑い出す|わらいだす"}
+{"word": "先立つもの", "reading": "さきだつもの", "same": "先立つ物|さきだつもの"}
+{"word": "性質の悪い", "reading": "たちのわるい", "same": "タチの悪い|たちのわるい"}
+{"word": "手をとる", "reading": "てをとる", "same": "手を取る|てをとる"}
+{"word": "１００パーセント", "reading": "ひゃくぱーせんと", "same": "百パーセント|ひゃくぱーせんと"}
+{"word": "頭をかく", "reading": "あたまをかく", "same": "頭を掻く|あたまをかく"}
+{"word": "という訳", "reading": "というわけだ", "same": "という訳だ|というわけだ"}
+{"word": "ＪＩＳ", "reading": "じす", "same": "JIS|じす"}
+{"word": "意思の疎通", "reading": "いしのそつう", "same": "意思疎通|いしそつう"}
+{"word": "沁みこむ", "reading": "しみこむ", "same": "染み込む|しみこむ"}
+{"word": "二つめ", "reading": "ふたつめ", "same": "二つ目|ふたつめ"}
+{"word": "無限地獄", "reading": "むけんじごく", "same": "無間地獄|むけんじごく"}
+{"word": "かみ潰す", "reading": "かみつぶす", "same": "噛み潰す|かみつぶす"}
+{"word": "尻尾をまく", "reading": "しっぽをまく", "same": "尻尾を巻く|しっぽをまく"}
+{"word": "一本とられた", "reading": "いっぽんとられた", "same": "一本取られた|いっぽんとられた"}
+{"word": "何処へやら", "reading": "どこへやら", "same": "どこへやら|どこへやら"}
+{"word": "石くれ", "reading": "いしくれ", "same": "石塊|いしくれ"}
+{"word": "振り向きざま", "reading": "ふりむきざま", "same": "振り向き様|ふりむきざま"}
+{"word": "天をあおぐ", "reading": "てんをあおぐ", "same": "天を仰ぐ|てんをあおぐ"}
+{"word": "ＣＤプレーヤー", "reading": "しーでぃーぷれーやー", "same": "CDプレーヤー|しーでぃーぷれーやー"}
+{"word": "果てしなく", "reading": "はてしなく", "same": "果てし無く|はてしなく"}
+{"word": "外まわり", "reading": "そとまわり", "same": "外回り|そとまわり"}
+{"word": "言いふくめる", "reading": "いいふくめる", "same": "言い含める|いいふくめる"}
+{"word": "３人", "reading": "さんにん", "same": "三人|さんにん"}
+{"word": "捨てさる", "reading": "すてさる", "same": "捨て去る|すてさる"}
+{"word": "新参もの", "reading": "しんざんもの", "same": "新参者|しんざんもの"}
+{"word": "人あたり", "reading": "ひとあたり", "same": "人当たり|ひとあたり"}
+{"word": "世話をやく", "reading": "せわをやく", "same": "世話を焼く|せわをやく"}
+{"word": "活きの良い", "reading": "いきのいい", "same": "生きがいい|いきがいい"}
+{"word": "むかし話", "reading": "むかしばなし", "same": "昔話|むかしばなし"}
+{"word": "つき動かす", "reading": "つきうごかす", "same": "突き動かす|つきうごかす"}
+{"word": "つき返す", "reading": "つきかえす", "same": "突き返す|つきかえす"}
+{"word": "買ってでる", "reading": "かってでる", "same": "買って出る|かってでる"}
+{"word": "剥きだす", "reading": "むきだす", "same": "剥き出す|むきだす"}
+{"word": "白アリ", "reading": "しろあり", "same": "白蟻|しろあり"}
+{"word": "晩メシ", "reading": "ばんめし", "same": "晩飯|ばんめし"}
+{"word": "編みだす", "reading": "あみだす", "same": "編み出す|あみだす"}
+{"word": "立ちゆく", "reading": "たちゆく", "same": "立ち行く|たちゆく"}
+{"word": "０時", "reading": "れいじ", "same": "零時|れいじ"}
+{"word": "１時", "reading": "いちじ", "same": "一時|いちじ"}
+{"word": "キレ者", "reading": "きれもの", "same": "切れ者|きれもの"}
+{"word": "使い処", "reading": "つかいどころ", "same": "使い所|つかいどころ"}
+{"word": "何げない", "reading": "なにげない", "same": "何気無い|なにげない"}
+{"word": "意気ごみ", "reading": "いきごみ", "same": "意気込み|いきごみ"}
+{"word": "仲間うち", "reading": "なかまうち", "same": "仲間内|なかまうち"}
+{"word": "言葉のアヤ", "reading": "ことばのあや", "same": "言葉の綾|ことばのあや"}
+{"word": "望みどおり", "reading": "のぞみどおり", "same": "望み通り|のぞみどおり"}
+{"word": "バカ面", "reading": "ばかづら", "same": "馬鹿面|ばかづら"}
+{"word": "言いぶり", "reading": "いいぶり", "same": "言い振り|いいぶり"}
+{"word": "大ウケ", "reading": "おおうけ", "same": "大受け|おおうけ"}
+{"word": "探しもの", "reading": "さがしもの", "same": "探し物|さがしもの"}
+{"word": "唄い文句", "reading": "うたいもんく", "same": "謳い文句|うたいもんく"}
+{"word": "息をはく", "reading": "いきをはく", "same": "息を吐く|いきをはく"}
+{"word": "一本とる", "reading": "いっぽんとる", "same": "一本取る|いっぽんとる"}
+{"word": "縁切る", "reading": "えんをきる", "same": "縁を切る|えんをきる"}
+{"word": "言葉をにごす", "reading": "ことばをにごす", "same": "言葉を濁す|ことばをにごす"}
+{"word": "子ブタ", "reading": "こぶた", "same": "子豚|こぶた"}
+{"word": "投げうつ", "reading": "なげうつ", "same": "擲つ|なげうつ"}
+{"word": "役にたたない", "reading": "やくにたたない", "same": "役に立たない|やくにたたない"}
+{"word": "安くあがる", "reading": "やすくあがる", "same": "安く上がる|やすくあがる"}
+{"word": "搾りこむ", "reading": "しぼりこむ", "same": "絞り込む|しぼりこむ"}
+{"word": "言う事をきく", "reading": "いうことをきく", "same": "言う事を聞く|いうことをきく"}
+{"word": "お茶をにごす", "reading": "おちゃをにごす", "same": "お茶を濁す|おちゃをにごす"}
+{"word": "口にだす", "reading": "くちにだす", "same": "口に出す|くちにだす"}
+{"word": "いまわの際", "reading": "いまわのきわ", "same": "今際の際|いまわのきわ"}
+{"word": "手がこむ", "reading": "てがこむ", "same": "手が込む|てがこむ"}
+{"word": "仲のいい", "reading": "なかのよい", "same": "仲の良い|なかのよい"}
+{"word": "事により", "reading": "ことにより", "same": "ことにより|ことにより"}
+{"word": "冷えこみ", "reading": "ひえこみ", "same": "冷え込み|ひえこみ"}
+{"word": "聞き耳をたてる", "reading": "ききみみをたてる", "same": "聞き耳を立てる|ききみみをたてる"}
+{"word": "蓋をあける", "reading": "ふたをあける", "same": "蓋を開ける|ふたをあける"}
+{"word": "おはちが回る", "reading": "おはちがまわる", "same": "お鉢が回る|おはちがまわる"}
+{"word": "在るだけ", "reading": "あるだけ", "same": "あるだけ|あるだけ"}
+{"word": "もの自体", "reading": "ものじたい", "same": "物自体|ものじたい"}
+{"word": "掴みどころのない", "reading": "つかみどころのない", "same": "掴み所がない|つかみどころがない"}
+{"word": "この期におよんで", "reading": "このごにおよんで", "same": "この期に及んで|このごにおよんで"}
+{"word": "意味が無い", "reading": "いみがない", "same": "意味がない|いみがない"}
+{"word": "預かり知る", "reading": "あずかりしる", "same": "与り知る|あずかりしる"}
+{"word": "聞きよう", "reading": "ききよう", "same": "聞き様|ききよう"}
+{"word": "口滑らす", "reading": "くちをすべらす", "same": "口を滑らす|くちをすべらす"}
+{"word": "目が良い", "reading": "めがいい", "same": "目がいい|めがいい"}
+{"word": "二足のわらじを履く", "reading": "にそくのわらじをはく", "same": "二足の草鞋を履く|にそくのわらじをはく"}
+{"word": "夜の町", "reading": "よるのまち", "same": "夜の街|よるのまち"}
+{"word": "ご機嫌とり", "reading": "ごきげんとり", "same": "ご機嫌取り|ごきげんとり"}
+{"word": "満足いく", "reading": "まんぞくのいく", "same": "満足がいく|まんぞくがいく"}
+{"word": "裸足で逃げだす", "reading": "はだしでにげだす", "same": "裸足で逃げ出す|はだしでにげだす"}
+{"word": "狼煙をあげる", "reading": "のろしをあげる", "same": "狼煙を上げる|のろしをあげる"}
+{"word": "手がある", "reading": "てがある", "same": "手が有る|てがある"}
+{"word": "つり橋効果", "reading": "つりばしこうか", "same": "吊り橋効果|つりばしこうか"}
+{"word": "呼びつけ", "reading": "よびつけ", "same": "呼び付け|よびつけ"}

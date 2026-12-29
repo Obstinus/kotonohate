@@ -21,7 +21,7 @@ from classical import older_texts
 from common import (
     KANJI_LABELS, KIND_LABELS, LANGUAGES, LICENSE, NAME, PARTIAL_LANGUAGES, REPOSITORY, VARIETY_LABELS, as_hiragana,
     as_katakana, comes_last, conjugations, furigana_parts, headwords, kana_of, label_names, load_entries, plain_furigana,
-    reading_key, translated,
+    reading_key, translated, with_extras,
 )
 from inflect import inflect, inflects
 
@@ -406,7 +406,7 @@ def main():
             [name, VARIETY_CATEGORIES.get(variety, ""), 1, tooltip, 0]
             for variety, (name, tooltip) in VARIETY_LABELS[lang].items()
         ]
-        rows = term_rows(translated(terms, lang), older_in(older, terms, lang), lang)
+        rows = term_rows(with_extras(terms, lang), older_in(older, terms, lang), lang)
         write_dictionary(out, "terms", lang, revision, rows, kind_tags + variety_tags)
         write_dictionary(out, "kanji", lang, revision, kanji_rows(translated(kanji, lang), lang), stat_tags, KANJI_STYLES)
 
