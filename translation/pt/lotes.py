@@ -4,7 +4,7 @@
     python3 translation/pt/lotes.py enfileira ZIP LIMITE  grava em fila.txt o que falta entre as LIMITE palavras mais
                                                           frequentes de um dicionário de frequência do Yomitan
     python3 translation/pt/lotes.py prepara-fila PASTA LIMITE   cria os lotes a partir de fila.txt, até a posição LIMITE
-    python3 translation/pt/lotes.py prepara-tipo PASTA TIPO  cria os lotes com todo verbete de um tipo ("kind"), como work
+    python3 translation/pt/lotes.py prepara-tipo PASTA TIPO  cria os lotes com todo verbete de um tipo ("kind" ou "pos"), como work ou suru
     python3 PASTA/lotes.py confere NNN ...               confere PASTA/pt/NNN.txt
     python3 translation/pt/lotes.py grava PASTA          grava em entries/ todo lote completo e sem erro
 
@@ -77,7 +77,7 @@ def prepara_fila(pasta, limite):
 
 
 def prepara_tipo(pasta, tipo):
-    fila = [d for d in faltam() if d["kind"] == tipo]
+    fila = [d for d in faltam() if tipo in (d["kind"], d.get("pos"))]
     monta(pasta, sorted(fila, key=lambda d: (-d.get("common", 0), d["id"])))
 
 
