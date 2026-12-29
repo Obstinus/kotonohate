@@ -5,6 +5,7 @@
                                                           frequentes de um dicionário de frequência do Yomitan
     python3 translation/pt/lotes.py prepara-fila PASTA LIMITE   cria os lotes a partir de fila.txt, até a posição LIMITE
     python3 translation/pt/lotes.py prepara-tipo PASTA TIPO  cria os lotes com todo verbete de um tipo ("kind" ou "pos"), como work ou suru
+    python3 translation/pt/lotes.py prepara-desatualizadas PASTA  cria os lotes com o que junta.py deixou em desatualizadas.jsonl
     python3 PASTA/lotes.py confere NNN ...               confere PASTA/pt/NNN.txt
     python3 translation/pt/lotes.py grava PASTA          grava em entries/ todo lote completo e sem erro
 
@@ -79,6 +80,11 @@ def prepara_fila(pasta, limite):
 def prepara_tipo(pasta, tipo):
     fila = [d for d in faltam() if tipo in (d["kind"], d.get("pos"))]
     monta(pasta, sorted(fila, key=lambda d: (-d.get("common", 0), d["id"])))
+
+
+def prepara_desatualizadas(pasta):
+    ids = {json.loads(linha).get("id") for linha in (HERE.parent / "desatualizadas.jsonl").open(encoding="utf-8")}
+    monta(pasta, sorted((d for d in faltam() if d["id"] in ids), key=lambda d: (-d.get("common", 0), d["id"])))
 
 
 def prepara(pasta, nota):
@@ -181,6 +187,8 @@ if __name__ == "__main__":
             prepara_fila(Path(pasta), int(limite))
         case ["prepara-tipo", pasta, tipo]:
             prepara_tipo(Path(pasta), tipo)
+        case ["prepara-desatualizadas", pasta]:
+            prepara_desatualizadas(Path(pasta))
         case ["confere", *lotes] if lotes:
             confere(HERE.parent, lotes)
         case ["grava", pasta]:

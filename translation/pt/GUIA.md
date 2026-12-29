@@ -26,6 +26,8 @@ Escreva com a ferramenta Write (ou heredoc com 'E' entre aspas) e depois rode `p
 - Andares: siga a contagem japonesa e explique se preciso (二階 = primeiro andar, logo acima do térreo, contado como o segundo no Japão).
 - Quando o original compara com o inglês, compare com o português se continuar verdade; senão diga "em inglês".
 - Valentine's Day = "Dia de São Valentim" (o Dia dos Namorados brasileiro é em junho). 区 = "distrito".
+- Nomes (tipo `name`), linha de fatos: "Family name" = "Sobrenome"; "Man's first name" = "Nome masculino"; "Woman's first name" = "Nome feminino"; "First name, mostly for women" = "Nome próprio, mais feminino"; "First name for women and men" ou "for both men and women" = "Nome próprio, feminino e masculino"; "Family name of Chinese origin" = "Sobrenome de origem chinesa"; "Also read X" = "Também se lê X". No texto, o sentido entre aspas vem traduzido: "Bell tree." = "Árvore do sino."
+- 源氏物語 = "O Conto de Genji"; 平家物語 = "O Conto dos Heike"; 三国志 = "Romance dos Três Reinos" quando for o romance.
 - Cuidado com falsos amigos e com "newly", "eventually", "actually", "sensible", "pretend".
 
 ## Exemplos
