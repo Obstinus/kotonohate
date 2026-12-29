@@ -104,7 +104,8 @@ def check_yomitan(out, terms, kanji):
             rows = [row for n, bank in files.items() if n.startswith(("term_bank", "kanji_bank")) for row in bank]
             found = {}
             if content == "terms":
-                wrong += wrong_older([row for row in rows if type(row[5][0]) is list], {row[0] for row in rows if type(row[5][0]) is not list})
+                wrong += wrong_older([row for row in rows if type(row[5][0]) is list],
+                                     {text for row in rows if type(row[5][0]) is not list for text in row[:2]})
                 rows = [row for row in rows if type(row[5][0]) is not list]
                 # Only a leading word may be without a reading in kana: an emoticon, or letters.
                 unread = {entry["word"] for entry in entries if "reading" not in entry}
@@ -146,8 +147,8 @@ def check_yomitan(out, terms, kanji):
 def wrong_older(rows, words):
     """What is wrong with the rows that lead from an older text to a word of today."""
     target = {}
-    for text, _, _, _, _, ((word, _),), _, _ in rows:
-        target.setdefault(text, []).append(word)
+    for text, _, _, _, _, ways, _, _ in rows:
+        target.setdefault(text, []).extend(word for word, _ in ways)
     return [f"{text} leads to {word}, which isn't there" for text, there in target.items() for word in there if word not in words] + [
         f"{text} should lead to {word}" for text, word in SAMPLE_OLDER.items() if word not in target.get(text, ())]
 

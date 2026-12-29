@@ -56,12 +56,15 @@ KIND_CATEGORIES = {
 OLDER_NAMES = {"en": ("old spelling", "classical form"), "ja": ("旧仮名遣い", "文語の形")}
 OLDER_NOTE = {"en": "Old spelling of {} ({})", "ja": "{}（{}）の旧仮名遣い"}
 OLDER_SCORE = -700  # below every entry
-# Kana that is how a name is read, but far more often a piece of an ordinary sentence. Yomitan takes the longest
-# text it finds, so したの would open 田野 (たの). One text to a line; where the name itself is written in
-# katakana, after tabs the word that stands there and what is shown between the two: だな is not ダナ but だ.
-IN_SENTENCES = dict(
-    (line.split("\t")[0], line.split("\t")[1:])
-    for line in Path(__file__).with_name("in_sentences.txt").read_text(encoding="utf-8").splitlines())
+# Kana that is how a name or a rare word is read, but far more often a piece of an ordinary sentence. Yomitan takes
+# the longest text it finds, so いいだろう would open 飯田 (いいだ), and になった the word 担う (になう). A noun also comes
+# before a verb's form of the same sound: した opens 下 before する. One text to a line:
+# - after tabs the word that is meant and, if it needs one, a note to be shown; it comes first, the others follow
+# - or only the kana, for a reading that is not looked for. をした is no form of 食す (をす), したの has no 田野 (たの).
+#   A word is then still found by exactly that kana, a name only the way it is written.
+_LINES = [line.split("\t") for line in Path(__file__).with_name("in_sentences.txt").read_text(encoding="utf-8").splitlines()]
+IN_SENTENCES = [(text, word, note) for text, word, *note in (line for line in _LINES if len(line) > 1)]
+NOT_LOOKED_FOR = {text for text, *meant in _LINES if not meant}
 NAMES = {"name", "person", "work"}
 UNSEEN = "\u200b"  # takes no room; a reading with it looks the same and is not found
 VARIETY_CATEGORIES = {"classical": "archaism"}  # the others keep Yomitan's plain colour
@@ -215,16 +218,9 @@ def texts_of(terms, keys):
     return written, read, forms
 
 
-def names_in_sentences(entry, keys):
-    """The rows of an entry, with its reading only to be seen, not found, where sentences are full of that kana.
-
-    Where the kana leads to the words it is made of (ないん to ない) that holds for every entry, elsewhere for names.
-    """
-    def hidden(reading):
-        made_of = IN_SENTENCES.get(reading)
-        return bool(made_of) or made_of == [] and entry["kind"] in NAMES
-
-    return {(word, reading[0] + UNSEEN + reading[1:] if hidden(reading) else reading): pos
+def only_seen(keys):
+    """The rows of an entry, with a reading only to be seen, not found, where sentences are full of that kana."""
+    return {(word, reading[0] + UNSEEN + reading[1:] if reading in NOT_LOOKED_FOR else reading): pos
             for (word, reading), pos in keys.items()}
 
 
@@ -297,11 +293,23 @@ def older_rows(older, rows, lang):
     return list(found.values())
 
 
+def pieces(terms, rows):
+    """Rows that lead from a text in a sentence to the word that is meant.
+
+    Yomitan puts the shortest way to a word first. The one without a step beats a name read like the text,
+    the one with a step is there for its note.
+    """
+    ways = [(text, [[word, []], *([word, [shown]] for shown in note)]) for text, word, note in IN_SENTENCES]
+    ways += [(reading.replace(UNSEEN, ""), [[word, []]]) for word, reading, _, _, _, _, number, _ in rows
+             if UNSEEN in reading and terms[number - 1]["kind"] not in NAMES]
+    return [[text, "", "", "", OLDER_SCORE, way, 0, ""] for text, way in ways]
+
+
 def term_rows(terms, older, lang):
     keys = [search_keys(entry) for entry in terms]
     others = texts_of(terms, keys)
     keys = [last_keys(k, *others) if comes_last(entry) else k for entry, k in zip(terms, keys)]
-    keys = [names_in_sentences(entry, k) for entry, k in zip(terms, keys)]
+    keys = [only_seen(k) for k in keys]
     # Every text that a search finds: spellings and readings.
     known = {text for entry_keys in keys for pair in entry_keys for text in pair if text}
     rows = []
@@ -314,10 +322,7 @@ def term_rows(terms, older, lang):
             # a word seldom written this way comes after all that usually are.
             score = common - (1 if i else 0) - (200 if word in entry.get("seldom", ()) else 0)
             rows.append([word, reading, tag, conjugation_rule(pos, word, reading), score, content, number, ""])
-    words = {row[0] for row in rows}
-    pieces = [[text, "", "", "", OLDER_SCORE, [[made_of[0], [made_of[1]]]], 0, ""]
-              for text, made_of in IN_SENTENCES.items() if made_of and made_of[0] in words]
-    return rows + older_rows(older, rows, lang) + pieces
+    return rows + older_rows(older, rows, lang) + pieces(terms, rows)
 
 
 def kanji_rows(kanji, lang):
