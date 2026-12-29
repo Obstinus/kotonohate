@@ -25,6 +25,7 @@ Escreva com a ferramenta Write (ou heredoc com 'E' entre aspas) e depois rode `p
 - Escola: junior high / middle school = "fundamental II"; elementary / grade school = "primeira etapa do fundamental" ou "fundamental"; high school = "ensino médio". Não use "ginásio" nem "primário" nesse sentido.
 - Andares: siga a contagem japonesa e explique se preciso (二階 = primeiro andar, logo acima do térreo, contado como o segundo no Japão).
 - Quando o original compara com o inglês, compare com o português se continuar verdade; senão diga "em inglês".
+- Valentine's Day = "Dia de São Valentim" (o Dia dos Namorados brasileiro é em junho). 区 = "distrito".
 - Cuidado com falsos amigos e com "newly", "eventually", "actually", "sensible", "pretend".
 
 ## Exemplos
