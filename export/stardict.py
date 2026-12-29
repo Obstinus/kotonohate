@@ -10,6 +10,7 @@ import struct
 import zipfile
 import zlib
 
+from classical import older_texts
 from common import LANGUAGES, LICENSE, NAME, NAME_LATIN, TITLES, date_of, load_entries, run
 from lookup import lookup_table
 from markup import CSS, full_html
@@ -67,8 +68,9 @@ def dictionary_files(name, title, revision, entries, table, lang):
 
 def export(out, revision):
     terms, kanji = load_entries()
+    older = [text for texts in older_texts(terms) for text in texts]
     contents = {
-        "words": (terms, lookup_table(terms)),
+        "words": (terms, lookup_table(terms, older=older)),
         "kanji": (kanji, {entry["char"]: [entry] for entry in kanji}),
     }
     for lang in LANGUAGES:

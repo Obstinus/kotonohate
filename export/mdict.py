@@ -12,6 +12,7 @@ import zipfile
 import zlib
 from html import escape
 
+from classical import older_texts
 from common import LANGUAGES, LICENSE, NAME, NAME_LATIN, TITLES, date_of, load_entries, run
 from lookup import home_texts, lookup_table
 from markup import CSS, full_html
@@ -118,8 +119,9 @@ def article_records(table, lang):
 
 def export(out, revision):
     terms, kanji = load_entries()
+    older = [text for texts in older_texts(terms) for text in texts]
     contents = {
-        "words": lookup_table(terms, forms=("core", "more"), most=MOST_ENTRIES),
+        "words": lookup_table(terms, forms=("core", "more"), most=MOST_ENTRIES, older=older),
         "kanji": {entry["char"]: [entry] for entry in kanji},
     }
     for lang in LANGUAGES:

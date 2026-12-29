@@ -27,6 +27,7 @@ KIND_LABELS = {
         "place": ("place", "Place"),
         "work": ("work", "Book, film or other work"),
         "person": ("person", "Person"),
+        "name": ("name", "Family name or first name"),
         "idiom": ("saying", "Idiom, saying or set phrase"),
     },
     "ja": {
@@ -34,6 +35,7 @@ KIND_LABELS = {
         "place": ("地名", "地名"),
         "work": ("作品", "本や映画などの作品"),
         "person": ("人物", "人名"),
+        "name": ("名前", "名字や名前"),
         "idiom": ("成句", "慣用句・ことわざ・決まり文句"),
     },
     "pt": {
@@ -41,7 +43,48 @@ KIND_LABELS = {
         "place": ("lugar", "Lugar"),
         "work": ("obra", "Livro, filme ou outra obra"),
         "person": ("pessoa", "Pessoa"),
+        "name": ("nome", "Sobrenome ou nome próprio"),
         "idiom": ("expressão", "Expressão, ditado ou frase feita"),
+    },
+}
+# Second label, for words that are not today's standard Japanese: variety -> (name, tooltip).
+# Yomitan separates labels by spaces, so a name has none.
+VARIETY_LABELS = {
+    "en": {
+        "classical": ("classical", "Classical Japanese (bungo)"),
+        "okinawan": ("Okinawan", "Okinawan"),
+        "hokkaido": ("Hokkaido", "Dialect of Hokkaido"),
+        "tohoku": ("Tohoku", "Dialect of Tohoku, the north of Honshu"),
+        "kanto": ("Kanto", "Dialect of Kanto, the area around Tokyo"),
+        "chubu": ("Chubu", "Dialect of Chubu, the middle of Honshu"),
+        "kansai": ("Kansai", "Dialect of Kansai, the area around Osaka and Kyoto"),
+        "chugoku": ("Chugoku", "Dialect of Chugoku, the west of Honshu"),
+        "shikoku": ("Shikoku", "Dialect of Shikoku"),
+        "kyushu": ("Kyushu", "Dialect of Kyushu"),
+    },
+    "ja": {
+        "classical": ("古語", "古語・文語"),
+        "okinawan": ("沖縄", "沖縄のことば"),
+        "hokkaido": ("北海道", "北海道の方言"),
+        "tohoku": ("東北", "東北地方の方言"),
+        "kanto": ("関東", "関東地方の方言"),
+        "chubu": ("中部", "中部地方の方言"),
+        "kansai": ("関西", "関西地方の方言"),
+        "chugoku": ("中国地方", "中国地方の方言"),
+        "shikoku": ("四国", "四国地方の方言"),
+        "kyushu": ("九州", "九州地方の方言"),
+    },
+    "pt": {
+        "classical": ("clássico", "Japonês clássico (bungo)"),
+        "okinawan": ("Okinawa", "Língua de Okinawa"),
+        "hokkaido": ("Hokkaido", "Dialeto de Hokkaido"),
+        "tohoku": ("Tohoku", "Dialeto de Tohoku, o norte de Honshu"),
+        "kanto": ("Kanto", "Dialeto de Kanto, a região de Tóquio"),
+        "chubu": ("Chubu", "Dialeto de Chubu, o centro de Honshu"),
+        "kansai": ("Kansai", "Dialeto de Kansai, a região de Osaka e Quioto"),
+        "chugoku": ("Chugoku", "Dialeto de Chugoku, o oeste de Honshu"),
+        "shikoku": ("Shikoku", "Dialeto de Shikoku"),
+        "kyushu": ("Kyushu", "Dialeto de Kyushu"),
     },
 }
 KANJI_LABELS = {
@@ -101,6 +144,17 @@ def reading_of(word, reading):
         if mark not in word:
             reading = reading.replace(mark, "")
     return "" if reading == word else reading
+
+
+def label_names(entry, lang):
+    """The labels to show beside an entry: its kind, then where or when the word is used."""
+    names = [KIND_LABELS[lang][entry["kind"]][0]] if entry["kind"] in KIND_LABELS[lang] else []
+    return names + [VARIETY_LABELS[lang][variety][0] for variety in entry.get("variety", [])]
+
+
+def comes_last(entry):
+    """Whether an entry stands after all others for the same text: an old or local word that is written or read like one of today."""
+    return entry.get("common", 0) < 0
 
 
 def headwords(entry):
@@ -192,6 +246,16 @@ def _aligned(runs, way, reading):
         pattern += f"({part})"
     match = re.fullmatch(pattern, reading)
     return match and match.groups()
+
+
+def parts_of_reading(word, reading):
+    """The part of a reading in hiragana that belongs to each stretch of kanji or kana, as (text, part), or None if they don't fit."""
+    runs = _runs(word)
+    for way in _ways(runs):
+        parts = _aligned(runs, way, reading)
+        if parts is not None:
+            return [(text, part) for (_, text), part in zip(runs, parts)]
+    return None
 
 
 def reading_key(word, reading):

@@ -1,11 +1,13 @@
 <p align="center">
-  <picture>
+  <a href="https://kotonohate.com"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/kotonohate-logo-still.webp">
     <img src="assets/kotonohate-logo.webp" width="1120" alt="言ノ果テ, kotonohate. A swordswoman in a black military coat, a chained dictionary at her side, raises her sword. Lightning runs into the blade, and her slash becomes the ノ of the title.">
-  </picture>
+  </picture></a>
 </p>
 
 <h1 align="center">The&nbsp;Final&nbsp;Japanese Learner's&nbsp;Dictionary</h1>
+
+<h3 align="center">Use it online: <a href="https://kotonohate.com">kotonohate.com</a></h3>
 
 <p align="center">
 <b>言ノ果テ</b> (<i>kotonohate</i>, "where words end") is a set of four dictionaries made for Japanese learners:<br>
@@ -14,7 +16,7 @@ two for words and two for kanji, each in a Japanese-English and a monolingual ve
 
 <p align="center">Point at a word, and a short text tells you what it means, how people use it, and the story behind it.</p>
 
-<p align="center"><b>347,599</b> words, names and sayings · <b>13,607</b>&nbsp;kanji<br>
+<p align="center"><b>365,549</b> words, names and sayings · <b>13,607</b>&nbsp;kanji<br>
 for <a href="#use-it-in-yomitan">Yomitan</a>, <a href="#goldendict-and-mdict-apps">GoldenDict</a>, <a href="#koreader">KOReader</a>, <a href="#kobo">Kobo</a> and <a href="#kindle">Kindle</a></p>
 
 <p align="center"><img src="assets/readme/mark.webp" width="152" alt=""></p>

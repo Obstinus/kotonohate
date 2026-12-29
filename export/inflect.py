@@ -136,6 +136,8 @@ ENDINGS = {
         ("u", "う"), ("tsu", "つ"), ("ru", "る"), ("ku", "く"), ("gu", "ぐ"),
         ("nu", "ぬ"), ("bu", "ぶ"), ("mu", "む"), ("su", "す"),
     )},
+    # Classical words, whose forms are in classical.py. No app undoes them.
+    **dict.fromkeys(("yodan", "shimo-nidan", "kami-nidan", "ra-hen", "na-hen", "sa-hen", "ku-adjective", "shiku-adjective"), ()),
 }
 RULES = {"ichidan": _ichidan, "suru": _suru, "kuru": _kuru, "i-adjective": _adjective}
 

@@ -16,6 +16,7 @@ from html import escape
 
 import marisa_trie
 
+from classical import older_texts
 from common import LANGUAGES, NAME, load_entries, run
 from lookup import lookup_table
 from markup import simple_html
@@ -80,9 +81,10 @@ def words_by_file(table):
 
 def export(out, revision):
     terms, kanji = load_entries()
-    files = words_by_file(lookup_table(terms, kanji, FORMS, MOST_ENTRIES, as_looked_up))
+    older = [text for texts in older_texts(terms) for text in texts]
+    files = words_by_file(lookup_table(terms, kanji, FORMS, MOST_ENTRIES, as_looked_up, older))
     # The index also has the words in kana the way they are written.
-    index = marisa_trie.Trie({*lookup_table(terms, kanji, FORMS), *(n for f in files.values() for n, _ in f)})
+    index = marisa_trie.Trie({*lookup_table(terms, kanji, FORMS, older=older), *(n for f in files.values() for n, _ in f)})
 
     for lang in LANGUAGES:
         html = {entry["id"]: simple_html(entry, lang) for entry in terms}
