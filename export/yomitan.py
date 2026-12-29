@@ -13,14 +13,16 @@ import re
 import shutil
 import sys
 import zipfile
+from collections import defaultdict
 from pathlib import Path
 from urllib.parse import quote
 
+from classical import older_texts
 from common import (
-    KANJI_LABELS, KIND_LABELS, LANGUAGES, LICENSE, NAME, REPOSITORY, as_hiragana, as_katakana, conjugations,
-    furigana_parts, headwords, kana_of, load_entries, plain_furigana, reading_key,
+    KANJI_LABELS, KIND_LABELS, LANGUAGES, LICENSE, NAME, REPOSITORY, VARIETY_LABELS, as_hiragana, as_katakana,
+    comes_last, conjugations, furigana_parts, headwords, kana_of, label_names, load_entries, plain_furigana, reading_key,
 )
-from inflect import inflects
+from inflect import inflect, inflects
 
 ROWS_PER_FILE = 10_000
 LATEST_RELEASE = f"{REPOSITORY}/releases/latest/download"
@@ -47,8 +49,22 @@ HELP = {
 
 # Yomitan's category for each label, which sets its colour.
 KIND_CATEGORIES = {
-    "culture": "expression", "place": "name", "work": "name", "person": "name", "idiom": "expression",
+    "culture": "expression", "place": "name", "work": "name", "person": "name", "name": "name", "idiom": "expression",
 }
+
+# What Yomitan shows between an older text and the word it leads to.
+OLDER_NAMES = {"en": ("old spelling", "classical form"), "ja": ("旧仮名遣い", "文語の形")}
+OLDER_NOTE = {"en": "Old spelling of {} ({})", "ja": "{}（{}）の旧仮名遣い"}
+OLDER_SCORE = -700  # below every entry
+# Kana that is how a name is read, but far more often a piece of an ordinary sentence. Yomitan takes the longest
+# text it finds, so したの would open 田野 (たの). One text to a line; where the name itself is written in
+# katakana, after tabs the word that stands there and what is shown between the two: だな is not ダナ but だ.
+IN_SENTENCES = dict(
+    (line.split("\t")[0], line.split("\t")[1:])
+    for line in Path(__file__).with_name("in_sentences.txt").read_text(encoding="utf-8").splitlines())
+NAMES = {"name", "person", "work"}
+UNSEEN = "\u200b"  # takes no room; a reading with it looks the same and is not found
+VARIETY_CATEGORIES = {"classical": "archaism"}  # the others keep Yomitan's plain colour
 
 # Yomitan shows a kanji in three columns: explanation, readings, and facts (level, strokes and, in
 # the last row, the look-alikes). It makes the last two so narrow that they break after any
@@ -139,6 +155,79 @@ def search_keys(entry):
     return keys
 
 
+def last_keys(keys, written, read, forms):
+    """The rows of an entry that comes last, changed so that Yomitan does put it there.
+
+    Yomitan ranks a row whose word is the searched text above all rows whose reading is,
+    and both above rows that it only finds by changing the text to the other kana, whatever
+    their scores. written, read and forms are the texts of the other entries, see texts_of. So a
+    word in kana takes its place under the same word if there is one (ある). Where the text is
+    only the reading of others, it is found by its reading, too: まける as マケル, まける, below
+    負ける. And where the others are only written in katakana, so is this one: まっと under マット.
+    A text that is also a form of another word gives way to it in the same manner: いじれる is
+    first of all いじる. An ending keeps its sign and is found by its reading: 〜き, き.
+    """
+    changed = {}
+    endings = {kana_of(word) for word, _ in keys if "〜" in word}
+    for (word, reading), pos in keys.items():
+        kana = kana_of(word)
+        if not kana and as_hiragana(reading) != reading and (as_hiragana(reading), "") in keys:
+            reading = as_hiragana(reading)  # 入ル as いる, not いル, so that it needs no row for いる alone
+        elif kana and not reading:
+            hiragana, katakana = as_hiragana(kana), as_katakana(kana)
+            here = hiragana in written or hiragana in read
+            there = katakana in written or katakana in read or hiragana in forms
+            if any(key != kana and not kana_of(other) and as_hiragana(key) == kana for other, key in keys):
+                continue
+            if "〜" in word:
+                reading = katakana if there and not here else kana
+            elif kana in endings:
+                continue
+            elif word != kana:
+                pass  # なした？ is only that with its sign
+            elif there and kana == katakana and conjugation_rule(pos, katakana, "") in written.get(katakana, ()):
+                pass
+            elif conjugation_rule(pos, hiragana, "") in written.get(hiragana, ()):
+                word = hiragana
+            elif here:
+                word, reading = katakana, hiragana
+            elif there:
+                word = katakana
+        changed.setdefault((word, reading), pos)
+    return changed
+
+
+def texts_of(terms, keys):
+    """How the entries that don't come last are written, as text -> their codes, how they are read, and their forms.
+
+    Of the forms only those that an entry that comes last is written like.
+    """
+    written, read, forms = defaultdict(set), set(), set()
+    last = {as_hiragana(kana_of(word) or "") for entry, entry_keys in zip(terms, keys) if comes_last(entry) for word, _ in entry_keys}
+    for entry, entry_keys in zip(terms, keys):
+        if not comes_last(entry):
+            for (word, reading), pos in entry_keys.items():
+                written[word].add(conjugation_rule(pos, word, reading) if not reading else None)
+                read.add(reading)
+                if pos:
+                    core, more, _ = inflect(reading or word, pos)
+                    forms |= last.intersection(core + more)
+    return written, read, forms
+
+
+def names_in_sentences(entry, keys):
+    """The rows of an entry, with its reading only to be seen, not found, where sentences are full of that kana.
+
+    Where the kana leads to the words it is made of (ないん to ない) that holds for every entry, elsewhere for names.
+    """
+    def hidden(reading):
+        made_of = IN_SENTENCES.get(reading)
+        return bool(made_of) or made_of == [] and entry["kind"] in NAMES
+
+    return {(word, reading[0] + UNSEEN + reading[1:] if hidden(reading) else reading): pos
+            for (word, reading), pos in keys.items()}
+
+
 def related_links(words, known):
     content = []
     for word in words:
@@ -172,21 +261,63 @@ def term_content(entry, lang, known):
     return {"type": "structured-content", "content": blocks}
 
 
-def term_rows(terms, lang):
+def older_rows(older, rows, lang):
+    """Rows for old spellings (思ふ, をとこ) and classical forms (受くる), which lead to the word as it is written today.
+
+    Such a row opens every entry with that word. Where the word is read in several ways (男 is おとこ,
+    おのこ, だん), an old spelling gets a row with the text of the entry it belongs to instead, below the
+    word of today. Its reading is an old one, too, or a search for おとこ would show the entry twice.
+    Yomitan sorts by the number of names between a text and its word, so a classical form has two
+    and comes after the forms that Yomitan undoes itself.
+    """
+    spelling, form = OLDER_NAMES[lang]
+    old, forms = older
+    readings, first = {}, {}
+    for row in rows:
+        readings.setdefault(row[0], set()).add(row[1])
+        first.setdefault(row[6], row)
+    found = {}
+    for text, number, word, reading, pos, kana in old:
+        if len(readings.get(word, ())) == 1:
+            rule = conjugation_rule(pos, text, "")
+            found.setdefault((text, word), [text, "", "", rule, OLDER_SCORE, [[word, [spelling]]], 0, ""])
+        else:
+            _, _, tag, _, _, [content], _, _ = first[number + 1]
+            link = {"tag": "a", "href": f"?query={word}&wildcards=off", "content": word}
+            before, after = OLDER_NOTE[lang].format("|", reading).replace("()", "").replace("（）", "").strip().split("|")
+            note = {"tag": "div", "data": {"part": "today"}, "lang": lang, "style": {"fontSize": "0.85em"},
+                    "content": [part for part in (before, link, after) if part]}
+            content = [{**content, "content": [note, *content["content"]]}]
+            row = [text, kana, tag, conjugation_rule(pos, text, ""), OLDER_SCORE, content, number + 1, ""]
+            found.setdefault((text, number), row)
+    for text, _, word, _, pos, _ in forms:
+        # Yomitan knows 高き.
+        if word in readings and not (pos == "i-adjective" and text.endswith("き")):
+            found.setdefault((text, word), [text, "", "", "", OLDER_SCORE, [[word, [form, text]]], 0, ""])
+    return list(found.values())
+
+
+def term_rows(terms, older, lang):
     keys = [search_keys(entry) for entry in terms]
+    others = texts_of(terms, keys)
+    keys = [last_keys(k, *others) if comes_last(entry) else k for entry, k in zip(terms, keys)]
+    keys = [names_in_sentences(entry, k) for entry, k in zip(terms, keys)]
     # Every text that a search finds: spellings and readings.
     known = {text for entry_keys in keys for pair in entry_keys for text in pair if text}
     rows = []
     for number, (entry, entry_keys) in enumerate(zip(terms, keys), 1):
         content = [term_content(entry, lang, known)]
-        tag = KIND_LABELS[lang].get(entry["kind"], ("",))[0]
+        tag = " ".join(label_names(entry, lang))
         common = entry.get("common", 0)
         for i, ((word, reading), pos) in enumerate(entry_keys.items()):
             # Common words sort first; the leading spelling wins over the others, and
             # a word seldom written this way comes after all that usually are.
             score = common - (1 if i else 0) - (200 if word in entry.get("seldom", ()) else 0)
             rows.append([word, reading, tag, conjugation_rule(pos, word, reading), score, content, number, ""])
-    return rows
+    words = {row[0] for row in rows}
+    pieces = [[text, "", "", "", OLDER_SCORE, [[made_of[0], [made_of[1]]]], 0, ""]
+              for text, made_of in IN_SENTENCES.items() if made_of and made_of[0] in words]
+    return rows + older_rows(older, rows, lang) + pieces
 
 
 def kanji_rows(kanji, lang):
@@ -241,12 +372,17 @@ def main():
         sys.exit(__doc__)
     out, revision = Path(sys.argv[1]), sys.argv[2]
     terms, kanji = load_entries()
+    older = older_texts(terms)
     for lang in LANGUAGES:
         kind_tags = [
             [name, KIND_CATEGORIES[kind], 0, tooltip, 0] for kind, (name, tooltip) in KIND_LABELS[lang].items()
         ]
         stat_tags = [[key, "misc", i, label, 0] for i, (key, label) in enumerate(KANJI_LABELS[lang].items())]
-        write_dictionary(out, "terms", lang, revision, term_rows(terms, lang), kind_tags)
+        variety_tags = [
+            [name, VARIETY_CATEGORIES.get(variety, ""), 1, tooltip, 0]
+            for variety, (name, tooltip) in VARIETY_LABELS[lang].items()
+        ]
+        write_dictionary(out, "terms", lang, revision, term_rows(terms, older, lang), kind_tags + variety_tags)
         write_dictionary(out, "kanji", lang, revision, kanji_rows(kanji, lang), stat_tags, KANJI_STYLES)
 
 

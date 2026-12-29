@@ -17,19 +17,24 @@ import zlib
 from html import unescape
 from pathlib import Path
 
-from common import FURIGANA, LANGUAGES, NAME_LATIN, as_hiragana, as_katakana, headwords, load_entries
+from common import FURIGANA, LANGUAGES, NAME_LATIN, as_hiragana, as_katakana, comes_last, headwords, kana_of, load_entries
+from yomitan import UNSEEN
 
 # Conjugated forms that must lead to the word behind them.
 SAMPLE_FORMS = {
     "食べた": "食べる", "行った": "行く", "書いて": "書く", "読まない": "読む", "高かった": "高い", "来ます": "来る",
     "できた": "できる", "拳を握った": "拳を握る", "乗した": "乗す",
 }
+# What an older text has: an old spelling or a classical form.
+SAMPLE_OLDER = {"いひだす": "言い出す", "受くる": "受ける", "答ふる": "答える", "見けり": "見る", "言は": "言う"}
 # Yomitan undoes conjugation itself and needs the right code for it on each row: (word, reading) -> code.
 SAMPLE_RULES = {
     ("できる", ""): "v1", ("出来る", "できる"): "v1", ("握る", "にぎる"): "v5", ("乗せる", "のせる"): "v1",
     ("乗す", "のす"): "v5", ("信ずる", "しんずる"): "vz", ("為る", "する"): "vs", ("来る", "くる"): "vk",
     ("高い", "たかい"): "adj-i", ("もう", ""): "",
 }
+# A word seldom written this way has 200 less than its place among the common ones, 0 to 100, and entries that come last still less.
+LOWEST_SCORE = -201
 KANJI = re.compile("[㐀-䶿一-鿿]")
 IN_BRACKETS = re.compile(r"<rp>.*?</rp>|<rt>.*?</rt>")
 KATAKANA = re.compile("[ァ-ヴヷ-ヺ][ァ-ヴヷ-ヺー]*")
@@ -99,21 +104,23 @@ def check_yomitan(out, terms, kanji):
             rows = [row for n, bank in files.items() if n.startswith(("term_bank", "kanji_bank")) for row in bank]
             found = {}
             if content == "terms":
+                wrong += wrong_older([row for row in rows if type(row[5][0]) is list], {row[0] for row in rows if type(row[5][0]) is not list})
+                rows = [row for row in rows if type(row[5][0]) is not list]
                 # Only a leading word may be without a reading in kana: an emoticon, or letters.
                 unread = {entry["word"] for entry in entries if "reading" not in entry}
                 rules = {}
                 for row in rows:
-                    word, reading, tag, rule, _, content_, _, _ = row
-                    if tag and tag not in tags:
-                        wrong.append(f"{word} has the unknown tag {tag}")
-                    for text in {word, reading}:
+                    word, reading, tag, rule, score, content_, _, _ = row
+                    wrong += [f"{word} has the unknown tag {name}" for name in tag.split() if name not in tags]
+                    for text in {word, reading.replace(UNSEEN, "")}:  # some names are not found by their reading on purpose
                         found.setdefault(text, []).append(content_)
-                    problem = wrong_reading(word, reading)
+                    problem = score >= LOWEST_SCORE and wrong_reading(word, reading)
                     if problem:
                         wrong.append(problem)
                     if not reading and KANJI.search(word) and word not in unread:
                         wrong.append(f"{word} has no reading")
                     rules.setdefault((word, reading), set()).add(rule)
+                wrong += wrong_order(rows)
                 for key, rule in SAMPLE_RULES.items():
                     if rules.get(key) != {rule}:
                         wrong.append(f"{key[0]} has the code {sorted(rules.get(key, []))}, not {rule or 'none'}")
@@ -136,6 +143,15 @@ def check_yomitan(out, terms, kanji):
             yield name, len(rows), wrong
 
 
+def wrong_older(rows, words):
+    """What is wrong with the rows that lead from an older text to a word of today."""
+    target = {}
+    for text, _, _, _, _, ((word, _),), _, _ in rows:
+        target.setdefault(text, []).append(word)
+    return [f"{text} leads to {word}, which isn't there" for text, there in target.items() for word in there if word not in words] + [
+        f"{text} should lead to {word}" for text, word in SAMPLE_OLDER.items() if word not in target.get(text, ())]
+
+
 def wrong_reading(word, reading):
     """Yomitan joins our entry with other dictionaries, pitch accents and frequencies only where
     word and reading are exactly the same, and the others write the reading with the word's katakana."""
@@ -148,6 +164,33 @@ def wrong_reading(word, reading):
         if part != "ケ" and part not in reading and as_hiragana(part) in reading:
             return f"{word} has the reading {reading}, which should keep {part}"
     return None
+
+
+def wrong_order(rows):
+    """Texts in kana for which Yomitan would show an entry that comes last above the others.
+
+    It ranks a row by how it finds it before it looks at the score: with the text as it is or
+    changed to the other kana, and by its word or its reading. A text in katakana only counts
+    if others are written that way, since nobody writes マケル for 負ける, and one in hiragana
+    not if it is only read like letters: じゃす is never JAS.
+    """
+    first, last = {}, {}
+    for word, reading, _, _, score, _, _, _ in rows:
+        comes_last = score < LOWEST_SCORE
+        if comes_last and not kana_of(word):
+            continue
+        for text, by_reading in ((word, False), (reading, True)):
+            if text:
+                places = last if comes_last else first
+                places[text] = min(places.get(text, True), by_reading)
+
+    def best(places, text):
+        return min(((way != text, places[way]) for way in (text, as_hiragana(text), as_katakana(text)) if way in places),
+                   default=(True, True))
+
+    texts = {way for text in last for way in (as_hiragana(text), as_katakana(text))}
+    return [f"{text} would show an entry that comes last first" for text in sorted(texts)
+            if (first.get(text) is False or as_hiragana(text) == text) and best(last, text) < best(first, text) < (True, True)]
 
 
 def wrong_updates(out, name, index):

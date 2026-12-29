@@ -14,6 +14,7 @@ import tempfile
 from html import escape
 from pathlib import Path
 
+from classical import older_texts
 from common import LANGUAGES, NAME, NAME_LATIN, date_of, load_entries, run
 from kindle_index import sort_index
 from lookup import home_texts, lookup_table
@@ -118,7 +119,8 @@ def export(out, revision):
     with tempfile.TemporaryDirectory() as folder:
         sources = {lang: Path(folder) / lang for lang in LANGUAGES}
         terms, kanji = load_entries()
-        blocks = entry_blocks(lookup_table(terms, kanji, ("core", "more", "stems"), MOST_ENTRIES))
+        older = [text for texts in older_texts(terms) for text in texts]
+        blocks = entry_blocks(lookup_table(terms, kanji, ("core", "more", "stems"), MOST_ENTRIES, older=older))
         for lang, source in sources.items():
             source.mkdir()
             write_source(source, blocks, terms, kanji, lang, revision)

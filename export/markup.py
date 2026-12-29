@@ -1,7 +1,7 @@
 """Entries as HTML: the full look for apps with style sheets, and a plain one for e-readers."""
 from html import escape
 
-from common import FURIGANA, KANJI_LABELS, KIND_LABELS, furigana_parts, headwords
+from common import FURIGANA, KANJI_LABELS, furigana_parts, headwords, label_names
 
 READING_LABELS = {"en": ("On", "Kun"), "ja": ("音", "訓")}
 MOST_OTHER_SPELLINGS = 6
@@ -79,8 +79,8 @@ def full_html(entry, lang, link):
     others = other_spellings(entry)
     if others:
         head += f' <span class="also" lang="ja">{escape("・".join(others), quote=False)}</span>'
-    if entry["kind"] in KIND_LABELS[lang]:
-        head += f' <span class="kind" lang="{lang}">{KIND_LABELS[lang][entry["kind"]][0]}</span>'
+    for label in label_names(entry, lang):
+        head += f' <span class="kind" lang="{lang}">{label}</span>'
     html = f'<div class="kotonohate"><div class="head">{head}</div>'
     if "facts" in entry:
         html += f'<div class="facts" lang="{lang}">{with_ruby(entry["facts"][lang])}</div>'
@@ -108,10 +108,11 @@ def simple_html(entry, lang):
     if reading:
         head += f" {escape(reading, quote=False)}"
     small = [escape("・".join(other_spellings(entry)), quote=False)]
-    if "facts" in entry:
+    if "facts" in entry:  # says more than the label of the kind
         small.append(without_ruby(entry["facts"][lang]))
-    elif entry["kind"] in KIND_LABELS[lang]:
-        small.append(KIND_LABELS[lang][entry["kind"]][0])
+        small += label_names({**entry, "kind": "word"}, lang)
+    else:
+        small += label_names(entry, lang)
     if any(small):
         head += f" <small>{' · '.join(filter(None, small))}</small>"
     html = f"<p>{head}</p><p>{without_ruby(entry['text'][lang])}</p>"
