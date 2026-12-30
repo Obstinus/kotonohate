@@ -35,6 +35,8 @@ SAMPLE_RULES = {
 }
 # A word seldom written this way has 200 less than its place among the common ones, 0 to 100, and entries that come last still less.
 LOWEST_SCORE = -201
+# A small kana or ッ in another script than the kana before it: only right where the word is written so, as in アド街ック天国.
+TORN = re.compile("[ァ-ヺ][ぁぃぅぇぉっゃゅょゎ]|[ぁ-ゖ][ァィゥェォッャュョヮ]")
 KANJI = re.compile("[㐀-䶿一-鿿]")
 IN_BRACKETS = re.compile(r"<rp>.*?</rp>|<rt>.*?</rt>")
 KATAKANA = re.compile("[ァ-ヴヷ-ヺ][ァ-ヴヷ-ヺー]*")
@@ -164,6 +166,8 @@ def wrong_reading(word, reading):
         # ケ alone stands for ヶ and is read が or か: 剣ケ峰.
         if part != "ケ" and part not in reading and as_hiragana(part) in reading:
             return f"{word} has the reading {reading}, which should keep {part}"
+    if any(torn[1] not in word for torn in TORN.findall(reading)):
+        return f"{word} has the reading {reading}, which changes its script inside a sound"
     return None
 
 
