@@ -6,6 +6,7 @@
     python3 translation/pt/lotes.py prepara-fila PASTA LIMITE   cria os lotes a partir de fila.txt, até a posição LIMITE
     python3 translation/pt/lotes.py prepara-tipo PASTA TIPO  cria os lotes com todo verbete de um tipo ("kind" ou "pos"), como work ou suru
     python3 translation/pt/lotes.py prepara-desatualizadas PASTA  cria os lotes com o que junta.py deixou em desatualizadas.jsonl
+    python3 translation/pt/lotes.py prepara-kanji PASTA      cria os lotes dos kanji com nível no 漢検, do mais fácil ao mais difícil
     python3 PASTA/lotes.py confere NNN ...               confere PASTA/pt/NNN.txt
     python3 translation/pt/lotes.py grava PASTA          grava em entries/ todo lote completo e sem erro
 
@@ -22,6 +23,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve()
 POR_LOTE = 108
 FILA = HERE.parent / "fila.txt"
+KANJI = HERE.parents[2] / "entries" / "kanji.jsonl"
+NIVEIS = ["10級", "9級", "8級", "7級", "6級", "5級", "4級", "3級", "準2級", "2級", "準1級", "準1級・1級", "1級"]
 FURIGANA = re.compile(r"\{[^}]*\}")
 
 
@@ -87,6 +90,15 @@ def prepara_desatualizadas(pasta):
     monta(pasta, sorted((d for d in faltam() if d["id"] in ids), key=lambda d: (-d.get("common", 0), d["id"])))
 
 
+def prepara_kanji(pasta):
+    fila = []
+    for linha in KANJI.open(encoding="utf-8"):
+        d = json.loads(linha)
+        if "pt" not in d["text"] and "level" in d:
+            fila.append(d)
+    monta(pasta, sorted(fila, key=lambda d: (NIVEIS.index(d["level"].removeprefix("漢検")), d["id"])))
+
+
 def prepara(pasta, nota):
     fila = [d for d in faltam() if d.get("common", 0) >= nota]
     monta(pasta, sorted(fila, key=lambda d: (-d["common"], d["id"])))
@@ -104,7 +116,8 @@ def monta(pasta, fila):
         with open(pasta / "in" / f"{inicio // POR_LOTE + 1:03}.txt", "w", encoding="utf-8") as saida:
             for n, d in enumerate(fila[inicio:inicio + POR_LOTE], inicio):
                 fatos = f" ||F {d['facts']['en']}" if "facts" in d else ""
-                saida.write(f"{n}\t{d['id']}\t{d['kind']}\t{d['text']['en']}{fatos}\n")
+                nome = d["id"] if "kind" in d else f"{d['char']}|{'・'.join(d['on'] + d['kun'])}"
+                saida.write(f"{n}\t{nome}\t{d.get('kind', 'kanji')}\t{d['text']['en']}{fatos}\n")
     print(len(fila), "palavras em", -(-len(fila) // POR_LOTE), "lotes")
 
 
@@ -160,7 +173,7 @@ def grava(pasta):
             continue
         pronto.update({ids[int(n)]: texto for n, texto in saida.items()})
     total = 0
-    for arquivo in arquivos():
+    for arquivo in [*arquivos(), KANJI]:
         linhas, mudou = [], False
         for linha in arquivo.open(encoding="utf-8"):
             if '"pt": ' not in linha:
@@ -189,6 +202,8 @@ if __name__ == "__main__":
             prepara_tipo(Path(pasta), tipo)
         case ["prepara-desatualizadas", pasta]:
             prepara_desatualizadas(Path(pasta))
+        case ["prepara-kanji", pasta]:
+            prepara_kanji(Path(pasta))
         case ["confere", *lotes] if lotes:
             confere(HERE.parent, lotes)
         case ["grava", pasta]:
