@@ -18,6 +18,9 @@ TODAY = str.maketrans("はひふへゐゑをぢづ", "わいうえいえおじ�
 HIRAGANA = re.compile("[ぁ-ゖー]+")
 KATAKANA = re.compile("[ァ-ヺ]")
 KANJI = re.compile("[一-鿿㐀-䶿々𠀀-𲎯]")
+# Titles and names of today, and words with these, are too young to have been written with a large つ or や.
+YOUNG = {"work", "person", "name", "place"}
+YOUNG_SIGNS = re.compile("[ァ-ヺＡ-Ｚａ-ｚ０-９A-Za-z0-9ぁぃぅぇぉ!?！？、。…]")
 
 # Verbs that end in る today and had another ending: the sound before る, then the old ending.
 # 受ける was 受く, 起きる was 起く, 答へる was 答ふ, 見える was 見ゆ and 植ゑる was 植う.
@@ -36,7 +39,8 @@ AFTER_KANJI = (
 )
 WITH_PARTICLE = re.compile("(..+|[^ぁ-ゖ])(?:から|[はがをにでともかのへや])")
 # Texts that would take over in ordinary sentences: はふら(ンス語), どこ(かへ)行った. Found in 59 million
-# characters of dialogue, talks and example sentences; "かへる 変える" leaves out that word only.
+# characters of dialogue, talks and example sentences; "かへる 変える" leaves out that word only. And texts
+# that are no old ones: slang of today, and forms that look like another word (にぎやかさ).
 LEFT_OUT = frozenset(Path(__file__).with_name("not_old.txt").read_text(encoding="utf-8").split("\n"))
 LONGEST = 7  # kana and kanji of a word whose old forms are listed
 COMMON = 15  # from here on, a noun with a particle after it is more likely than an old form: 会は
@@ -71,15 +75,16 @@ def _in_old_kana(word, reading, old):
     return result
 
 
-def _old_ways(word, reading, pos, old_kana):
+def _old_ways(word, reading, pos, old_kana, kind):
     """The old ways to write a word, as (its reading, the word)."""
     kana = as_hiragana(reading or word)
     ways = [(old, _in_old_kana(word, kana, old) if reading else old) for old in old_kana]
     if pos == "godan-u" and not any(old.endswith("ふ") for old in old_kana):  # all of them had ふ
         ways.append((kana[:-1] + "ふ", word[:-1] + "ふ"))
-    ways += [(old.translate(LARGE), text.translate(LARGE)) for old, text in ways]
-    if not reading or word != word.translate(LARGE):  # きつと, 引つ張る
-        ways.append((kana if reading else word.translate(LARGE), word.translate(LARGE)))
+    if kind not in YOUNG and not YOUNG_SIGNS.search(word):
+        ways += [(old.translate(LARGE), text.translate(LARGE)) for old, text in ways]
+        if not reading or word != word.translate(LARGE):  # きつと, 引つ張る
+            ways.append((kana if reading else word.translate(LARGE), word.translate(LARGE)))
     return [way for way in dict.fromkeys(ways) if way != (kana, word)]
 
 
@@ -110,7 +115,7 @@ def _old_spellings(terms, words):
         for word, reading, pos, old_kana in _written(entry):
             if "〜" in word:
                 continue
-            for old, text in _old_ways(word, reading, pos, old_kana):
+            for old, text in _old_ways(word, reading, pos, old_kana, entry["kind"]):
                 for key in (text, old):
                     if len(key) > 1 and key not in words:
                         found.setdefault((key, number), Old(key, number, word, reading, pos, old if key != old else ""))
@@ -171,7 +176,7 @@ def _classical_forms(terms, words):
             if "〜" in word or not pos or len(word) > LONGEST or KATAKANA.search(word):
                 continue
             ways = dict.fromkeys([word, reading] if reading and in_kana else [word])
-            for old, text in _old_ways(word, reading, pos, old_kana):
+            for old, text in _old_ways(word, reading, pos, old_kana, entry["kind"]):
                 ways[text] = None
                 if in_kana:
                     ways[old] = None

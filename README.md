@@ -16,7 +16,7 @@ two for words and two for kanji, each in a Japanese-English and a monolingual ve
 
 <p align="center">Point at a word, and a short text tells you what it means, how people use it, and the story behind it.</p>
 
-<p align="center"><b>365,549</b> words, names and sayings · <b>13,607</b>&nbsp;kanji<br>
+<p align="center"><b>365,007</b> words, names and sayings · <b>13,607</b>&nbsp;kanji<br>
 for <a href="#use-it-in-yomitan">Yomitan</a>, <a href="#goldendict-and-mdict-apps">GoldenDict</a>, <a href="#koreader">KOReader</a>, <a href="#kobo">Kobo</a> and <a href="#kindle">Kindle</a></p>
 
 <p align="center"><img src="assets/readme/mark.webp" width="152" alt=""></p>

@@ -38,6 +38,8 @@ SAMPLE_RULES = {
 }
 # A word seldom written this way has 200 less than its place among the common ones, 0 to 100, and entries that come last still less.
 LOWEST_SCORE = -201
+# A small kana or ッ in another script than the kana before it: only right where the word is written so, as in アド街ック天国.
+TORN = re.compile("[ァ-ヺ][ぁぃぅぇぉっゃゅょゎ]|[ぁ-ゖ][ァィゥェォッャュョヮ]")
 KANJI = re.compile("[㐀-䶿一-鿿]")
 IN_BRACKETS = re.compile(r"<rp>.*?</rp>|<rt>.*?</rt>")
 KATAKANA = re.compile("[ァ-ヴヷ-ヺ][ァ-ヴヷ-ヺー]*")
@@ -107,8 +109,9 @@ def check_yomitan(out, terms, kanji):
             rows = [row for n, bank in files.items() if n.startswith(("term_bank", "kanji_bank")) for row in bank]
             found = {}
             if content == "terms":
-                wrong += wrong_older([row for row in rows if type(row[5][0]) is list], {row[0] for row in rows if type(row[5][0]) is not list},
-                                     lang in PARTIAL_LANGUAGES)
+                wrong += wrong_older([row for row in rows if type(row[5][0]) is list],
+                                     {text for row in rows if type(row[5][0]) is not list for text in row[:2]},
+                                      lang in PARTIAL_LANGUAGES)
                 rows = [row for row in rows if type(row[5][0]) is not list]
                 # Only a leading word may be without a reading in kana: an emoticon, or letters.
                 unread = {entry["word"] for entry in entries if "reading" not in entry}
@@ -152,10 +155,10 @@ def check_yomitan(out, terms, kanji):
 def wrong_older(rows, words, partial):
     """What is wrong with the rows that lead from an older text to a word of today, which may be missing if partial."""
     target = {}
-    for text, _, _, _, _, ((word, _),), _, _ in rows:
-        target.setdefault(text, []).append(word)
+    for text, _, _, _, _, ways, _, _ in rows:
+        target.setdefault(text, []).extend(word for word, _ in ways)
     return [f"{text} leads to {word}, which isn't there" for text, there in target.items() for word in there if word not in words] + [
-        f"{text} should lead to {word}" for text, word in SAMPLE_OLDER.items() 
+        f"{text} should lead to {word}" for text, word in SAMPLE_OLDER.items()
         if word not in target.get(text, ()) and not (partial and word not in words)]
 
 
@@ -170,6 +173,8 @@ def wrong_reading(word, reading):
         # ケ alone stands for ヶ and is read が or か: 剣ケ峰.
         if part != "ケ" and part not in reading and as_hiragana(part) in reading:
             return f"{word} has the reading {reading}, which should keep {part}"
+    if any(torn[1] not in word for torn in TORN.findall(reading)):
+        return f"{word} has the reading {reading}, which changes its script inside a sound"
     return None
 
 
