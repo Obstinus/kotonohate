@@ -838,3 +838,200 @@
 {"word": "手がある", "reading": "てがある", "same": "手が有る|てがある"}
 {"word": "つり橋効果", "reading": "つりばしこうか", "same": "吊り橋効果|つりばしこうか"}
 {"word": "呼びつけ", "reading": "よびつけ", "same": "呼び付け|よびつけ"}
+{"word": "ないわけにはいかない", "kind": "word", "pos": "i-adjective", "text": "Não ter como deixar de fazer, ser obrigado pela situação ou pela consciência. Liga-se à base negativa do verbo: {行|い}かないわけにはいかない, não posso deixar de ir. A pressão vem do dever, não da vontade.", "common": 10}
+{"word": "てもらえる", "kind": "word", "pos": "ichidan", "text": "Conseguir que alguém faça algo por você; é o potencial de てもらう. Em pergunta, vira pedido: {手伝|てつだ}ってもらえる?, você pode me ajudar? A forma polida é てもらえますか, e ainda mais polida, てもらえませんか.", "common": 10}
+{"word": "ていては", "kind": "word", "text": "Se continuar fazendo isso, não dá certo. Liga-se à base do verbo como ている, e o que vem depois é sempre ruim: {遊|あそ}んでいては{合格|ごうかく}できない, se ficar só na farra, você não passa. Na fala vira てちゃ.", "common": 10}
+{"word": "ていられない", "kind": "word", "pos": "i-adjective", "text": "Não dar para continuar assim, não poder ficar fazendo algo por falta de tempo ou paciência: {待|ま}っていられない, não dá para ficar esperando. Na fala, てられない. Também quer dizer não conseguir manter um estado.", "common": 10}
+{"word": "てばかりはいられない", "kind": "word", "pos": "i-adjective", "text": "Não poder ficar só fazendo aquilo, por mais que se queira. Liga-se à forma て: {泣|な}いてばかりはいられない, não posso ficar só chorando. Dá a ideia de que está na hora de reagir.", "common": 10}
+{"word": "てしかるべき", "kind": "word", "text": "Que deveria ser assim, que é o justo ou o natural. Liga-se à forma て: {謝罪|しゃざい}があってしかるべきだ, deveria haver um pedido de desculpas. É formal e costuma criticar algo que não foi feito.", "common": 10}
+{"word": "てでも", "kind": "word", "text": "Nem que seja preciso, mesmo que para isso. Liga-se à forma て de um meio extremo: {借金|しゃっきん}してでも{買|か}いたい, quero comprar nem que tenha de me endividar. Mostra muita determinação.", "common": 10}
+{"word": "てみたら", "kind": "word", "text": "Quando experimentei fazer, aconteceu ou descobri que. É てみる com たら: {食|た}べてみたら{美味|おい}しかった, experimentei e era gostoso. Também sugere: {聞|き}いてみたら?, por que você não pergunta?", "common": 10}
+{"word": "てみると", "kind": "word", "text": "Ao fazer, percebe-se que. É てみる com と e apresenta uma descoberta: {考|かんが}えてみると、おかしい, pensando bem, é estranho. É um pouco mais narrativo e escrito que てみたら.", "common": 10}
+{"word": "たらどう", "kind": "word", "text": "Que tal fazer, por que você não faz. Liga-se à forma た: {休|やす}んだらどう?, que tal descansar? É sugestão direta e pode soar como cobrança. Mais polido: たらどうですか ou たらいかがですか.", "common": 10}
+{"word": "たらいいのに", "kind": "word", "text": "Seria bom se, quem dera. Exprime um desejo que não se cumpre ou lamenta a situação: もっと{時間|じかん}があったらいいのに, quem dera eu tivesse mais tempo. ばいいのに é praticamente igual.", "common": 10}
+{"word": "たら最後", "reading": "たらさいご", "forms": [{"word": "たが最後", "reading": "たがさいご"}], "kind": "word", "text": "Uma vez que aconteça, acabou: não tem volta. Liga-se à forma た: {見|み}つかったら最後, se for descoberto, já era. O que vem depois é uma consequência ruim ou impossível de parar. Mais dramático: たが{最後|さいご}.", "common": 10}
+{"word": "たものだ", "kind": "word", "text": "Costumava fazer, lembrando o passado com saudade. Liga-se à forma た: {昔|むかし}はよくここで{遊|あそ}んだものだ, antigamente eu brincava muito aqui. Também mostra admiração: よくやったものだ, que façanha.", "common": 10}
+{"word": "たものの", "kind": "word", "text": "Embora tenha feito, até fiz, mas. Liga-se à forma た: {買|か}ったものの、{使|つか}っていない, comprei, mas não uso. O resultado não acompanha o que se esperava. É mais escrito que けれど.", "common": 10}
+{"word": "たなら", "kind": "word", "text": "Se tivesse, se acaso. É た com なら e soa mais enfático ou literário que たら: もし{会|あ}えたなら, se eu pudesse encontrar você. É muito comum em letras de música.", "common": 10}
+{"word": "たりする", "kind": "word", "pos": "suru", "text": "Fazer coisas como essa, às vezes fazer. Dá um exemplo entre outros: {本|ほん}を{読|よ}んだりする, leio livros, essas coisas. Repetido, enumera ou alterna: {行|い}ったり{来|き}たりする, ir e vir. Também suaviza o que se diz.", "common": 10}
+{"word": "ないでほしい", "kind": "word", "pos": "i-adjective", "text": "Quero que você não faça, preferia que não. Liga-se à base negativa do verbo: {言|い}わないでほしい, não queria que você contasse. Quem não deve agir leva に. Mais suave que a ordem ないで.", "common": 10}
+{"word": "ないかな", "kind": "word", "text": "Será que não..., tomara que. Com verbo na negativa, mostra desejo: {早|はや}く{来|こ}ないかな, tomara que chegue logo. Também é dúvida ou palpite falado consigo mesmo: {無理|むり}じゃないかな, acho que não vai dar.", "common": 10}
+{"word": "ないかと思う", "reading": "ないかとおもう", "kind": "word", "pos": "godan-u", "text": "Acho que talvez, tenho a impressão de que. Apesar do ない, afirma com cautela: {嘘|うそ}ではないかと思う, acho que é mentira. É um jeito educado de dar opinião sem cravar.", "common": 10}
+{"word": "ないものだろうか", "kind": "word", "text": "Será que não há um jeito de. Liga-se à base negativa, muitas vezes de verbo potencial: なんとかならないものだろうか, será que não dá para resolver isso? Mostra um desejo forte diante de algo difícil.", "common": 10}
+{"word": "なしでは", "kind": "word", "text": "Sem, se não houver. Vem depois de substantivo, e o que se segue é negativo: {水|みず}なしでは{生|い}きられない, sem água não se vive. なしに é parecido, mas diz apenas que algo foi feito sem aquilo.", "common": 10}
+{"word": "ばかりだ", "kind": "word", "text": "Só fazer, ficar cada vez mais. Depois da forma de dicionário, mostra uma tendência, em geral ruim: {悪|わる}くなるばかりだ, só piora. Depois de た, é acabar de: {着|つ}いたばかりだ, acabei de chegar. Com substantivo, \"só tem\": {嘘|うそ}ばかりだ, é só mentira.", "common": 10}
+{"word": "ばかりの", "kind": "word", "text": "Recém, que acabou de, antes de substantivo. Depois de た: {買|か}ったばかりの{車|くるま}, um carro recém-comprado. Depois da forma de dicionário, indica grau: {輝|かがや}くばかりの{笑顔|えがお}, um sorriso radiante.", "common": 10}
+{"word": "ばいいのに", "kind": "word", "text": "Podia muito bem fazer, seria tão bom se. Lamenta que não seja assim: {言|い}えばいいのに, era só falar. Dito de outra pessoa, tem um tom de crítica leve; de si ou das coisas, é um desejo.", "common": 10}
+{"word": "ことにはならない", "kind": "word", "pos": "i-adjective", "text": "Não quer dizer que, não conta como. Liga-se à forma simples: {謝|あやま}っただけでは{解決|かいけつ}したことにはならない, só pedir desculpas não quer dizer que está resolvido. É a negativa de ことになる.", "common": 10}
+{"word": "というものでもない", "kind": "word", "pos": "i-adjective", "text": "Também não é bem assim que. Nega em parte uma ideia tida como certa: {高|たか}ければいいというものでもない, não é porque é caro que é bom. É quase igual a というものではない, um pouco mais suave.", "common": 10}
+{"word": "ことのないように", "kind": "word", "text": "Para que não aconteça, de modo a não. Liga-se à forma de dicionário: {忘|わす}れることのないように, para que não se esqueça. É formal, comum em avisos e pedidos. Na conversa se diz ないように.", "common": 10}
+{"word": "ものと思われる", "reading": "ものとおもわれる", "kind": "word", "pos": "ichidan", "text": "Supõe-se que, ao que tudo indica. Liga-se à forma simples: {犯人|はんにん}は{逃|に}げたものと思われる, acredita-se que o criminoso fugiu. É linguagem de notícias e relatórios, sem dizer quem supõe.", "common": 10}
+{"word": "ものでもない", "kind": "word", "pos": "i-adjective", "text": "Não é que não; não chega a ser. Depois de ない, admite uma possibilidade com reserva: できないものでもない, não é impossível. Aparece também em frases feitas como {大|たい}したものでもない, não é grande coisa.", "common": 10}
+{"word": "はずもない", "kind": "word", "pos": "i-adjective", "text": "Não tem como, é claro que não. Liga-se à forma simples: {彼|かれ}が{知|し}るはずもない, não tem como ele saber. É parecido com はずがない, com um tom mais narrativo.", "common": 10}
+{"word": "べきではなかった", "kind": "word", "text": "Não deveria ter feito. É a forma passada de べきではない, ligada à forma de dicionário: あんなことを{言|い}うべきではなかった, eu não devia ter dito aquilo. Mostra arrependimento ou crítica.", "common": 10}
+{"word": "ようにしている", "kind": "word", "pos": "ichidan", "text": "Procurar fazer sempre, ter por hábito se esforçar para. Liga-se à forma de dicionário ou à negativa: {毎日|まいにち}{歩|ある}くようにしている, procuro andar todo dia. É ようにする mantido como hábito.", "common": 10}
+{"word": "ようもない", "kind": "word", "pos": "i-adjective", "text": "Não haver como, ser impossível por falta de meio. Liga-se à base do verbo, sem ます: {直|なお}しようもない, não tem como consertar. É ようがない com も, um pouco mais enfático.", "common": 10}
+{"word": "ようとしない", "kind": "word", "pos": "i-adjective", "text": "Não querer fazer, não mostrar a menor intenção de. Liga-se à forma volitiva: {話|はな}そうとしない, não quer falar de jeito nenhum. Fala do comportamento de outra pessoa, e muitas vezes com crítica.", "common": 10}
+{"word": "ようにも", "kind": "word", "text": "Mesmo querendo, não dá. Depois da forma volitiva, segue-se o mesmo verbo no potencial negativo: {逃|に}げようにも{逃|に}げられない, mesmo querendo, não há como fugir. Em outros usos é só ように com も, \"de modo também a\".", "common": 10}
+{"word": "そうになる", "kind": "word", "pos": "godan-ru", "text": "Quase acontecer, estar a ponto de. Liga-se à base do verbo, sem ます: {泣|な}きそうになる, ficar a ponto de chorar. No passado, diz que por pouco não aconteceu: {落|お}ちそうになった, quase caí.", "common": 10}
+{"word": "といいな", "kind": "word", "text": "Tomara que, espero que. Liga-se à forma simples: {晴|は}れるといいな, tomara que faça sol. Mostra um desejo falado para si ou para alguém próximo; o な suaviza. Ao falar do que se quer para o outro, usa-se といいね.", "common": 10}
+{"word": "に則って", "reading": "にのっとって", "kind": "word", "text": "De acordo com, seguindo à risca uma regra, lei ou tradição. Vem depois de substantivo: {法律|ほうりつ}に則って, conforme a lei. É formal; に{従|したが}って serve para mais situações.", "common": 10}
+{"word": "にあって", "kind": "word", "text": "Em, numa situação como. Marca de modo solene o tempo, o lugar ou a circunstância: {不況|ふきょう}にあって, em plena recessão. Conforme a frase, tem o sentido de \"justamente por estar\" ou \"apesar de estar\" nela.", "common": 10}
+{"word": "にかかっている", "kind": "word", "pos": "ichidan", "text": "Depender de, estar nas mãos de. Vem depois de substantivo ou de か: {成功|せいこう}は{君|きみ}にかかっている, o sucesso depende de você. Em outros contextos é o verbo かかる: estar pendurado, estar sob efeito.", "common": 10}
+{"word": "に先駆けて", "reading": "にさきがけて", "kind": "word", "text": "Antes dos outros, à frente de. Vem depois de substantivo: {世界|せかい}に先駆けて, antes do resto do mundo. Mostra pioneirismo; に{先立|さきだ}って apenas diz que algo vem antes, como preparação.", "common": 10}
+{"word": "に忍びない", "reading": "にしのびない", "kind": "word", "pos": "i-adjective", "text": "Não ter coragem de, sentir pena demais para. Liga-se à forma de dicionário: {捨|す}てるに忍びない, dá pena jogar fora. É formal; na conversa se diz かわいそうで…できない. {忍|しの}ぶ aqui é suportar.", "common": 10}
+{"word": "に欠かせない", "reading": "にかかせない", "kind": "word", "pos": "i-adjective", "text": "Indispensável para, que não pode faltar em. Vem depois de substantivo: {生活|せいかつ}に欠かせない{道具|どうぐ}, uma ferramenta indispensável no dia a dia. {欠|か}かす é deixar faltar.", "common": 10}
+{"word": "に恵まれる", "reading": "にめぐまれる", "kind": "word", "pos": "ichidan", "text": "Ter a sorte de contar com, ser abençoado com. Vem depois de substantivo: {友人|ゆうじん}に恵まれる, ter a sorte de ter bons amigos. Serve para talento, tempo bom, recursos. A negativa é に{恵|めぐ}まれない.", "common": 10}
+{"word": "に限ったことではない", "reading": "にかぎったことではない", "kind": "word", "pos": "i-adjective", "text": "Não ser exclusividade de, não acontecer só com. Vem depois de substantivo: これは{日本|にほん}に限ったことではない, isso não acontece só no Japão. Diz que o caso é mais geral.", "common": 10}
+{"word": "にとどまる", "kind": "word", "pos": "godan-ru", "text": "Limitar-se a, não passar de. Vem depois de substantivo ou quantidade: {被害|ひがい}は{一部|いちぶ}にとどまった, o estrago ficou restrito a uma parte. A negativa にとどまらず é \"não só isso\". Também é o verbo \"permanecer em\".", "common": 10}
+{"word": "にもほどがある", "kind": "word", "pos": "godan-ru", "text": "Tudo tem limite, isso já é demais. Vem depois de substantivo, adjetivo ou forma de dicionário: {冗談|じょうだん}にもほどがある, brincadeira tem limite. É bronca ou indignação.", "common": 10}
+{"word": "にもなく", "kind": "word", "text": "Ao contrário do costume, o que não é do feitio de. Vem depois de poucas palavras, em expressões como {柄|がら}にもなく, fora do seu jeito, e いつにもなく, mais que de costume. Também pode ser só \"nem em\": どこにもなく.", "common": 10}
+{"word": "に言わせれば", "reading": "にいわせれば", "kind": "word", "text": "Na opinião de, se perguntarem a. Vem depois da pessoa: {私|わたし}に言わせれば, se quer saber a minha opinião. O que vem depois é um ponto de vista firme, muitas vezes diferente do dos outros.", "common": 10}
+{"word": "を除いて", "reading": "をのぞいて", "kind": "word", "text": "Exceto, tirando. Vem depois de substantivo: {日曜日|にちようび}を除いて{毎日|まいにち}, todos os dias, menos domingo. É mais formal que {以外|いがい}. Também é a forma て de {除|のぞ}く, remover.", "common": 10}
+{"word": "を顧みず", "reading": "をかえりみず", "kind": "word", "text": "Sem levar em conta, sem ligar para. Vem depois de substantivo: {危険|きけん}を顧みず, sem se importar com o perigo. Pode elogiar a coragem ou criticar o descuido, como em {家庭|かてい}を顧みず, sem dar atenção à família.", "common": 10}
+{"word": "を押して", "reading": "をおして", "kind": "word", "text": "Apesar de, passando por cima de um obstáculo. Vem depois de substantivo: {病気|びょうき}を押して{出席|しゅっせき}する, comparecer mesmo doente. É formal. Em sentido literal, é \"apertando, empurrando\".", "common": 10}
+{"word": "を兼ねて", "reading": "をかねて", "kind": "word", "text": "Aproveitando também para, com a dupla função de. Vem depois de substantivo: {散歩|さんぽ}を兼ねて{買|か}い{物|もの}に{行|い}く, ir às compras e já aproveitar para passear.", "common": 10}
+{"word": "を頼りに", "reading": "をたよりに", "kind": "word", "text": "Contando com, guiando-se por. Vem depois de substantivo: {地図|ちず}を頼りに{歩|ある}く, andar guiando-se pelo mapa. Mostra em que a pessoa se apoia para fazer algo.", "common": 10}
+{"word": "のごとく", "kind": "word", "text": "Como, tal qual. É a forma antiga e solene de のように: {矢|や}のごとく, como uma flecha. Antes de substantivo vira のごとき, e no fim da frase, のごとし. Vive em provérbios e na linguagem literária.", "common": 10}
+{"word": "のうえで", "forms": [{"word": "の上で", "reading": "のうえで"}], "kind": "word", "text": "Depois de, com base em; também \"no papel, do ponto de vista de\". Vem depois de substantivo: {相談|そうだん}のうえで{決|き}める, decidir depois de conversar; {計算|けいさん}の{上|うえ}で, pelos cálculos. Com verbo, usa-se たうえで.", "common": 10}
+{"word": "のかわりに", "kind": "word", "text": "No lugar de, em vez de; em troca de. Vem depois de substantivo: {砂糖|さとう}のかわりに{蜂蜜|はちみつ}を{使|つか}う, usar mel no lugar do açúcar. Com verbo não leva の: {行|い}くかわりに, em vez de ir.", "common": 10}
+{"word": "しかしない", "kind": "word", "text": "Só fazer aquilo. É しか, \"nada além de\", com a negativa de する: ゲームしかしない, só fica jogando. O しか sempre pede o verbo na negativa, embora o sentido seja afirmativo.", "common": 10}
+{"word": "までもなく", "kind": "word", "text": "Nem é preciso, sem necessidade de. Liga-se à forma de dicionário: {言|い}うまでもなく, nem é preciso dizer. O que vem depois é óbvio ou já resolvido. No fim da frase é までもない.", "common": 10}
+{"word": "ほどではない", "kind": "word", "pos": "i-adjective", "text": "Não chega a tanto, não é para tanto. Vem depois de verbo ou substantivo: {心配|しんぱい}するほどではない, não é caso de se preocupar; {去年|きょねん}ほどではない, não tanto quanto no ano passado.", "common": 10}
+{"word": "ほうがましだ", "kind": "word", "text": "É preferível, antes isso. Diz que, entre duas coisas ruins, uma é menos pior: {死|し}んだほうがましだ, prefiro morrer. Liga-se à forma た ou à de dicionário. Mostra repulsa pela outra opção.", "common": 10}
+{"word": "きりだ", "kind": "word", "text": "Desde então, nada mais. Depois da forma た: {去年|きょねん}{会|あ}ったきりだ, a última vez que nos vimos foi no ano passado. Depois de quantidade ou palavras como これ, é \"só\": これきりだ, é a última vez.", "common": 10}
+{"word": "かけの", "kind": "word", "text": "Pela metade, começado e não terminado, antes de substantivo. Liga-se à base do verbo, sem ます: {食|た}べかけのパン, um pão meio comido. Vem de かける, começar a fazer.", "common": 10}
+{"word": "がほしい", "kind": "word", "pos": "i-adjective", "text": "Querer algo, ter vontade de ter. O objeto leva が: {時間|じかん}がほしい, quero tempo. Fala do desejo de quem fala; o de outra pessoa pede をほしがる. Para querer que alguém faça algo, usa-se てほしい.", "common": 10}
+{"word": "かというと", "kind": "word", "text": "Se me perguntam se é assim. Levanta uma pergunta para logo responder, em geral de modo inesperado: {簡単|かんたん}かというと、そうでもない, se é fácil? Nem tanto. なぜかというと é \"o motivo é que\".", "common": 10}
+{"word": "かのようだ", "kind": "word", "text": "Como se fosse. Compara com algo que não é real: {夢|ゆめ}を{見|み}ているかのようだ, é como se eu estivesse sonhando. É mais enfático e escrito que ようだ. Antes de verbo vira かのように.", "common": 10}
+{"word": "やなんか", "kind": "word", "text": "E coisas assim, e tal. Vem depois de substantivo e dá exemplos sem fechar a lista: お{菓子|かし}やなんか, doces e tal. É bem informal; equivale a や…など.", "common": 10}
+{"word": "ための", "kind": "word", "text": "Para, feito para, antes de substantivo: {子供|こども}のための{本|ほん}, um livro para crianças; {生|い}きるための{仕事|しごと}, trabalho para viver. É ために, \"com o objetivo de\", ligado a um nome.", "common": 10}
+{"word": "途中で", "reading": "とちゅうで", "kind": "word", "text": "No meio do caminho, no meio de. Liga-se à forma de dicionário ou a substantivo com の: {帰|かえ}る途中で{雨|あめ}に{降|ふ}られた, peguei chuva na volta. O で marca um fato que acontece nesse ponto; também \"largar pela metade\".", "common": 10}
+{"word": "途中に", "reading": "とちゅうに", "kind": "word", "text": "No meio do caminho, em algum ponto do trajeto. {駅|えき}へ{行|い}く途中に{本屋|ほんや}がある, há uma livraria no caminho da estação. O に costuma marcar onde algo fica; para ações, é mais comum {途中|とちゅう}で.", "common": 10}
+{"word": "ながらの", "kind": "word", "text": "Tal como era, com, antes de substantivo. Aparece em expressões fixas: {昔|むかし}ながらの{味|あじ}, o sabor de antigamente; {涙|なみだ}ながらの{訴|うった}え, um apelo às lágrimas. Diz que um estado se mantém ou acompanha a ação.", "common": 10}
+{"word": "っぱなしだ", "kind": "word", "text": "Ficar largado do jeito que está, ou não parar de. Liga-se à base do verbo, sem ます: ドアが{開|あ}けっぱなしだ, a porta ficou aberta; {立|た}ちっぱなしだ, estou em pé o tempo todo. Costuma ter tom de queixa.", "common": 10}
+{"word": "は言うまでもない", "reading": "はいうまでもない", "kind": "word", "pos": "i-adjective", "text": "Nem é preciso dizer, é óbvio. Vem depois de substantivo ou de のは e ことは: {健康|けんこう}が{大切|たいせつ}なのは言うまでもない, é claro que a saúde é importante. No meio da frase usa-se は{言|い}うまでもなく.", "common": 10}
+{"word": "は言うに及ばず", "reading": "はいうにおよばず", "kind": "word", "text": "Sem falar em, para não falar de. Vem depois de substantivo, e o que se segue também está incluído: {国内|こくない}は言うに及ばず、{海外|かいがい}でも, não só no país, mas também no exterior. É formal, como はもちろん.", "common": 10}
+{"word": "はどうであれ", "kind": "word", "text": "Seja qual for, independentemente de. Vem depois de substantivo: {理由|りゆう}はどうであれ, seja qual for o motivo. Põe um fator de lado e passa ao que importa. É um pouco formal; na fala se diz はどうあれ ou はどうでも.", "common": 10}
+{"word": "はいざしらず", "forms": [{"word": "はいざ知らず", "reading": "はいざしらず"}], "kind": "word", "text": "Não sei quanto a, ainda vai lá no caso de, mas. Vem depois de substantivo e contrasta com o que se segue: {子供|こども}はいざしらず、{大人|おとな}が, se fosse uma criança, vá lá, mas um adulto... Tom um pouco formal.", "common": 10}
+{"word": "はずみに", "kind": "word", "text": "No impulso de, no momento em que. Liga-se à forma た ou a substantivo com の: {転|ころ}んだはずみに, na hora do tombo. O que vem depois acontece sem querer, como efeito do movimento. はずみで é parecido.", "common": 10}
+{"word": "は否めない", "reading": "はいなめない", "kind": "word", "pos": "i-adjective", "text": "Não dá para negar. Vem depois de substantivo ou de ことは: {力不足|ちからぶそく}は否めない, não há como negar que faltou capacidade. É formal e costuma admitir um ponto fraco.", "common": 10}
+{"word": "いかんによらず", "kind": "word", "text": "Seja qual for, independentemente de. Vem depois de substantivo, com ou sem の: {理由|りゆう}のいかんによらず, seja qual for o motivo. É linguagem de regras e contratos, igual a いかんにかかわらず.", "common": 10}
+{"word": "も同然だ", "reading": "もどうぜんだ", "kind": "word", "text": "É praticamente, é como se já fosse. Vem depois de substantivo ou da forma た: {勝|か}ったも同然だ, é como se já tivéssemos ganhado; {家族|かぞく}も同然だ, é quase da família.", "common": 10}
+{"word": "もなにも", "kind": "word", "text": "Que nada, nem se trata disso. Repete a palavra do outro para rejeitá-la ou reforçá-la: {知|し}ってるもなにも、{親友|しんゆう}だ, se eu conheço? É meu melhor amigo. É informal. Depois de substantivo, também é \"nem nada\".", "common": 10}
+{"word": "もしない", "kind": "word", "pos": "i-adjective", "text": "Nem sequer fazer. Liga-se à base do verbo, sem ます: {見|み}もしない, nem olha. Com pergunta ou {何|なに}, reforça: {何|なに}もしない, não faz nada. Costuma ter tom de crítica ou espanto.", "common": 10}
+{"word": "もってすれば", "kind": "word", "text": "Com, se usar. Vem depois de を e de um substantivo que indica uma força ou recurso: {彼|かれ}の{実力|じつりょく}をもってすれば, com a capacidade dele. O que vem depois é algo possível graças a isso. É formal.", "common": 10}
+{"word": "させられる", "kind": "word", "pos": "ichidan", "text": "Ser obrigado a fazer. É a passiva da causativa de する: {掃除|そうじ}をさせられる, me fazem limpar. Outros verbos seguem o modelo: {待|ま}たされる, ser deixado esperando. Também \"ser levado a sentir\": {考|かんが}えさせられる, faz pensar.", "common": 10}
+{"word": "させてください", "kind": "word", "text": "Deixe-me fazer, permita que eu faça. É a forma causativa com ください: {私|わたし}に{説明|せつめい}させてください, deixe que eu explique. Pede licença com educação e, às vezes, com insistência.", "common": 10}
+{"word": "させてもらう", "kind": "word", "pos": "godan-u", "text": "Fazer com a permissão de alguém, tomar a liberdade de. {休|やす}ませてもらう, vou tirar uma folga, com licença. Às vezes só anuncia a decisão com um ar educado. A forma humilde é させていただく.", "common": 10}
+{"word": "ではあるまいし", "forms": [{"word": "じゃあるまいし", "reading": "じゃあるまいし"}], "kind": "word", "text": "Não é como se fosse, afinal você não é. Vem depois de substantivo: {子供|こども}ではあるまいし, você não é mais criança. Critica ou aconselha, partindo de algo evidente. Na fala vira じゃあるまいし.", "common": 10}
+{"word": "でなくてなんだろう", "kind": "word", "text": "Se isso não é, o que mais seria? Vem depois de substantivo: これが{愛|あい}でなくてなんだろう, se isto não é amor, o que é? É uma pergunta retórica, literária, que afirma com emoção.", "common": 10}
+{"word": "でもしたら", "kind": "word", "text": "Se por acaso acontecer algo como. Vem depois de substantivo de ação: {怪我|けが}でもしたら{大変|たいへん}だ, se você se machucar, vai ser um problema. Aponta um risco e serve de aviso ou bronca.", "common": 10}
+{"word": "ではあるが", "kind": "word", "text": "É verdade que é, mas. Vem depois de substantivo ou de adjetivo em な: {高価|こうか}ではあるが、{便利|べんり}だ, é caro, mas é prático. Admite um ponto antes de dizer o que importa mais. É de tom escrito.", "common": 10}
+{"word": "でもなんでもない", "kind": "word", "pos": "i-adjective", "text": "Não é nada disso, não é coisa nenhuma. Vem depois de substantivo ou de adjetivo em な: {友達|ともだち}でもなんでもない, ele não é meu amigo coisa nenhuma. Nega com força o que se disse ou se pensa.", "common": 10}
+{"word": "ばりの", "kind": "word", "text": "No estilo de, à altura de. Vem depois de um nome conhecido: プロばりの{演技|えんぎ}, uma atuação digna de profissional. Compara com um modelo famoso, em geral como elogio ou brincadeira.", "common": 10}
+{"word": "よそに", "kind": "word", "text": "Sem ligar para, alheio a. Vem depois de を: {親|おや}の{心配|しんぱい}をよそに{遊|あそ}ぶ, divertir-se sem ligar para a preocupação dos pais. O sentido literal é \"em outro lugar\", よそ, com に.", "common": 10}
+{"word": "限りだ", "reading": "かぎりだ", "kind": "word", "text": "Estar extremamente, não caber em si de. Vem depois de adjetivo de sentimento: {嬉|うれ}しい限りだ, estou felicíssimo; {羨|うらや}ましい限りだ, que inveja. Fala do sentimento de quem fala, com tom um pouco formal.", "common": 10}
+{"word": "ても始まらない", "reading": "てもはじまらない", "kind": "word", "text": "Não adianta nada fazer. Liga-se à forma て: {悔|く}やんでも{始|はじ}まらない, não adianta ficar se lamentando. Convida a deixar aquilo de lado e agir. しかたがない é parecido.", "common": 10}
+{"word": "んだって", "kind": "word", "text": "Dizem que, parece que. Passa adiante o que se ouviu: {結婚|けっこん}するんだって, disseram que vai se casar. Em pergunta, confirma: そうなんだって?, é verdade isso? É informal. Às vezes é んだ com って, \"porque, ora\".", "common": 10}
+{"word": "んだけど", "kind": "word", "text": "É que..., mas. Explica o contexto antes de um pedido ou pergunta: {聞|き}きたいことがあるんだけど, é que eu queria perguntar uma coisa. Muitas vezes a frase para aí, e o resto fica entendido. Mais polido: んですけど.", "common": 10}
+{"word": "んですけど", "kind": "word", "text": "É que..., mas. Prepara com educação um pedido, pergunta ou queixa: {道|みち}に{迷|まよ}ったんですけど, é que eu me perdi. Deixar a frase no ar é comum e soa menos direto. んですが é um pouco mais formal.", "common": 10}
+{"word": "んですが", "kind": "word", "text": "É que..., mas. Introduz com educação um assunto, pedido ou pergunta: ちょっとお{願|ねが}いがあるんですが, eu queria pedir um favor. Muitas vezes a frase termina aí. É mais formal que んですけど.", "common": 10}
+{"word": "んだから", "kind": "word", "text": "Afinal, já que é assim. Lembra algo que o outro deveria saber e tira a conclusão: {疲|つか}れてるんだから{休|やす}みなさい, você está cansado, então descanse. Pode soar como insistência, bronca ou carinho.", "common": 10}
+{"word": "んだもの", "kind": "word", "text": "É que, ora. Dá uma justificativa pessoal, com tom de desculpa, birra ou apelo: だって、{怖|こわ}いんだもの, é que eu tenho medo, ora. É comum depois de だって. Na fala rápida vira んだもん.", "common": 10}
+{"word": "んじゃなかった", "kind": "word", "text": "Não devia ter feito, que arrependimento. Liga-se à forma de dicionário: {来|く}るんじゃなかった, eu não devia ter vindo. É informal e mostra arrependimento de quem fala. Em outros casos é só a negativa passada, \"não era que\".", "common": 10}
+{"word": "ていた", "forms": [{"word": "でいた", "reading": "でいた"}], "kind": "word", "text": "Estava fazendo, ou estava num certo estado. É o passado de ている: {雨|あめ}が{降|ふ}っていた, estava chovendo; ドアが{開|あ}いていた, a porta estava aberta. Na fala, vira てた. Antes de substantivo, \"que estava\".", "common": 60}
+{"word": "ていく", "forms": [{"word": "でいく", "reading": "でいく"}], "kind": "word", "pos": "godan-ku", "text": "Ir fazendo daqui em diante, ou fazer e ir. Liga-se à forma て: {増|ふ}えていく, vai aumentando; {持|も}っていく, levar. Mostra algo que se afasta de quem fala ou segue para o futuro; o contrário é てくる. Na fala, vira てく.", "common": 60}
+{"word": "てばかり", "kind": "word", "text": "Só fazer aquilo, o tempo todo. Liga-se à forma て, em geral com いる: {食|た}べてばかりいる, vive comendo. Costuma ser crítica. Diferente de たばかり, que é \"acabou de\".", "common": 60}
+{"word": "たら", "forms": [{"word": "だら", "reading": "だら"}], "kind": "word", "text": "Se, quando. Liga-se à base do passado: {雨|あめ}が{降|ふ}ったら{行|い}かない, se chover, não vou; {着|つ}いたら{電話|でんわ}して, me liga quando chegar. Com a frase no passado, é \"quando fiz, descobri que\". No fim da frase, sugere: やってみたら?, por que não tenta?", "common": 60}
+{"word": "ばいい", "kind": "word", "text": "É só fazer, basta. Liga-se à forma condicional ば: {聞|き}けばいい, é só perguntar. Em pergunta, pede orientação: どうすればいい?, o que eu faço? Também pode mostrar indiferença: {勝手|かって}にすればいい, faça como quiser.", "common": 60}
+{"word": "がする", "kind": "word", "pos": "suru", "text": "Haver, sentir um cheiro, som, gosto ou sensação. Vem depois de substantivo: いい{匂|にお}いがする, que cheiro bom; {変|へん}な{音|おと}がする, está fazendo um barulho estranho; {気|き}がする, ter a impressão.", "common": 60}
+{"word": "うちに", "kind": "word", "text": "Enquanto, antes que mude. Liga-se à forma simples: {若|わか}いうちに, enquanto se é jovem; {忘|わす}れないうちに, antes que eu esqueça. Também mostra uma mudança que vem aos poucos: {話|はな}しているうちに, no meio da conversa.", "common": 60}
+{"word": "ようが", "kind": "word", "text": "Mesmo que, não importa se. Liga-se à forma volitiva: {誰|だれ}が{何|なに}を{言|い}おうが, não importa quem diga o quê. O que vem depois não muda de jeito nenhum. É igual a ようと, com tom mais firme. Depois de {見|み} ou {仕|し}, pode ser só {様|よう}, \"jeito\".", "common": 60}
+{"word": "としか", "kind": "word", "text": "Nada além de, só dá para. Pede verbo na negativa: {嘘|うそ}としか{思|おも}えない, só pode ser mentira; そうとしか{言|い}えない, não há outra forma de dizer. É と com しか, \"nada além de\".", "common": 60}
+{"word": "まいか", "kind": "word", "text": "Será que não. É a negativa de suposição まい com か, e vem muito em ではあるまいか, \"não seria o caso de?\". Também expressa um convite ou desejo antigo e solene: {行|い}こうではあるまいか, por que não vamos? Tom literário.", "common": 60}
+{"word": "なくてはならない", "forms": [{"word": "なくてはなりません", "reading": "なくてはなりません"}], "kind": "word", "pos": "i-adjective", "text": "Ter que, ser obrigado a. Liga-se à base negativa do verbo: {行|い}かなくてはならない, preciso ir. É igual a なければならない. Depois de substantivo com は ou に, quer dizer \"indispensável\".", "common": 60}
+{"word": "んじゃない", "kind": "word", "text": "Não faça, ou não é? Depois da forma de dicionário, com tom firme, proíbe: {触|さわ}るんじゃない, não mexa. Com entonação de pergunta, dá palpite: いいんじゃない?, acho que está bom, não? O sentido vem do tom.", "common": 60}
+{"word": "ちゃいけない", "same": "てはいけない|てはいけない"}
+{"word": "じゃいけない", "same": "てはいけない|てはいけない"}
+{"word": "てはだめ", "same": "ちゃだめ|ちゃだめ"}
+{"word": "てくれ", "same": "てくれる|てくれる"}
+{"word": "てほしくない", "same": "てほしい|てほしい"}
+{"word": "てもらいたい", "same": "てもらう|てもらう"}
+{"word": "ていただきたい", "same": "ていただく|ていただく"}
+{"word": "ないこともない", "same": "ないことはない|ないことはない"}
+{"word": "に越したことがない", "reading": "にこしたことがない", "same": "に越したことはない|にこしたことはない"}
+{"word": "のごとき", "same": "如し|ごとし"}
+{"word": "のごとし", "same": "如し|ごとし"}
+{"word": "がゆえ", "same": "が故に|がゆえに"}
+{"word": "がてらに", "same": "がてら|がてら"}
+{"word": "だけまし", "same": "だけましだ|だけましだ"}
+{"word": "おかげだ", "same": "お陰で|おかげで"}
+{"word": "せいだ", "same": "せいで|せいで"}
+{"word": "向きの", "reading": "むきの", "same": "向き|むき"}
+{"word": "向けの", "reading": "むけの", "same": "向け|むけ"}
+{"word": "であろうが", "same": "であろうと|であろうと"}
+{"word": "かと思ったら", "reading": "かとおもったら", "same": "かと思うと|かとおもうと"}
+{"word": "んばかりだ", "same": "んばかりに|んばかりに"}
+{"word": "わりには", "same": "割に|わりに"}
+{"word": "んがために", "same": "んがため|んがため"}
+{"word": "切れない", "reading": "きれない", "same": "きれない|きれない"}
+{"word": "んじゃないか", "same": "のではないか|のではないか"}
+{"word": "のではないだろうか", "same": "のではないか|のではないか"}
+{"word": "とのことだ", "same": "と言うことだ|ということだ"}
+{"word": "ではいけない", "same": "てはいけない|てはいけない"}
+{"word": "ではならない", "same": "てはならない|てはならない"}
+{"word": "でもいい", "same": "てもいい|てもいい"}
+{"word": "でもかまわない", "same": "てもかまわない|てもかまわない"}
+{"word": "でください", "same": "てください|てください"}
+{"word": "でくれる", "same": "てくれる|てくれる"}
+{"word": "でくださる", "same": "てくださる|てくださる"}
+{"word": "でもらう", "same": "てもらう|てもらう"}
+{"word": "でいただく", "same": "ていただく|ていただく"}
+{"word": "であげる", "same": "てあげる|てあげる"}
+{"word": "でさしあげる", "same": "てさしあげる|てさしあげる"}
+{"word": "でほしい", "same": "てほしい|てほしい"}
+{"word": "でいただけませんか", "same": "ていただけませんか|ていただけませんか"}
+{"word": "でくれませんか", "same": "てくれませんか|てくれませんか"}
+{"word": "でもらえませんか", "same": "てもらえませんか|てもらえませんか"}
+{"word": "でおく", "same": "ておく|ておく"}
+{"word": "でしまう", "same": "てしまう|てしまう"}
+{"word": "でから", "same": "てから|てから"}
+{"word": "でからでないと", "same": "てからでないと|てからでないと"}
+{"word": "でからというもの", "same": "てからというもの|てからというもの"}
+{"word": "で以来", "reading": "でいらい", "same": "て以来|ていらい"}
+{"word": "ではいられない", "same": "てはいられない|てはいられない"}
+{"word": "でたまらない", "same": "てたまらない|てたまらない"}
+{"word": "でしょうがない", "same": "てしょうがない|てしょうがない"}
+{"word": "でしかたがない", "same": "てしかたがない|てしかたがない"}
+{"word": "でばかりいる", "same": "てばかりいる|てばかりいる"}
+{"word": "ではじめて", "same": "てはじめて|てはじめて"}
+{"word": "でやまない", "same": "てやまない|てやまない"}
+{"word": "でかなわない", "same": "てかなわない|てかなわない"}
+{"word": "ではかなわない", "same": "てはかなわない|てはかなわない"}
+{"word": "でも差し支えない", "reading": "でもさしつかえない", "same": "ても差し支えない|てもさしつかえない"}
+{"word": "てはいけません", "same": "てはいけない|てはいけない"}
+{"word": "ではいけません", "same": "てはいけない|てはいけない"}
+{"word": "ちゃいけません", "same": "てはいけない|てはいけない"}
+{"word": "じゃいけません", "same": "てはいけない|てはいけない"}
+{"word": "てはなりません", "same": "てはならない|てはならない"}
+{"word": "ではなりません", "same": "てはならない|てはならない"}
+{"word": "なければなりません", "same": "なければならない|なければならない"}
+{"word": "なくてはいけません", "same": "なくてはいけない|なくてはいけない"}
+{"word": "ないといけません", "same": "ないといけない|ないといけない"}
+{"word": "ねばなりません", "same": "ねばならない|ねばならない"}
+{"word": "てもいいです", "same": "てもいい|てもいい"}
+{"word": "でもいいです", "same": "てもいい|てもいい"}
+{"word": "なくてもいいです", "same": "なくてもいい|なくてもいい"}
+{"word": "ています", "same": "ている|ている"}
+{"word": "でいます", "same": "ている|ている"}
+{"word": "てしまいました", "same": "てしまう|てしまう"}
+{"word": "ことができます", "same": "ことが出来る|ことができる"}
+{"word": "ことがあります", "same": "事がある|ことがある"}
+{"word": "たことがあります", "same": "たことがある|たことがある"}
+{"word": "たほうがいいです", "same": "たほうがいい|たほうがいい"}
+{"word": "に違いありません", "reading": "にちがいありません", "same": "に違いない|にちがいない"}
+{"word": "はずです", "same": "はずだ|はずだ"}
+{"word": "つもりです", "same": "つもりだ|つもりだ"}
+{"word": "ざるを得ません", "reading": "ざるをえません", "same": "ざるを得ない|ざるをえない"}
+{"word": "しかありません", "same": "〜しかない|〜しかない"}
