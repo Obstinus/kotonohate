@@ -1,4 +1,6 @@
-Every file comes in two versions: `en` explains in English, `ja` in Japanese.
+**Em português:** para o Yomitan, baixe `terms-pt.zip` (palavras) e `kanji-pt.zip` (kanji). Importe os arquivos sem descompactar. Depois, **Check for Updates**, na lista de dicionários do Yomitan, avisa quando houver versão nova. A tradução está em andamento.
+
+The other files come in two versions: `en` explains in English, `ja` in Japanese.
 
 | You read with | Download |
 |---|---|
